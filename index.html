@@ -1294,6 +1294,9 @@
   .card .cap b { font-size:15px; font-weight:600; }
   .card .cap span { font-size:13px; color:var(--ink-soft); }
   @media (max-width:700px) { .span-6 { grid-column:span 12; } }
+
+  /* mobile: keep text off the screen edge, images stay full-bleed */
+  @media (max-width: 900px) { section.work .section-heading, section.work .grid .cap { padding-left: 20px; padding-right: 20px; } }
 </style>
 </head>
 <body>
