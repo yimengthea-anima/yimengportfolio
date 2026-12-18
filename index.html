@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yimeng Wang — Visual Creative / Motion Designer / Art Director</title>
-<meta name="description" content="Yimeng Wang is a filmmaker, animator, and visual creative working across film, animation, motion design, and visual development.">
+<title>Yimeng Wang — Motion &amp; Graphic Design</title>
+<meta name="claude:search" content="A design portfolio by Yimeng Wang covering motion graphics, campaign design systems, art direction and animation. Visitors browse a white, image-led grid and open each project for video, stills and color palettes.">
+<meta name="description" content="Yimeng Wang, designer in New York: motion, graphic design and art direction.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Anton&family=Montserrat:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,300;1,400;1,700&family=Anton&family=Montserrat:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --paper: #FFF7EF;
@@ -504,6 +505,7 @@
   .ph-afterlife   { background: linear-gradient(135deg, #B24B3C 0%, #D3A23E 100%); }
   .ph-mochitown   { background: linear-gradient(135deg, #2A4B78 0%, #6C86A6 100%); }
   .ph-bilibean    { background: linear-gradient(135deg, #6C86A6 0%, #2A4B78 100%); }
+  .ph-rose        { background: linear-gradient(135deg, #B24B3C 0%, #F3F2ED 60%, #2A4B78 100%); }
   .ph-jianshan    { background: linear-gradient(135deg, #4A5568 0%, #1B2430 100%); }
   .ph-catad       { background: linear-gradient(135deg, #2A4B78 0%, #3E6B4F 100%); }
   .ph-cff         { background: linear-gradient(135deg, #1B2430 0%, #54445E 100%); }
@@ -1090,6 +1092,12 @@
   .cff-scroll { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 36px) / 4); gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
   .cff-scroll > * { scroll-snap-align: start; }
 
+  .cff-stories { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .cff-awards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .cff-onsite { display: grid; grid-template-columns: 9fr 24fr; gap: 12px; max-width: 880px; align-items: start; }
+  @media (max-width: 900px) { .cff-stories, .cff-awards { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 560px) { .cff-stories, .cff-awards { grid-template-columns: repeat(2, 1fr); } .cff-onsite { grid-template-columns: 1fr 1fr; } }
+
   .cff-pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
   .cff-pillar { background: var(--paper); padding: 20px 18px 22px; }
   .cff-pillar .p-num { font-size: 11px; color: var(--rust); font-weight: 600; letter-spacing: 0.08em; }
@@ -1269,32 +1277,23 @@
     .mm-reels { grid-template-columns: 1fr; max-width: 380px; margin-left: auto; margin-right: auto; gap: 32px; }
   }
 
-  /* ---------- password lock ---------- */
-  .lock-wrap { min-height: 60vh; display: flex; align-items: center; justify-content: center; }
-  .lock-card { width: 100%; max-width: 420px; text-align: center; padding: 48px 32px; border-radius: 22px; background: var(--paper-raised); box-shadow: 0 18px 50px rgba(58,46,42,0.10); }
-  .lock-icon { width: 36px; height: 36px; color: var(--ink-soft); margin-bottom: 8px; }
-  .lock-card .project-title { margin: 0 0 6px; }
-  .lock-note { font-family: var(--font-body); color: var(--ink-soft); font-size: 14px; margin: 0 0 24px; }
-  .lock-form { display: flex; gap: 8px; }
-  .lock-input { flex: 1; min-width: 0; font: 500 15px var(--font-body); color: var(--ink); background: var(--paper); border: 1.5px solid rgba(138,122,114,0.35); border-radius: 999px; padding: 12px 18px; outline: none; }
-  .lock-input:focus { border-color: var(--ink); }
-  .lock-btn { font: 600 14px var(--font-body); letter-spacing: 0.04em; color: var(--paper); background: var(--ink); border: 0; border-radius: 999px; padding: 12px 22px; cursor: pointer; }
-  .lock-btn:disabled { opacity: 0.6; cursor: default; }
-  .lock-error { min-height: 20px; margin: 12px 0 0; font: 500 13px var(--font-body); color: #C0503A; }
-  .lock-back { display: inline-block; margin-top: 18px; font: 500 13px var(--font-body); color: var(--ink-soft); text-decoration: none; }
-  .lock-back:hover { color: var(--ink); }
-  .shake { animation: lockshake 0.35s; }
-  @keyframes lockshake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)} }
-  .lock-badge { position: absolute; top: 12px; right: 12px; z-index: 3; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255,247,239,0.88); color: #3A2E2A; backdrop-filter: blur(4px); }
-  .lock-badge svg { width: 15px; height: 15px; }
-  body.unlocked .lock-badge { display: none; }
-
-  /* phones: one project per row */
-  @media (max-width: 700px) {
-    .grid > .card { grid-column: 1 / -1 !important; }
-    .card-pair { grid-column: 1 / -1; flex-direction: column; }
-    .card-pair > .card { flex: none; width: 100%; }
-  }
+  /* ---- quiet, image-led theme ---- */
+  :root, :root[data-theme] { --paper:#FFFFFF; --paper-alt:#F5F5F5; --paper-raised:#F2F2F2; --ink:#111111; --ink-soft:#666666;
+    --blue:#111111; --blue-soft:#F5F5F5; --rust:#555555; --gold:#999999; --plum:#555555; --mint:#111111; --line:#E4E4E4;
+    --font-display:'Inter',-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif; --font-body:var(--font-display); color-scheme:light; }
+  .hero-content h1 { font-size:28px; letter-spacing:-0.02em; line-height:1.1; font-weight:600; }
+  .hero-content .statement { font-size:15px; font-weight:400; line-height:1.45; color:var(--ink); }
+  .hero-content .hero-about { font-size:12px; }
+  .section-heading { justify-content:flex-start; font-size:22px; font-weight:600; letter-spacing:-0.01em; }
+  .project-title { font-weight:600; letter-spacing:-0.025em; line-height:1.05; }
+  footer.contact h2 { font-weight:600; letter-spacing:-0.025em; font-size:clamp(32px,4vw,48px); }
+  .frame.paper::after { content:none; }
+  .grid { row-gap:56px; }
+  .span-6 { grid-column:span 6; }
+  .card .cap { display:flex; flex-wrap:wrap; gap:2px 12px; align-items:baseline; margin-top:12px; }
+  .card .cap b { font-size:15px; font-weight:600; }
+  .card .cap span { font-size:13px; color:var(--ink-soft); }
+  @media (max-width:700px) { .span-6 { grid-column:span 12; } }
 </style>
 </head>
 <body>
@@ -1309,22 +1308,13 @@
     </div>
 
     <div class="hero-content">
-      <svg class="hero-sticker sticker-star" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M16 3l2.4 8.1L27 14l-8.6 2.9L16 25l-2.4-8.1L5 14l8.6-2.9L16 3z" stroke="#C9B6EA" stroke-width="2.4" stroke-linejoin="round"/>
-      </svg>
-
-      <p class="eyebrow-role">Visual Creative / Motion Designer / Art Director</p>
       <h1><a href="#work" data-filter="all">Yimeng Wang</a></h1>
-      <p class="statement">I make visual stories move.</p>
-      <svg class="wave-divider" viewBox="0 0 90 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M2 8c6-8 12 8 18 0s12-8 18 0 12 8 18 0 12-8 18 0" stroke="#9B82C4" stroke-width="2" stroke-linecap="round"/>
-      </svg>
-      <p class="hero-about">Filmmaker, animator, and visual creative based in New York.</p>
+      <p class="statement">Designer working in motion, graphic design and art direction.</p>
+      <p class="hero-about">NYU Animation. Based in New York.</p>
     </div>
 
     <nav class="hero-nav" aria-label="Primary">
-      <a href="#work" data-filter="film">Films</a>
-      <a href="#work" data-filter="brand">Creative/Brand</a>
+      <a href="#work" data-filter="all">Work</a>
       <a href="#contact">Contact</a>
     </nav>
   </aside>
@@ -1332,106 +1322,70 @@
   <div class="content-panel">
     <main>
       <section class="work wrap" id="work">
-        <h2 class="section-heading" id="work-heading">
-          <svg class="heading-fish" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M4 20c8-12 22-16 34-12 6 2 12 6 16 12-4 6-10 10-16 12-12 4-26 0-34-12z" stroke="#7FCBB3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M54 20l7-7-2 7 2 7z" stroke="#7FCBB3" stroke-width="2.4" stroke-linejoin="round"/>
-            <circle cx="16" cy="18" r="1.6" fill="#7FCBB3"/>
-          </svg>
-          <span id="work-heading-label">Work</span>
-        </h2>
+        <h2 class="section-heading" id="work-heading"><span id="work-heading-label">Selected work</span></h2>
 
         <div class="grid">
 
-      <a class="card a span-12" href="#project-cff" data-cat="brand" data-project="cff" aria-label="Chelsea Film Festival — Social Campaign, Visual Content">
-        <div class="frame ph-cff">
+      <a class="card span-12" href="#project-cff" data-cat="brand" data-project="cff" aria-label="Chelsea Film Festival — Social Campaign, Visual Content">
+        <div class="frame ph-cff" style="--ar: 21/9;">
           <div class="cff-cover cff-cover-solo">
             <div class="cff-display cff-cover-type">Chelsea Film Festival<small>Social Campaign · 2026</small></div>
             
           </div>
-          <div class="card-overlay">
-            <span class="cap-title">Chelsea Film Festival</span>
-            <span class="cap-role">Social Campaign / Content / Editing</span>
-          </div>
         </div>
+        <div class="cap"><b>Chelsea Film Festival</b><span>Campaign design system · Content · Editing</span></div>
       </a>
 
-      <a class="card b span-8" href="#project-magnet" data-cat="brand" data-project="magnet" aria-label="Magnet Media — Motion, Social Content" style="grid-column: span 6;">
-        <div class="frame ph-magnet">
-          <span class="lock-badge" aria-label="Password protected"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
-          <img src="assets/2a3c4d4a8414b869c6cdf624cbb8530f.jpg" alt="Index Explains by Magnet Media: three LinkedIn reels under the Index Explains logo" loading="lazy">
-          <div class="card-overlay">
-            <span class="cap-title">Magnet Media</span>
-            <span class="cap-role">Index Explains / Short-form Motion / B2B Social</span>
-          </div>
+      <a class="card span-12" href="#project-jianshan" data-cat="film" data-project="jianshan" aria-label="Amitabha, A Monk is Human — Motion Graphics, End Credits">
+        <div class="frame ph-jianshan" style="--ar: 16/9;">
+          <img src="assets/images/410219007adcdd58801b0f0ab22817a3.jpg" alt="Amitabha, A Monk is Human end credits: newspaper frame with the award stamp" loading="lazy">
         </div>
+        <div class="cap"><b>Amitabha, A Monk is Human</b><span>End-credit title design · Motion</span></div>
       </a>
 
-      <a class="card b span-4" href="#project-kocree" data-cat="brand" data-project="kocree" aria-label="Kocree — Commercial Animation" style="grid-column: span 6;">
-        <div class="frame ph-kocree">
-          <img src="assets/e1c92e50663cdf24542d602481717cfa.jpg" alt="Kocree: Muon characters gathered in a glowing forest" loading="lazy">
-          <div class="card-overlay">
-            <span class="cap-title">Kocree</span>
-            <span class="cap-role">Commercial Animation / Motion Graphics</span>
-          </div>
+      
+
+      <a class="card span-6" href="#project-catad" data-cat="brand" data-project="catad" aria-label="Cat Advertisement — Commercial Animation">
+        <div class="frame ph-catad" style="--ar: 16/10;">
+          <img src="assets/images/cfa39539a2f1b522269bf449b443b873.jpg" alt="Cat Advertisement: the white cat stepping into green tofu litter" loading="lazy">
         </div>
+        <div class="cap"><b>Tofu Cat Litter</b><span>Animation · Art direction</span></div>
       </a>
 
-      <a class="card a span-12" href="#project-afterlife" data-cat="film" data-project="afterlife" aria-label="AfterLife — Animation, Visual Development, Art Direction">
-        <div class="frame">
-          <img src="assets/fc7792378d546c521cb34798cd88f81f.jpg" alt="AfterLife film still" style="width:100%;height:100%;object-fit:cover;object-position:bottom;filter:saturate(0.92);">
-          <div class="card-overlay">
-            <span class="cap-title">AfterLife</span>
-            <span class="cap-role">Animation / Visual Development / Art Direction</span>
-          </div>
+      <a class="card span-6" href="#project-magnet" data-cat="brand" data-project="magnet" aria-label="Magnet Media — Motion, Social Content">
+        <div class="frame ph-magnet" style="--ar: 16/10;">
+          <img src="assets/images/fce501507d7ee9710265d8937a086de3.jpg" alt="Index Explains by Magnet Media: three LinkedIn reels under the Index Explains logo" loading="lazy">
         </div>
+        <div class="cap"><b>Index Explains</b><span>Motion graphics · Editing · Magnet Media</span></div>
       </a>
 
-      <div class="card-pair span-12">
-        <a class="card b" style="--flex: 3;" href="#project-mochitown" data-cat="film" data-project="mochitown" aria-label="MochiTown — Visual Development, Worldbuilding, Animation">
-          <div class="frame ph-mochitown paper" style="--ar: 3/1;">
-            <img src="assets/91cf0508b8f281b1baca0f16d79a3c38.png" alt="MochiTown hero world" loading="lazy" style="filter: brightness(0.92) contrast(1.1) saturate(0.9);">
-            <div class="card-overlay">
-              <span class="cap-title">MochiTown</span>
-              <span class="cap-role">Visual Development / Worldbuilding / Animation</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card c" style="--flex: 1.7778;" href="#project-bilibean" data-cat="film" data-project="bilibean" aria-label="BiliBean — Visual Development, Animation">
-          <div class="frame ph-bilibean paper" style="--ar: 16/9;">
-            <img src="assets/303a51ec2d9f2702f7302abaf53df3e8.gif" alt="BiliBean hero: vines spreading across a sunlit room" loading="lazy" style="filter: brightness(1.12) contrast(1.08) saturate(0.95);">
-            <div class="card-overlay">
-              <span class="cap-title">BiliBean</span>
-              <span class="cap-role">Visual Development / Animation</span>
-            </div>
-          </div>
-        </a>
-      </div>
-
-      <a class="card b span-8" href="#project-jianshan" data-cat="film" data-project="jianshan" aria-label="Amitabha, A Monk is Human — Motion Graphics, End Credits" style="grid-column: span 6;">
-        <div class="frame ph-jianshan">
-          <img src="assets/f1063c4d8cf016081b56ffe6c57054cd.jpg" alt="Amitabha, A Monk is Human end credits: newspaper frame with the award stamp" loading="lazy">
-          <svg class="card-sticker" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l2.4 8.1L27 14l-8.6 2.9L16 25l-2.4-8.1L5 14l8.6-2.9L16 3z" stroke="#C9B6EA" stroke-width="2.4" stroke-linejoin="round"/></svg>
-          <div class="card-overlay">
-            <span class="cap-title">Amitabha, A Monk is Human</span>
-            <span class="cap-role">Motion Graphics / End Credits</span>
-          </div>
+      <a class="card span-12" href="#project-afterlife" data-cat="film" data-project="afterlife" aria-label="AfterLife — Animation, Visual Development, Art Direction">
+        <div class="frame" style="--ar: 21/9;">
+          <img src="assets/images/f3961813642101f5aebaf22c3afd646e.png" alt="AfterLife film still" style="width:100%;height:100%;object-fit:cover;object-position:bottom;filter:saturate(0.92);">
         </div>
+        <div class="cap"><b>AfterLife</b><span>Animated short · Director · Art direction</span></div>
       </a>
 
-      <a class="card b span-4 card-catad" href="#project-catad" data-cat="brand" data-project="catad" aria-label="Cat Advertisement — Commercial Animation" style="grid-column: span 6;">
-        <div class="frame ph-catad">
-          <img src="assets/983f8dd1e3eb09280ce76976400551a3.jpg" alt="Cat Advertisement: the white cat stepping into green tofu litter" loading="lazy">
-          <div class="card-overlay">
-            <span class="cap-title">Cat Advertisement</span>
-            <span class="cap-role">Commercial Animation</span>
-          </div>
+      <a class="card span-12" href="#project-kocree" data-cat="brand" data-project="kocree" aria-label="Kocree — Commercial Animation">
+        <div class="frame ph-kocree" style="--ar: 21/9;">
+          <img src="assets/images/37773b0c193b2138fdaeebf944380ec3.jpg" alt="Kocree: Muon characters gathered in a glowing forest" loading="lazy">
         </div>
+        <div class="cap"><b>Kocree</b><span>Product promotion film · Motion graphics</span></div>
       </a>
 
+      <a class="card span-6" href="#project-mochitown" data-cat="film" data-project="mochitown" aria-label="MochiTown — Visual Development, Worldbuilding, Animation">
+          <div class="frame ph-mochitown paper" style="--ar: 16/10;">
+            <img src="assets/images/530f622891aa33282e4e25f603c30429.png" alt="MochiTown hero world" loading="lazy" style="filter: brightness(0.92) contrast(1.1) saturate(0.9);">
+          </div>
+          <div class="cap"><b>MochiTown</b><span>Visual development · World-building</span></div>
+      </a>
 
-
+      <a class="card span-6" href="#project-bilibean" data-cat="film" data-project="bilibean" aria-label="BiliBean — Visual Development, Animation">
+          <div class="frame ph-bilibean paper" style="--ar: 16/10;">
+            <img src="assets/images/c5bba718f051309f31ec378f07e9c650.gif" alt="BiliBean hero: vines spreading across a sunlit room" loading="lazy" style="filter: brightness(1.12) contrast(1.08) saturate(0.95);">
+          </div>
+          <div class="cap"><b>BiliBean</b><span>Concept art · VFX prop</span></div>
+      </a>
 
     </div>
   </section>
@@ -1442,11 +1396,11 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">AfterLife<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">AfterLife</h2>
         </div>
 
         <a class="project-hero-frame trailer-link al-trailer" href="https://www.youtube.com/watch?v=0HYQxHSbKLQ" target="_blank" rel="noopener noreferrer" aria-label="Watch the AfterLife trailer on YouTube">
-          <img src="assets/ab9fa8df7e601e8d944188e3379a06ca.jpg" alt="AfterLife trailer cover" class="trailer-cover-img">
+          <img src="assets/images/08c302efd08a474c09e9980090814728.png" alt="AfterLife trailer cover" class="trailer-cover-img">
           <span class="play-badge">▶</span>
         </a>
 
@@ -1467,68 +1421,68 @@
 
         <div class="vis-block">
           <div class="shot-row cols-1">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/b3fca212884ed4e58df569903ca8a57e.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/aafd8f0a7b461895f0e73f4f180d8ba7.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
           </div>
           <div class="shot-row cols-2">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/8d7c3c52951a4a76bdb8028e2691e75e.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
-            <div class="shot" style="--ar: 16/9;"><img src="assets/84fd1ef1c5d8dd31ac0633d386a0e16c.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/cdbd4cce961c9f2dec51a070f11a7a10.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/43c91bb9fb91ea40b3752906e6aa678f.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
           </div>
         </div>
 
         <div class="vis-block al-four">
           <figure class="al-still">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/bef77b3fd900b3615c55000e29bd6fee.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/9dbf0fd8b7e0ffc4a85a5cf53c3d5763.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
             <div class="mini-bar"><span style="background:#B2D7AE;"></span><span style="background:#698C40;"></span><span style="background:#A7CCA4;"></span><span style="background:#EAF7BA;"></span></div>
           </figure>
           <figure class="al-still">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/495707df42d19a202b0ead716fd168a8.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/7c1017e7ef888f4a1b0440b17b11d75c.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
             <div class="mini-bar"><span style="background:#6E4764;"></span><span style="background:#E5C6AB;"></span><span style="background:#EAEAEB;"></span></div>
           </figure>
           <figure class="al-still">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/3bbb1bab6cf71e15946d69ac32913fb2.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/f501c4758a133ee1bbeb455195594a2d.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
             <div class="mini-bar"><span style="background:#2F8999;"></span><span style="background:#181C1E;"></span><span style="background:#444140;"></span><span style="background:#FDEBE5;"></span></div>
           </figure>
           <figure class="al-still">
-            <div class="shot" style="--ar: 16/9;"><img src="assets/46823833971ccd5ac797a3973f98c504.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 16/9;"><img src="assets/images/a7ad4ba5815eae8ecdc7df7503643efc.gif" alt="AfterLife still" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
             <div class="mini-bar"><span style="background:#A9624D;"></span><span style="background:#965343;"></span><span style="background:#AB857B;"></span><span style="background:#A79791;"></span></div>
           </figure>
         </div>
 
         <div class="vis-block">
           <div class="shot-row cols-1">
-            <div class="shot" style="--ar: 16/9;"><video src="assets/c574180d36d5f3094abe434154334f93.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
+            <div class="shot" style="--ar: 16/9;"><video src="assets/videos/658b00782788366ecd7152425add988a.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
           </div>
           <div class="shot-row cols-2">
-            <div class="shot" style="--ar: 16/9;"><video src="assets/caf6bc1312b60567913bb793f2577762.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
-            <div class="shot" style="--ar: 16/9;"><video src="assets/5e72a6d1d8efe138f9604558634943d7.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
+            <div class="shot" style="--ar: 16/9;"><video src="assets/videos/933c19d8e51115c29724882d347561e1.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
+            <div class="shot" style="--ar: 16/9;"><video src="assets/videos/4ffe1d140c8424a64b4c6f497da092a6.mp4" controls muted autoplay loop playsinline style="width:100%;height:100%;object-fit:cover;"></video></div>
           </div>
         </div>
 
         <div class="vis-block">
         <div class="justified-row al-just">
-          <img src="assets/4e8732388ddd6094f1b704916957c261.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.435;">
-          <img src="assets/f38e3819b168d93c4215a17faa023524.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 0.938;">
-          <img src="assets/a17ea8e833c0838d9e4820c0522e9fac.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.37;">
-          <img src="assets/d8d35ce030345c0606fedee1dae3396a.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.009;">
+          <img src="assets/images/c01f7e43cd0788ef53679f47f3d30ecb.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.435;">
+          <img src="assets/images/62328bfabe499a626dc43af371913d51.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 0.938;">
+          <img src="assets/images/484555d338e62583570f11edeac4fb02.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.37;">
+          <img src="assets/images/dbe16dc3590574591bfaae33d21006e7.jpg" alt="Location scouting photo" loading="lazy" style="--ar: 1.009;">
         </div>
         <div class="justified-row al-just">
-          <img src="assets/5acae9529582df268eecbbf1e66174ca.jpg" alt="Production BTS still" loading="lazy" style="--ar: 0.918;">
-          <img src="assets/696250d1045855add580615ba3e9faa0.jpg" alt="Production BTS still" loading="lazy" style="--ar: 1.111;">
-          <img src="assets/3b756d8779d5a22bf7061cd0c1706cb5.jpg" alt="Production BTS still" loading="lazy" style="--ar: 1.358;">
+          <img src="assets/images/524b2599be310393f36b43d0ed43e388.jpg" alt="Production BTS still" loading="lazy" style="--ar: 0.918;">
+          <img src="assets/images/e607ec21bb8d5294b7de036b55d7dcbe.jpg" alt="Production BTS still" loading="lazy" style="--ar: 1.111;">
+          <img src="assets/images/800b065ef5fcbb9bc87edf8b99ad2bef.jpg" alt="Production BTS still" loading="lazy" style="--ar: 1.358;">
         </div>
         </div>
 
         <div class="vis-block">
           <div class="shot-row cols-3">
-            <div class="shot" style="--ar: 3/4;"><img src="assets/6b35d356938136a7b614f266da0fdf59.jpg" alt="AfterLife poster displayed in a theatre lobby" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
-            <div class="shot" style="--ar: 3/4;"><img src="assets/a7607c9863c06d9abd97e2db7f6b275c.jpg" alt="Stack of printed AfterLife postcards" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
-            <div class="shot" style="--ar: 3/4;"><img src="assets/1025a8b7cbdf6efa41583e2f88ab9dc0.jpg" alt="Yimeng being interviewed on the red carpet at a film festival" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 3/4;"><img src="assets/images/9ac5a0a918f1ebbd96af48306e7f3609.jpg" alt="AfterLife poster displayed in a theatre lobby" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 3/4;"><img src="assets/images/bd0af7a4f2128f132573bf88dae4bf96.jpg" alt="Stack of printed AfterLife postcards" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
+            <div class="shot" style="--ar: 3/4;"><img src="assets/images/a438083acdc36c84c77718c33801ec1e.jpg" alt="Yimeng being interviewed on the red carpet at a film festival" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>
           </div>
         </div>
 
         <div class="project-nav vis-nav">
           <a href="#work" data-nav-home="all">← Back to Work</a>
-          <a href="#project-mochitown" data-project="mochitown">Next: MochiTown →</a>
+          <a href="#project-kocree" data-project="kocree">Next: Kocree →</a>
         </div>
       </div>
     </section>
@@ -1537,30 +1491,31 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">MochiTown<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">MochiTown</h2>
           <p class="project-meta">Visual Development · World-building / Concept</p>
         </div>
 
-        <img class="nat nat-hero" src="assets/91cf0508b8f281b1baca0f16d79a3c38.png" width="3240" height="1080" alt="MochiTown hero world: a panorama of the town wrapped in glassy tubes">
+        <img class="nat nat-hero" src="assets/images/530f622891aa33282e4e25f603c30429.png" width="3240" height="1080" alt="MochiTown hero world: a panorama of the town wrapped in glassy tubes">
 
+        <p class="project-desc vis-desc">World-building and concept design for MochiTown: its characters, background paintings, value studies and props.</p>
 
         <div class="nat-row">
-          <img class="nat" style="--ar: 1.788;" src="assets/3b38da5f1e16148198c6f0bff46b7d59.png" width="2983" height="1668" alt="MochiTown character family lineup" loading="lazy">
-          <img class="nat" style="--ar: 1.778;" src="assets/b6994beaaf48bd89676ed33c6eb9c00d.png" width="1920" height="1080" alt="Library background painting" loading="lazy">
-          <img class="nat" style="--ar: 1.778;" src="assets/d8ada5e36320660fcb2cc3433e58a081.png" width="1920" height="1080" alt="Two mochi characters studying a glowing orb in the library" loading="lazy">
+          <img class="nat" style="--ar: 1.788;" src="assets/images/a1027c78b9f27d8b1c7ea459824f66b7.png" width="2983" height="1668" alt="MochiTown character family lineup" loading="lazy">
+          <img class="nat" style="--ar: 1.778;" src="assets/images/97650a1dd6ae24a60b91207c324d0b71.png" width="1920" height="1080" alt="Library background painting" loading="lazy">
+          <img class="nat" style="--ar: 1.778;" src="assets/images/f069d7e8b98534ae82efe479704b8bb9.png" width="1920" height="1080" alt="Two mochi characters studying a glowing orb in the library" loading="lazy">
         </div>
 
         <div class="nat-pair">
-          <img class="nat" src="assets/21c39290af4da10e3e48a3c02d17dddc.png" width="1920" height="1080" alt="A mochi holding a book in the tube lab" loading="lazy">
-          <img class="nat" src="assets/0cb319632eb4d88e67b3febfa7d11853.png" width="1920" height="1080" alt="Tube lab value study in black and white" loading="lazy">
+          <img class="nat" src="assets/images/a47149743195a3ac28003b7ef091ce7b.png" width="1920" height="1080" alt="A mochi holding a book in the tube lab" loading="lazy">
+          <img class="nat" src="assets/images/b4d83fb23551f2f6ba6c4f913229fe28.png" width="1920" height="1080" alt="Tube lab value study in black and white" loading="lazy">
         </div>
 
         <div class="nat-row">
-          <img class="nat" style="--ar: 2.722;" src="assets/1c40e4cd0344e8aeb51409862c153d05.png" width="3729" height="1370" alt="Prop design sheet: propeller, tube, lab screens, books and leaf shelf" loading="lazy">
-          <img class="nat" style="--ar: 2.847;" src="assets/c200c7c7407f3404e34f879f641ea8ad.gif" width="2500" height="878" alt="Chair prop turnaround with measurements" loading="lazy">
+          <img class="nat" style="--ar: 2.722;" src="assets/images/6f2064eb543537dc57b60580bdd48108.png" width="3729" height="1370" alt="Prop design sheet: propeller, tube, lab screens, books and leaf shelf" loading="lazy">
+          <img class="nat" style="--ar: 2.847;" src="assets/images/6ea1c206de4c6df99d178a51878e0bf2.gif" width="2500" height="878" alt="Chair prop turnaround with measurements" loading="lazy">
         </div>
 
-        <div class="project-nav project-end">
+        <div class="project-nav vis-nav">
           <a href="#work" data-nav-home="all">← Back to Work</a>
           <a href="#project-bilibean" data-project="bilibean">Next: BiliBean →</a>
         </div>
@@ -1571,34 +1526,34 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">BiliBean<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">BiliBean</h2>
           <p class="project-meta">Visual Development · VFX Prop · Concept</p>
         </div>
 
-        <img class="nat nat-hero" src="assets/303a51ec2d9f2702f7302abaf53df3e8.gif" width="1920" height="1080" alt="Bili's vines spreading across a sunlit room from a small pot on the windowsill">
+        <img class="nat nat-hero" src="assets/images/c5bba718f051309f31ec378f07e9c650.gif" width="1920" height="1080" alt="Bili's vines spreading across a sunlit room from a small pot on the windowsill">
 
         <p class="project-desc">Concept design for Bili Bean, a plant character created as a VFX prop for a live-action film by J Wang. Bili serves as a visual storytelling device, helping convey the protagonist’s emotions and reflect their emotional journey throughout different stages of the film.</p>
 
         <p class="marker">Prop / Design</p>
 
         <div class="strip-scroll">
-          <img class="nat strip" src="assets/fc286cd50bf8c1501ddeac7ca9198113.png" width="5345" height="1100" alt="Bili's stages in sequence: blooming, bean pod, roots reaching out, bitten, poisoned, dying in a cracked pot, and replanted in open soil" loading="lazy">
+          <img class="nat strip" src="assets/images/645ca9a160cf212ad4ec07e7ed46953b.png" width="5345" height="1100" alt="Bili's stages in sequence: blooming, bean pod, roots reaching out, bitten, poisoned, dying in a cracked pot, and replanted in open soil" loading="lazy">
         </div>
 
         <p class="marker">Live Action Result</p>
 
         <div class="nat-row">
-          <img class="nat" style="--ar: 1.915;" src="assets/f69f778bc41d03a05ed453e2aee90970.gif" width="651" height="340" alt="Live-action shot: a girl behind a frosted window with the withered plant" loading="lazy">
-          <img class="nat" style="--ar: 1.921;" src="assets/09ea6f9f41ba5f7aef0ae63f8c27b125.gif" width="680" height="354" alt="Live-action shots of the plant prop through its stages" loading="lazy">
+          <img class="nat" style="--ar: 1.915;" src="assets/images/1a1b5de405d3146ef8a1a35d0a7d8466.gif" width="651" height="340" alt="Live-action shot: a girl behind a frosted window with the withered plant" loading="lazy">
+          <img class="nat" style="--ar: 1.921;" src="assets/images/11dc74fb719e84c099b4f8909efbf1b6.gif" width="680" height="354" alt="Live-action shots of the plant prop through its stages" loading="lazy">
         </div>
 
         <div class="project-credits" style="border-top: none; padding-top: 16px;">
           <div><span class="credit-label">Role</span><span class="credit-value">Concept Artist / Visual Development</span></div>
         </div>
 
-        <div class="project-nav">
+        <div class="project-nav vis-nav">
           <a href="#work" data-nav-home="all">← Back to Work</a>
-          <a href="#project-mochitown" data-project="mochitown">Previous: MochiTown</a>
+          <a href="#project-cff" data-project="cff">Next: Chelsea Film Festival →</a>
         </div>
       </div>
     </section>
@@ -1607,19 +1562,19 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">Cat Advertisement<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">Tofu Cat Litter</h2>
         </div>
 
         <div class="shot-row cols-1">
-          <div class="shot" style="--ar: 16/9;"><video src="assets/c166ff5c445e9afc076c123ddda04080.mp4" poster="assets/dbf97e0585b0549e1d16e062116e5f1a.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#000;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/426a32842a4b96e98a10fb50d7024e2f.mp4" poster="assets/images/f70fc10371c4e63548f3bbb60d7b90a3.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#000;"></video></div>
         </div>
 
         <p class="project-desc vis-desc">A short-form social spot for Instagram promoting a tofu-based cat litter, built around a playful character-driven narrative that takes the product from pour to flush in under twenty seconds.</p>
 
         <div class="vis-block mg-frames" style="grid-template-columns: repeat(3, 1fr);">
-          <div class="shot" style="--ar: 16/9;"><video src="assets/6052bdb4595cfad7f365ca6a09fb0ed7.mp4" muted autoplay loop playsinline aria-label="Wave Transition" style="width:100%;height:100%;object-fit:cover;"></video></div>
-          <div class="shot" style="--ar: 16/9;"><video src="assets/ba4f441b8da10221c923e7523856e120.mp4" muted autoplay loop playsinline aria-label="Character Acting" style="width:100%;height:100%;object-fit:cover;"></video></div>
-          <div class="shot" style="--ar: 16/9;"><video src="assets/8916d38ba69b2d4a14ba2a611763fbcb.mp4" muted autoplay loop playsinline aria-label="Scoop to Flush" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/9c9f137bd4a44db873629f080ab4d89e.mp4" muted autoplay loop playsinline aria-label="Wave Transition" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/b9ede61ab5eefb9e6e3d037e853e7866.mp4" muted autoplay loop playsinline aria-label="Character Acting" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/ac947a02184b57d36484b3764141321c.mp4" muted autoplay loop playsinline aria-label="Scoop to Flush" style="width:100%;height:100%;object-fit:cover;"></video></div>
         </div>
 
         <div class="vis-block">
@@ -1647,7 +1602,8 @@
         </div>
 
         <div class="project-nav vis-nav">
-          <a href="#work" data-nav-home="brand">← Back to Work</a>
+          <a href="#work" data-nav-home="all">← Back to Work</a>
+          <a href="#project-magnet" data-project="magnet">Next: Index Explains →</a>
         </div>
       </div>
     </section>
@@ -1655,20 +1611,20 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">Amitabha, A Monk is Human<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">Amitabha, A Monk is Human</h2>
         </div>
 
         <div class="shot-row cols-1">
-          <div class="shot" style="--ar: 16/9;"><video src="assets/5feabefd08429feff801f507c5ab4044.mp4" poster="assets/f2469b2490ef8a9ca75e681bb5552d18.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#000;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/35b6a255dd1c8f7fc09d000fb7c456d6.mp4" poster="assets/images/7a1c1e77b20bab8213043b0a3944d429.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#000;"></video></div>
         </div>
 
         <p class="project-desc vis-desc">End credits animation designed for the short film <em>Amitabha, A Monk is Human</em> — a hand-drawn, paper-textured title sequence that carries the film’s visual motifs through each credit card with seamless scene-to-scene transitions.</p>
 
         <div class="vis-block mg-frames">
-          <div class="shot" style="--ar: 16/9;"><video src="assets/6c181e05ea5ac7788e3d91ab27f38016.mp4" muted autoplay loop playsinline aria-label="Newspaper Push-in" style="width:100%;height:100%;object-fit:cover;"></video></div>
-          <div class="shot" style="--ar: 16/9;"><video src="assets/ef147372cfca2f600ee94e08da993bd2.mp4" muted autoplay loop playsinline aria-label="Prop Match Transition" style="width:100%;height:100%;object-fit:cover;"></video></div>
-          <div class="shot" style="--ar: 16/9;"><video src="assets/8fc51353a1ac72a8f683469fe3864e7c.mp4" muted autoplay loop playsinline aria-label="Hand-off Montage" style="width:100%;height:100%;object-fit:cover;"></video></div>
-          <div class="shot" style="--ar: 16/9;"><video src="assets/507435b034811a06ea26233cf6fb62c5.mp4" muted autoplay loop playsinline aria-label="Starring Card" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/7f436be459b3e213c7dd3be8f810e45d.mp4" muted autoplay loop playsinline aria-label="Newspaper Push-in" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/3c9e49ac21facd63aeb2024b11b6ab35.mp4" muted autoplay loop playsinline aria-label="Prop Match Transition" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/0b775f2f3a19c8395d6959aaad724949.mp4" muted autoplay loop playsinline aria-label="Hand-off Montage" style="width:100%;height:100%;object-fit:cover;"></video></div>
+          <div class="shot" style="--ar: 16/9;"><video src="assets/videos/3150d21fe4a56a1b8c097e35e2658880.mp4" muted autoplay loop playsinline aria-label="Starring Card" style="width:100%;height:100%;object-fit:cover;"></video></div>
         </div>
 
         <div class="vis-block">
@@ -1697,6 +1653,7 @@
 
         <div class="project-nav vis-nav">
           <a href="#work" data-nav-home="all">← Back to Work</a>
+          <a href="#project-catad" data-project="catad">Next: Tofu Cat Litter →</a>
         </div>
       </div>
     </section>
@@ -1704,90 +1661,23 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">Chelsea Film Festival<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">Chelsea Film Festival</h2>
         </div>
 
-        <!-- HERO -->
-        <div class="cff-hero" data-slot="hero-reel">
-          <div class="cff-display cff-hero-type"><span>14th Chelsea</span><span>Film Festival</span></div>
-          <div class="cff-hero-meta">
-            <span>Social Campaign 2026 · New York · Oct 14–18</span>
-          </div>
+        <p class="kc-meta"><span>Social Media Manager</span><span>Aug 2026 – present</span><span>Instagram · X · Facebook · LinkedIn</span></p>
+        <div class="shot" style="--ar:3240/1440;margin-top:24px;"><img src="assets/images/a7cf9a8664a252da8c5326934e8d001b.jpg" alt="14th Chelsea Film Festival key art, October 14–18 2026" style="width:100%;height:100%;object-fit:cover;"></div>
+
+        <p class="project-desc vis-desc">I run social for the Chelsea Film Festival, New York’s international festival for independent film. The work covers the 14th festival campaign, the Reel Magic Hour industry programme, awards announcements, partner and talent features, and release and distribution assets for feature films, designed and delivered in image and video across the festival’s channels.</p>
+
+        <div class="cff-pillars" style="margin-top:36px;">
+          <div class="cff-pillar"><span class="p-num">01</span><h4>Festival campaign</h4><p>Announcements, line-up, awards, reels and a grid built to read as one system.</p></div>
+          <div class="cff-pillar"><span class="p-num">02</span><h4>Partners &amp; talent</h4><p>Partner campaigns and featured-guest posts, each treated inside the festival frame.</p></div>
+          <div class="cff-pillar"><span class="p-num">03</span><h4>Film release</h4><p>Social assets for feature film release and distribution.</p></div>
+          <div class="cff-pillar"><span class="p-num">04</span><h4>Ongoing social</h4><p>Day-to-day content across four platforms, adapted per channel.</p></div>
         </div>
 
-        <p class="project-desc vis-desc">Social media for the 14th Annual Chelsea Film Festival, New York’s international festival for independent film. I designed the content system and visual presentation across the festival’s channels, and created and delivered assets for publishing — announcements, reels, partner campaigns and more, in both image and video.</p>
-
-        <div class="cff-section"><span class="num">01</span><h3>Instagram Grid</h3></div>
-        <div class="cff-feed">
-          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/4b330a94d7811aa0b9247a68811a5d4f.jpg" alt="Pinned tile 1 of the festival wordmark banner" style="object-position:0% 50%;" loading="lazy"></div>
-          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/4b330a94d7811aa0b9247a68811a5d4f.jpg" alt="Pinned tile 2 of the festival wordmark banner" style="object-position:50% 50%;" loading="lazy"></div>
-          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/4b330a94d7811aa0b9247a68811a5d4f.jpg" alt="Pinned tile 3 of the festival wordmark banner" style="object-position:100% 50%;" loading="lazy"></div>
-          <div class="cff-slot filled cff-contain" style="--ar: 3/4;"><img src="assets/d63e3aa270b67311a100ca7229be78e3.jpg" alt="CFF × Panavision: What if your next film was shot on Panavision?" loading="lazy"></div>
-          <div class="cff-slot filled" style="--ar: 3/4;"><img src="assets/6774ae26e28622a634ed1ccb990cc07c.jpg" alt="Kodak partnership carousel cover" loading="lazy"></div>
-          <div class="cff-slot filled" style="--ar: 3/4;"><img src="assets/fa744a9d06fe55421b836fb045d3f011.jpg" alt="Mastercard partnership carousel cover" loading="lazy"></div>
-        </div>
-
-        <div class="cff-section"><span class="num">02</span><h3>Short-Form Video</h3></div>
-        <div class="cff-reels">
-          <figure class="cff-reel" style="margin:0;">
-            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/0b0e4b00595243bdf4f59a2b0093e7ef.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Festival Announcement reel"></video></div>
-            <figcaption><b>Festival Announcement</b></figcaption>
-          </figure>
-          <figure class="cff-reel" style="margin:0;">
-            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/e433346709f6e7792a5d601a0cbafdc0.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Line-up Teaser reel"></video></div>
-            <figcaption><b>Line-up Teaser</b></figcaption>
-          </figure>
-          <figure class="cff-reel" style="margin:0;">
-            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/0c57fff53ab0c0fba5c162b6867b1d37.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Reel Magic Hour® Summit reel"></video></div>
-            <figcaption><b>Reel Magic Hour® Summit</b></figcaption>
-          </figure>
-          <div class="cff-editnotes" style="grid-column: span 1; padding-left: 8px;">
-            <p class="cff-sub" style="margin-top:0;">Edit Rules</p>
-            <ol class="cff-legend">
-              <li><b>Key info first</b>The date, name or brand is on screen within the opening seconds.</li>
-              <li><b>Built for sound-off</b>On-screen type and captions carry the message without audio.</li>
-              <li><b>Pace builds to a payoff</b>Quick cuts gather energy toward one reveal.</li>
-              <li><b>Safe-zone type</b>Text kept clear of the platform UI at the top and bottom of the 9:16 frame.</li>
-              <li><b>End on the brand</b>Each reel closes on the festival mark with dates or a call-to-action.</li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="cff-section"><span class="num">03</span><h3>Selected Partnership Campaigns</h3></div>
-
-        <p class="cff-sub" style="margin-top:8px;">CFF × Kodak</p>
-        <div class="cff-scroll">
-          
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/6774ae26e28622a634ed1ccb990cc07c.jpg" alt="Cover" loading="lazy"></div><figcaption><b>Cover</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/4499d22747ba151bf1fe2105f2384046.jpg" alt="The Odyssey" loading="lazy"></div><figcaption><b>01</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/c2c4bf04fff2944077a1b807799d8585.jpg" alt="Dunkirk" loading="lazy"></div><figcaption><b>02</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/54015a13ed2dda372f990e8f2017f452.jpg" alt="La La Land" loading="lazy"></div><figcaption><b>03</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/7a279d41a4e71aaccc4947d24f6f6d72.jpg" alt="Once Upon a Time in Hollywood" loading="lazy"></div><figcaption><b>04</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/cc30d9a78f9d9fea4860bd1933433415.jpg" alt="Sinners" loading="lazy"></div><figcaption><b>05</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/6d04ed41e1f2893fb652ac4be1ca19b8.jpg" alt="The Brutalist" loading="lazy"></div><figcaption><b>06</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/4f76203ae34114f74c4493b32a985f44.jpg" alt="Awards Reveal" loading="lazy"></div><figcaption><b>07</b></figcaption></figure>
-        </div>
-
-        <p class="cff-sub">CFF × Mastercard</p>
-        <div class="cff-scroll">
-          
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/fa744a9d06fe55421b836fb045d3f011.jpg" alt="Cover" loading="lazy"></div><figcaption><b>Cover</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/542bf25c7e8c42eaded314e9757827f6.jpg" alt="Red Carpet" loading="lazy"></div><figcaption><b>01</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/f08022802fd860761a540f83f12054b1.jpg" alt="Premiere Screening" loading="lazy"></div><figcaption><b>02</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/47f1bca18586b9604b451973aa084c6f.jpg" alt="Filmmakers" loading="lazy"></div><figcaption><b>03</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/9fb45a43dc200cb445563cceebbf75b4.jpg" alt="Q&amp;A" loading="lazy"></div><figcaption><b>04</b></figcaption></figure>
-          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/f16dc90648bd129f5e8135d346a03b10.jpg" alt="After-Party" loading="lazy"></div><figcaption><b>05</b></figcaption></figure>
-        </div>
-
-        <div class="cff-section"><span class="num">04</span><h3>Campaign System</h3></div>
-
-        <p class="cff-sub">Content Pillars</p>
-        <div class="cff-pillars">
-          <div class="cff-pillar"><span class="p-num">A</span><h4>Announce</h4><p>Festival news, dates and ticketing — the core updates audiences save and share.</p></div>
-          <div class="cff-pillar"><span class="p-num">B</span><h4>Line-up</h4><p>Films, filmmakers and events — content that builds anticipation toward the festival.</p></div>
-          <div class="cff-pillar"><span class="p-num">C</span><h4>Industry</h4><p>Summits, panels and industry programming for the professional audience.</p></div>
-          <div class="cff-pillar"><span class="p-num">D</span><h4>Partners</h4><p>Sponsor and partner campaigns — each partner given its own treatment inside the festival frame.</p></div>
-        </div>
+        <div class="cff-section"><span class="num">01</span><h3>System</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">The rules I set so every post reads as one festival: colour, type and formats.</p>
 
         <p class="cff-sub">Colour</p>
         <div class="cff-colors">
@@ -1828,32 +1718,190 @@
           <div class="cff-format"><div class="box" style="--ar: 1200/627; --h: 70px;">1.91:1</div><span><b>Adaptation Card</b></span></div>
         </div>
 
-        <div class="cff-section"><span class="num">05</span><h3>Cross-Platform Adaptation</h3></div>
-        <div class="cff-adapt">
-          <figure><img src="assets/bb90778bbd78154bbc078d931935a235.png" alt="Chelsea Film Festival × AbelCine partner card" loading="lazy"><figcaption>AbelCine</figcaption></figure>
-          <figure><img src="assets/33488970de70762db2ef601caf7aa553.png" alt="Chelsea Film Festival × Kodak partner card" loading="lazy"><figcaption>Kodak</figcaption></figure>
-          <figure><img src="assets/ae6f2cbbf0b0486be29ff1d0b963d84f.png" alt="Chelsea Film Festival × NAB Show New York partner card" loading="lazy"><figcaption>NAB Show New York</figcaption></figure>
-          <figure><img src="assets/4df6eb06e96063b31f61baa033304761.png" alt="Chelsea Film Festival × New York City partner card" loading="lazy"><figcaption>New York City Tourism</figcaption></figure>
+        <div class="cff-section"><span class="num">02</span><h3>Motion</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">Reels I edited and animated, built to the same system.</p>
+        <div class="cff-reels">
+          <figure class="cff-reel" style="margin:0;">
+            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/videos/5ddf7bf106cfcd003bb2cf1db8317594.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Festival Announcement reel"></video></div>
+            <figcaption><b>Festival Announcement</b></figcaption>
+          </figure>
+          <figure class="cff-reel" style="margin:0;">
+            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/videos/49215187475fb7bb51ddf9dfe2053b13.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Line-up Teaser reel"></video></div>
+            <figcaption><b>Line-up Teaser</b></figcaption>
+          </figure>
+          <figure class="cff-reel" style="margin:0;">
+            <div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/videos/8d3407c0989d4e8a9a6fcbd21c5f4e20.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Reel Magic Hour® Summit reel"></video></div>
+            <figcaption><b>Reel Magic Hour® Summit</b></figcaption>
+          </figure>
+          <div class="cff-editnotes" style="grid-column: span 1; padding-left: 8px;">
+            <p class="cff-sub" style="margin-top:0;">Edit Rules</p>
+            <ol class="cff-legend">
+              <li><b>Key info first</b>The date, name or brand is on screen within the opening seconds.</li>
+              <li><b>Built for sound-off</b>On-screen type and captions carry the message without audio.</li>
+              <li><b>Pace builds to a payoff</b>Quick cuts gather energy toward one reveal.</li>
+              <li><b>Safe-zone type</b>Text kept clear of the platform UI at the top and bottom of the 9:16 frame.</li>
+              <li><b>End on the brand</b>Each reel closes on the festival mark with dates or a call-to-action.</li>
+            </ol>
+          </div>
         </div>
 
+        <div class="cff-section"><span class="num">03</span><h3>Festival Identity on the Grid</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">How the pieces sit together on the Instagram profile.</p>
+        <div class="cff-feed">
+          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/images/a7cf9a8664a252da8c5326934e8d001b.jpg" alt="Pinned tile 1 of the festival wordmark banner" style="object-position:0% 50%;" loading="lazy"></div>
+          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/images/a7cf9a8664a252da8c5326934e8d001b.jpg" alt="Pinned tile 2 of the festival wordmark banner" style="object-position:50% 50%;" loading="lazy"></div>
+          <div class="cff-slot filled pinned" style="--ar: 3/4;"><img src="assets/images/a7cf9a8664a252da8c5326934e8d001b.jpg" alt="Pinned tile 3 of the festival wordmark banner" style="object-position:100% 50%;" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 3/4;"><img src="assets/images/6de69abe100e84076259d72f2a7e22ce.jpg" alt="Kodak partnership carousel cover" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 3/4;"><img src="assets/images/edc206dbfd3a1570fcf5b5001887ea97.jpg" alt="Mastercard partnership carousel cover" loading="lazy"></div>
+        </div>
+
+        <div class="cff-section"><span class="num">04</span><h3>Awards Announcements</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">One layout across 14 winners: headline, credit and film title in three weights of type, with the laurel lock-up at the bottom corner. The type moves to wherever each still has room.</p>
+        <p class="cff-sub" style="margin-top:8px;">US Shorts</p>
+        <div class="cff-awards">
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/566917a76bd480e9dcd62b86e19a971c.jpg" alt="Petite Prix for Best US Short Film: Peppa the Great" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/aa431dacbff147775340cf5e4f406f41.jpg" alt="Audience Award, US Shorts: The Dumbletons" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/b920197cbff1f7fe4fdb145a96f64357.jpg" alt="Best Actress, US Shorts: Dar Zuzovsky, Peppa the Great" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/e746ac279b18878588b9461dab04865f.jpg" alt="Best Actor, US Shorts: Bobby Soto, Inside These Walls" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/a1e416fc80e37ad73a340ef65de3b9a2.jpg" alt="Best Cinematography, US Shorts: Benjamin Handler, Homecoming" loading="lazy"></div>
+        </div>
+        <p class="cff-sub">Feature Films</p>
+        <div class="cff-awards">
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/8fa1cadf8774792d3458fe9b308d3f3c.jpg" alt="Grand Prix for Best Picture: Party USA" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/337ab4ee9e154550d545895265cbfa71.jpg" alt="Best Director: Jared Sprouse, Party USA" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/459702cc53573aa222f73a50b1d6d1a9.jpg" alt="Best Actress: Ainsley Seiger, Party USA" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/ee1a892eed08dcfa52cbeb07919e7d88.jpg" alt="Best Actor: Phillip Andre Botello, Party USA" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/a5db37a32b18356eb9a22cde48f2cead.jpg" alt="Best Cinematography: Meg White, Life Could Be a Dream" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/36708cdbad82dc527a1feb0e78a90e1a.jpg" alt="Best Young Actress in a Feature Film: Jada Lewis, Have You Seen Her" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/1490a513a37c938726e5fbadd0837131.jpg" alt="Best Young Actor: Sonny McGee, Life Could Be a Dream" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/b9a363e831fe484f1d53aef0a39d5a08.jpg" alt="Audience Award, Feature Films: No Room for Love" loading="lazy"></div>
+          <div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/931405e24d9b4f3c8ebae4be30843c7a.jpg" alt="Honorable Mention: Life Could Be a Dream" loading="lazy"></div>
+        </div>
+
+        <div class="cff-section"><span class="num">05</span><h3>Reel Magic Hour</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">The festival’s industry-talk programme: explainer stories, a speaker grid, and a Panel Two carousel presented by CapCut.</p>
+        <p class="cff-sub" style="margin-top:8px;">Announce</p>
+        <div class="cff-stories">
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/cf6e9867a391e1fffb811187f1d96cf9.jpg" alt="What is the Reel Magic Hour story" loading="lazy"></div><figcaption><b>What it is</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/eba608393ad8d7f5360a3e311c3fceb3.jpg" alt="How can I attend story" loading="lazy"></div><figcaption><b>How to attend</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/0368ed6e61b197034502bf75db94620d.jpg" alt="Reel Magic Hour 11th edition speaker grid story" loading="lazy"></div><figcaption><b>11th edition speakers</b></figcaption></figure>
+        </div>
+        <p class="cff-sub">Panel Two · Presented by CapCut</p>
+        <div class="cff-scroll">
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/0693d23549420d9f419dbe28b2bbb752.jpg" alt="Reel Magic Hour carousel cover, presented by CapCut" loading="lazy"></div><figcaption><b>Cover</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/1769ec8be61cc7d2f157955d64040f5c.jpg" alt="CapCut sponsor slide" loading="lazy"></div><figcaption><b>Sponsor</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/461a72ed1c023e72d637d81d0ce43b21.jpg" alt="Panel Two details: From Vision to Screen, Filmmaking in the Age of AI" loading="lazy"></div><figcaption><b>Details</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/0792c66f89595039a6f9a051ee75dac8.jpg" alt="Speaker card: Issa Sissako" loading="lazy"></div><figcaption><b>Speaker 01</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/b27c66407b47b821b951cfdc0eeaa713.jpg" alt="Speaker card: Jagger Waters" loading="lazy"></div><figcaption><b>Speaker 02</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/1f6d3e49771639794c95dcfa92422621.jpg" alt="Speaker card: Ana Kley" loading="lazy"></div><figcaption><b>Speaker 03</b></figcaption></figure>
+        </div>
+
+        <div class="cff-section"><span class="num">06</span><h3>Line-up &amp; Schedule</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">Stories for the line-up, daily schedules and opening night, cut over film stills.</p>
+        <div class="cff-stories">
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/1bc1338ef6c95c89cacb74d1c2fed6ac.jpg" alt="Discover the 2026 line-up story, figure by a misty lake" loading="lazy"></div><figcaption><b>Line-up</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/7c272f6fd25984f5d83d96bf3d783759.jpg" alt="Narrative Features schedule story" loading="lazy"></div><figcaption><b>Schedule · Narrative Features</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/a1c83bfd96e27854d582c96668ac7f32.jpg" alt="Narrative Feature Sunday schedule story" loading="lazy"></div><figcaption><b>Schedule · Sunday</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/c7a44822c4774971f64475f18f44dbfb.jpg" alt="Opening Night story, Wednesday October 14th 7:00 PM" loading="lazy"></div><figcaption><b>Opening Night</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><img src="assets/images/b8315b485c5b1850e7dc820ff2d2fab4.jpg" alt="Discover the 2026 line-up story, framed title" loading="lazy"></div><figcaption><b>Line-up</b></figcaption></figure>
+        </div>
+
+        <div class="cff-section"><span class="num">07</span><h3>Partner Campaigns</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">Carousels I designed for partners, one template per campaign.</p>
+
+        <p class="cff-sub" style="margin-top:8px;">CFF × Kodak</p>
+        <div class="cff-scroll">
+          
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/6de69abe100e84076259d72f2a7e22ce.jpg" alt="Cover" loading="lazy"></div><figcaption><b>Cover</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/1d71f61f02a4c0488a8f2c07d7457b92.jpg" alt="The Odyssey" loading="lazy"></div><figcaption><b>01</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/e6e1a95a661dfbfae11796409385f6a3.jpg" alt="Dunkirk" loading="lazy"></div><figcaption><b>02</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/7126e8f7919fc56c5f36e6ab6a5e054d.jpg" alt="La La Land" loading="lazy"></div><figcaption><b>03</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/0d13de3f1e0a8b7411552834dd0083f8.jpg" alt="Once Upon a Time in Hollywood" loading="lazy"></div><figcaption><b>04</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/6db66b771320018b93d87cc5f4474dbd.jpg" alt="Sinners" loading="lazy"></div><figcaption><b>05</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/447b731c75e79f696baf0ca9d8c6a9e3.jpg" alt="The Brutalist" loading="lazy"></div><figcaption><b>06</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/d760284336a78f4250842975216cc989.jpg" alt="Awards Reveal" loading="lazy"></div><figcaption><b>07</b></figcaption></figure>
+        </div>
+
+        <p class="cff-sub">CFF × Mastercard · Premiere night</p>
+        <div class="cff-scroll">
+          
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/edc206dbfd3a1570fcf5b5001887ea97.jpg" alt="Cover" loading="lazy"></div><figcaption><b>Cover</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/5372c0fe994879acc3f11ba71cccea8a.jpg" alt="Red Carpet" loading="lazy"></div><figcaption><b>01</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/ed9b492e5cfc19deeae48142d72f08d6.jpg" alt="Premiere Screening" loading="lazy"></div><figcaption><b>02</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/5e389b957c7f45b6bbffa3efd0c46dc2.jpg" alt="Filmmakers" loading="lazy"></div><figcaption><b>03</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/d7ec1a5eee1ebded1bc26b23fcde2ae0.jpg" alt="Q&amp;A" loading="lazy"></div><figcaption><b>04</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 4/5;"><img src="assets/images/2bd34b53123354e8eda4ab4c6700b608.jpg" alt="After-Party" loading="lazy"></div><figcaption><b>05</b></figcaption></figure>
+        </div>
+
+        <div class="cff-section"><span class="num">08</span><h3>On Site</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">The 14th edition key art on location at the venue.</p>
+        <div class="cff-onsite">
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 9/16;"><video src="assets/videos/4babe7ac5ddb8d4be02e59d8043b129b.mp4" muted autoplay loop playsinline controls preload="metadata" aria-label="Chelsea Film Festival banner at the venue"></video></div><figcaption><b>Venue banner</b></figcaption></figure>
+          <figure class="cff-reel" style="margin:0;"><div class="cff-slot filled" style="--ar: 2048/1366;"><img src="assets/images/84ccfea60f16054e20fe1db558304a79.jpg" alt="Printed 14th edition programme held at the festival" loading="lazy"></div><figcaption><b>Printed programme</b>Photo: Hayata Takeshita</figcaption></figure>
+        </div>
+
+        <div class="cff-section"><span class="num">09</span><h3>Adapted for LinkedIn</h3></div>
+        <p class="cff-lede" style="margin-top:16px;">The same system resized for LinkedIn partner announcements.</p>
+        <div class="cff-adapt">
+          <figure><img src="assets/images/d1a1acc57effc757c1d8cddb5277e445.png" alt="Chelsea Film Festival × AbelCine partner card" loading="lazy"><figcaption>AbelCine</figcaption></figure>
+          <figure><img src="assets/images/5298710f01e381ec6081472304e43ac7.png" alt="Chelsea Film Festival × Kodak partner card" loading="lazy"><figcaption>Kodak</figcaption></figure>
+          <figure><img src="assets/images/6b6d6988dac6837080422a7650e26f1e.png" alt="Chelsea Film Festival × NAB Show New York partner card" loading="lazy"><figcaption>NAB Show New York</figcaption></figure>
+          <figure><img src="assets/images/d4317436738f2e7bdacf54dd87f98f36.png" alt="Chelsea Film Festival × New York City partner card" loading="lazy"><figcaption>New York City Tourism</figcaption></figure>
+        </div>
+
+        
         <div class="project-nav vis-nav">
-          <a href="#work" data-nav-home="brand">← Back to Work</a>
+          <a href="#work" data-nav-home="all">← Back to Work</a>
+          <a href="#project-jianshan" data-project="jianshan">Next: Amitabha, A Monk is Human →</a>
         </div>
       </div>
     </section>
 
     <section class="project-page mm-page" id="project-magnet" data-project="magnet">
-      <div class="wrap lock-wrap">
-        <div class="lock-card">
-          <svg class="lock-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <h2 class="project-title">Magnet Media</h2>
-          <p class="lock-note">This project is password protected.</p>
-          <form class="lock-form" data-lock="magnet" autocomplete="off">
-            <input type="password" class="lock-input" placeholder="Password" aria-label="Password" required>
-            <button type="submit" class="lock-btn">Unlock</button>
-          </form>
-          <p class="lock-error" aria-live="polite"></p>
-          <a class="lock-back" href="#work" data-nav-home="brand">← Back to Work</a>
+      <div class="wrap al-canvas">
+
+        <div class="project-head">
+          <h2 class="project-title">Index Explains</h2>
+          <p class="mm-meta">Short-form motion content · B2B Campaign · LinkedIn</p>
+        </div>
+
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ie-logo-sym" viewBox="0 0 847 610"><path fill-rule="evenodd" d="M570.00 121.78 L569.25 121.98 L552.50 121.86 L551.00 121.41 L550.39 120.50 L550.39 39.25 L550.25 38.05 L549.75 37.18 L548.50 36.38 L545.75 35.98 L540.00 36.14 L470.00 36.02 L469.25 35.61 L468.80 35.00 L468.33 33.25 L468.30 18.00 L468.53 16.75 L469.00 15.97 L470.25 15.27 L472.50 15.14 L566.50 15.23 L569.25 15.28 L570.50 15.96 L571.05 17.00 L571.18 18.00 L571.19 119.50 L570.95 120.75 L570.00 121.78Z M39.00 181.03 L22.75 181.09 L20.83 180.25 L20.38 179.50 L20.13 178.25 L20.00 22.75 L20.21 21.75 L20.75 21.06 L22.00 20.34 L23.00 20.07 L25.25 20.27 L39.00 20.13 L41.25 21.09 L41.92 22.25 L41.82 177.25 L41.66 179.00 L41.25 180.01 L40.50 180.61 L39.00 181.03Z M234.00 183.77 L224.25 183.62 L219.00 183.01 L215.75 181.65 L213.00 181.17 L211.25 180.55 L209.25 179.38 L206.25 178.24 L204.50 176.99 L202.49 176.00 L201.27 174.75 L199.50 173.64 L196.19 170.75 L192.75 167.17 L190.33 164.25 L189.32 162.50 L188.15 161.25 L187.00 158.74 L185.45 156.75 L184.75 154.36 L183.18 151.75 L182.08 147.75 L180.87 145.25 L180.07 140.25 L179.14 137.00 L178.82 135.00 L178.27 129.50 L178.21 118.75 L178.88 112.00 L180.83 101.75 L182.35 98.25 L183.29 94.50 L184.75 92.57 L185.58 89.75 L186.80 88.25 L188.25 85.51 L189.65 83.75 L190.33 82.25 L191.88 80.75 L192.75 79.37 L195.29 76.75 L196.62 75.75 L197.55 74.50 L199.25 73.53 L200.50 72.14 L202.22 71.25 L204.12 69.75 L206.50 68.72 L208.25 67.52 L211.50 66.43 L214.50 65.02 L217.25 64.39 L221.25 63.91 L225.25 62.84 L229.50 62.52 L233.75 62.61 L239.00 63.79 L245.50 64.83 L248.99 66.50 L251.00 67.20 L253.19 68.75 L255.75 69.89 L260.50 74.01 L262.00 76.23 L264.25 76.86 L265.11 76.75 L265.50 76.06 L265.60 75.00 L265.39 71.00 L265.46 22.00 L266.50 20.86 L268.25 20.14 L279.00 20.32 L281.25 20.14 L283.50 20.37 L284.57 21.25 L284.94 22.75 L284.89 177.25 L284.58 179.75 L283.75 180.76 L281.75 181.11 L271.25 181.03 L268.25 181.20 L267.23 181.00 L266.17 180.25 L265.70 179.25 L265.39 177.25 L265.40 173.50 L265.66 171.00 L265.25 170.34 L264.50 170.19 L261.75 171.20 L260.05 173.50 L258.49 174.50 L257.00 175.85 L254.90 177.00 L253.25 178.35 L250.95 179.25 L248.50 180.76 L244.49 181.75 L241.00 183.10 L234.00 183.77Z M161.00 181.02 L145.75 181.04 L144.75 180.63 L144.15 179.50 L144.01 103.75 L143.68 100.50 L142.91 98.25 L141.56 92.25 L138.99 88.00 L137.75 86.86 L136.75 85.46 L135.26 84.50 L133.75 83.12 L129.75 81.05 L128.04 80.50 L125.00 80.03 L119.75 79.78 L115.75 79.89 L109.50 80.65 L102.25 83.41 L100.33 84.75 L98.50 85.64 L95.64 88.00 L94.70 89.25 L93.42 90.25 L92.50 91.82 L90.99 93.50 L89.90 96.00 L88.56 98.00 L86.76 105.75 L86.56 109.75 L86.61 177.25 L86.34 179.50 L85.55 180.75 L84.25 181.18 L80.25 180.96 L71.00 181.08 L69.00 180.83 L68.11 180.25 L67.78 179.25 L67.64 177.00 L67.55 68.50 L67.81 67.25 L68.50 66.40 L69.50 65.96 L70.75 65.78 L75.75 65.93 L84.00 65.73 L85.00 65.95 L86.13 67.00 L86.65 68.25 L86.25 75.25 L86.75 76.15 L87.75 76.42 L90.25 75.42 L93.25 72.35 L95.57 71.00 L97.00 69.70 L99.34 68.75 L101.50 67.28 L104.39 66.50 L107.00 65.08 L110.50 64.37 L114.50 63.96 L119.00 62.78 L123.25 62.53 L128.50 62.73 L130.25 63.00 L133.00 63.97 L136.25 64.32 L139.00 64.95 L142.26 66.50 L144.75 67.29 L151.88 72.25 L153.01 73.75 L154.68 75.25 L155.51 76.75 L157.25 79.00 L158.27 81.25 L159.57 83.25 L161.94 91.00 L162.42 94.50 L162.60 102.50 L162.62 177.75 L162.25 180.22 L161.75 180.77 L161.00 181.02Z M361.00 183.76 L353.50 183.79 L345.25 183.21 L343.25 182.77 L341.00 181.85 L335.75 180.70 L333.50 179.43 L330.00 178.26 L328.00 176.75 L325.64 175.75 L324.33 174.50 L322.73 173.75 L321.27 172.25 L319.50 171.05 L315.44 167.00 L314.20 165.25 L312.75 163.76 L311.95 162.25 L310.66 161.00 L309.75 158.88 L308.14 156.75 L307.25 154.24 L305.75 151.66 L304.71 147.75 L303.22 144.50 L302.66 140.25 L301.62 136.50 L300.82 130.25 L300.62 124.00 L300.76 118.00 L301.32 112.00 L301.78 109.25 L302.71 106.00 L303.12 102.00 L304.77 98.25 L305.66 94.25 L307.00 92.22 L308.23 89.25 L309.75 87.17 L310.77 84.75 L312.00 83.54 L313.00 81.83 L314.23 80.75 L315.25 79.24 L317.62 76.75 L319.00 75.75 L320.03 74.50 L321.75 73.53 L322.81 72.25 L324.75 71.29 L326.50 70.00 L329.45 68.75 L331.25 67.49 L335.36 66.25 L337.75 65.13 L341.75 64.33 L346.25 63.79 L349.75 62.88 L355.25 62.52 L360.75 62.64 L365.00 63.63 L373.46 65.00 L375.00 65.48 L377.00 66.51 L380.00 67.39 L382.07 68.75 L384.75 69.84 L386.02 71.00 L388.00 72.12 L391.00 74.65 L395.00 78.74 L396.25 80.55 L397.54 81.75 L398.50 83.54 L399.58 84.75 L400.88 87.75 L402.39 90.00 L403.32 92.75 L404.44 94.50 L405.75 99.94 L407.20 103.75 L407.87 109.75 L408.75 113.75 L409.25 118.73 L409.55 127.25 L409.25 127.88 L408.75 128.24 L407.00 128.58 L323.25 128.45 L321.53 128.75 L320.50 129.63 L320.09 130.50 L319.91 132.75 L321.53 142.00 L322.86 144.50 L324.08 148.25 L326.50 152.32 L327.75 153.52 L328.75 155.27 L330.25 156.48 L331.09 157.75 L332.63 158.75 L333.75 160.11 L337.64 162.75 L340.25 163.72 L342.44 165.00 L346.75 165.89 L351.25 167.14 L357.25 167.42 L361.25 167.12 L365.25 166.02 L370.25 165.00 L372.95 163.50 L375.50 162.52 L377.25 161.13 L379.00 160.13 L380.13 158.75 L381.54 157.75 L382.58 156.25 L384.00 155.00 L385.00 153.14 L386.75 150.81 L387.44 148.25 L388.00 147.07 L389.50 145.23 L390.25 144.68 L393.75 144.46 L404.50 144.46 L406.25 144.58 L407.00 145.11 L407.42 146.75 L407.18 148.25 L405.69 151.00 L404.54 155.00 L403.18 157.00 L402.25 159.18 L400.93 160.75 L399.75 163.13 L398.50 164.52 L397.50 166.15 L396.01 167.50 L395.21 168.75 L393.80 169.75 L392.96 171.00 L391.32 172.25 L390.17 173.50 L388.25 174.50 L387.00 175.67 L384.00 177.23 L382.75 178.22 L379.48 179.50 L377.25 180.70 L372.70 181.75 L369.16 183.00 L361.00 183.76Z M523.00 181.55 L521.50 181.72 L503.50 181.62 L501.25 181.43 L500.35 181.00 L499.00 179.16 L497.75 177.93 L497.00 176.49 L495.69 175.00 L494.35 172.75 L493.13 171.50 L492.25 169.71 L490.69 168.25 L489.84 166.50 L485.79 161.50 L485.00 159.93 L483.66 158.50 L482.75 156.89 L481.00 154.78 L480.00 153.01 L478.75 151.88 L477.92 150.25 L476.49 148.75 L475.00 146.08 L473.75 144.89 L472.75 143.09 L471.58 142.00 L470.25 139.39 L469.50 138.72 L468.25 138.48 L466.76 138.75 L465.75 139.65 L464.61 142.00 L463.25 143.25 L462.42 144.75 L461.00 146.28 L460.00 148.05 L458.50 149.77 L457.33 151.75 L456.24 152.75 L455.04 154.75 L453.83 156.00 L452.39 158.25 L451.07 159.75 L450.27 161.25 L448.94 162.50 L448.15 164.00 L446.75 165.46 L445.47 167.50 L444.00 169.11 L443.04 171.00 L441.75 172.17 L440.87 173.75 L439.50 175.19 L438.26 177.25 L436.90 178.75 L435.50 180.85 L434.50 181.32 L432.50 181.66 L420.50 181.52 L414.50 181.69 L412.68 181.25 L412.37 180.75 L412.41 180.25 L413.75 177.77 L415.00 176.71 L416.47 174.25 L418.00 172.55 L418.75 171.07 L420.09 169.75 L423.64 164.50 L424.87 163.25 L425.78 161.50 L427.10 160.25 L428.12 158.50 L429.75 156.76 L431.00 154.66 L432.25 153.26 L433.20 151.50 L434.27 150.50 L435.47 148.50 L436.75 147.15 L438.00 145.12 L439.26 143.75 L440.25 142.00 L441.57 140.75 L442.75 138.86 L444.00 137.59 L445.32 135.25 L446.51 134.00 L447.50 132.21 L448.91 130.75 L449.75 129.21 L451.42 127.25 L452.49 125.50 L454.00 124.01 L454.34 122.50 L454.09 120.75 L453.62 119.75 L452.29 118.50 L451.21 116.75 L450.00 115.46 L449.00 113.56 L447.50 111.88 L446.37 110.00 L444.99 108.75 L444.00 106.84 L442.89 105.75 L441.89 104.00 L437.75 98.99 L436.98 97.50 L435.60 96.00 L434.75 94.41 L432.75 92.02 L432.00 90.68 L430.54 89.25 L429.73 87.75 L428.40 86.25 L427.00 83.78 L425.75 82.60 L424.75 80.85 L423.50 79.70 L422.50 77.93 L416.37 70.00 L415.25 68.06 L413.75 66.42 L412.71 64.25 L412.68 63.50 L412.94 63.00 L413.50 62.68 L414.50 62.55 L432.25 62.66 L434.50 62.82 L435.50 63.22 L438.07 66.00 L439.50 68.44 L440.60 69.50 L441.75 71.49 L442.96 72.75 L444.25 75.00 L445.58 76.50 L446.75 78.32 L448.04 79.50 L448.87 81.25 L450.00 82.37 L451.48 84.75 L452.83 86.25 L453.75 88.04 L455.09 89.25 L456.00 91.06 L457.50 92.85 L458.60 94.75 L459.92 96.00 L460.91 97.75 L462.25 99.08 L463.25 100.98 L465.00 103.11 L465.78 104.75 L466.75 105.41 L468.50 105.65 L469.54 105.50 L470.31 105.00 L471.50 102.80 L472.93 101.25 L474.07 99.25 L475.25 98.07 L476.23 96.25 L477.54 95.00 L478.68 93.25 L480.09 91.75 L481.25 89.67 L482.51 88.25 L483.50 86.38 L484.76 85.25 L488.39 80.00 L489.75 78.62 L490.75 76.86 L492.21 75.50 L493.00 73.94 L494.75 71.90 L495.54 70.25 L496.84 69.00 L497.75 67.38 L500.75 63.96 L502.50 62.81 L503.50 62.55 L521.50 62.58 L522.75 62.77 L523.50 63.14 L523.62 64.25 L522.37 66.75 L521.00 68.18 L520.16 69.75 L518.75 71.27 L517.59 73.25 L516.00 75.06 L514.75 77.13 L513.75 78.06 L512.78 79.75 L511.70 80.75 L510.40 82.75 L509.00 84.18 L507.75 86.46 L506.71 87.50 L505.55 89.50 L501.77 94.00 L500.61 96.25 L499.36 97.50 L498.49 99.00 L497.08 100.50 L494.65 103.75 L493.50 105.81 L492.23 107.00 L491.24 108.75 L489.94 110.00 L488.50 112.41 L487.11 114.00 L486.25 115.60 L485.00 116.84 L484.00 118.55 L482.75 119.79 L482.10 121.25 L481.84 122.75 L482.33 124.25 L483.75 125.62 L487.48 131.00 L488.75 132.28 L489.75 134.10 L490.88 135.25 L492.00 137.23 L493.96 139.50 L494.69 140.75 L496.06 142.00 L496.98 143.75 L500.75 148.51 L501.92 150.50 L503.18 151.75 L504.00 153.31 L505.50 155.12 L506.75 157.10 L508.13 158.50 L509.00 160.07 L510.25 161.26 L511.04 162.75 L512.50 164.37 L513.89 166.75 L515.25 168.19 L516.22 169.75 L517.47 171.00 L521.00 176.38 L522.62 178.00 L524.04 180.50 L523.75 181.25 L523.00 181.55Z M235.40 167.25 L236.50 167.07 L239.25 166.07 L244.13 165.00 L248.75 162.57 L250.50 161.02 L252.00 160.13 L253.25 158.58 L254.41 157.75 L255.25 156.40 L256.75 155.10 L257.53 153.50 L259.24 151.25 L260.25 148.68 L261.69 146.25 L262.67 142.50 L263.97 139.50 L264.49 136.25 L265.45 124.75 L264.76 113.00 L263.82 106.50 L262.46 103.75 L261.69 100.50 L260.25 98.11 L259.10 95.25 L257.75 93.57 L256.75 91.72 L254.25 88.75 L250.91 85.75 L247.11 83.25 L244.00 82.12 L241.00 80.58 L234.75 79.83 L227.25 80.01 L221.75 80.97 L219.75 82.13 L217.00 83.11 L214.84 84.75 L213.25 85.58 L208.50 90.00 L207.50 91.46 L206.41 92.50 L205.24 94.50 L203.80 96.25 L202.75 98.91 L201.48 100.75 L200.34 105.00 L199.19 107.00 L198.75 108.42 L197.61 117.00 L197.29 121.25 L197.17 124.75 L197.52 128.75 L198.95 139.00 L200.49 142.25 L201.44 146.00 L202.82 148.00 L203.96 150.75 L205.05 152.00 L206.50 154.50 L209.00 157.40 L211.50 159.89 L213.24 161.00 L214.98 162.50 L217.28 163.50 L219.69 165.00 L228.74 167.25 L231.75 167.43 L235.40 167.25Z M388.01 112.25 L388.89 112.00 L389.54 111.50 L390.17 109.75 L390.10 107.75 L389.03 101.75 L388.75 100.90 L387.42 98.75 L386.50 96.13 L385.18 94.50 L384.03 92.50 L379.50 87.81 L378.00 86.87 L376.66 85.50 L372.81 83.25 L369.25 82.12 L366.25 80.67 L360.25 79.90 L353.25 79.80 L349.50 80.06 L345.50 80.70 L344.00 81.20 L342.25 82.14 L338.51 83.25 L336.50 84.81 L334.00 85.79 L332.80 87.00 L331.24 88.00 L330.00 89.48 L328.75 90.39 L327.87 91.75 L326.53 92.75 L323.95 96.50 L322.84 99.25 L321.53 101.50 L320.05 108.25 L320.16 110.00 L320.63 111.25 L321.50 111.98 L323.00 112.29 L388.01 112.25Z M232.25 479.02 L230.25 478.89 L229.32 478.50 L226.75 475.07 L225.92 473.50 L224.76 468.50 L225.42 465.00 L226.55 450.00 L226.90 448.25 L228.00 445.11 L228.89 437.25 L230.29 432.50 L231.55 423.50 L232.86 418.75 L233.67 412.25 L234.94 408.50 L236.23 400.00 L237.71 395.00 L238.75 387.02 L240.00 382.58 L240.60 378.25 L240.47 377.00 L240.05 376.25 L238.50 375.71 L229.75 375.85 L225.50 375.40 L224.10 375.00 L221.75 373.87 L217.75 372.86 L216.25 371.71 L213.27 370.50 L211.50 369.03 L209.50 368.08 L208.50 366.85 L206.50 365.59 L200.50 360.13 L198.00 357.09 L196.75 354.49 L196.00 354.10 L195.00 354.05 L193.95 354.50 L191.96 356.75 L190.80 358.75 L189.50 359.97 L188.75 361.35 L187.00 363.37 L186.00 365.30 L184.50 366.68 L183.75 368.24 L182.50 369.37 L178.68 374.75 L177.45 376.00 L176.50 377.75 L175.25 378.92 L174.04 381.00 L172.70 382.25 L171.50 384.38 L170.25 385.65 L169.33 387.25 L168.00 388.57 L166.91 390.25 L164.02 393.50 L162.32 394.25 L161.00 394.46 L145.25 394.34 L143.50 394.11 L142.75 393.46 L142.63 392.75 L142.88 392.00 L143.88 391.00 L144.81 389.50 L146.12 388.25 L147.25 386.37 L148.75 384.69 L149.90 382.75 L151.08 381.50 L152.00 379.84 L153.16 378.75 L154.45 376.75 L155.75 375.49 L156.98 373.00 L158.25 371.77 L159.25 369.98 L160.50 368.96 L161.75 366.92 L163.00 365.58 L164.20 363.50 L165.50 362.18 L166.46 360.50 L167.82 359.25 L168.55 357.75 L170.25 355.69 L171.27 353.75 L172.65 352.50 L173.58 350.75 L174.79 349.75 L176.25 347.50 L177.75 345.75 L178.53 344.25 L179.82 343.00 L180.79 341.25 L182.25 339.95 L182.76 338.25 L182.42 336.00 L180.82 334.75 L179.75 333.00 L178.50 331.91 L177.50 329.65 L176.13 328.00 L175.00 325.97 L173.62 324.50 L172.55 322.25 L171.35 321.00 L170.00 318.87 L168.86 317.75 L167.88 315.75 L166.50 314.32 L165.47 312.50 L164.00 310.86 L162.79 308.75 L161.50 307.32 L160.68 305.50 L159.29 304.00 L158.25 302.21 L156.90 301.00 L155.75 299.25 L154.50 298.22 L153.50 296.10 L149.55 290.75 L148.24 285.75 L148.02 284.00 L148.20 282.50 L149.50 278.67 L151.50 276.38 L154.00 274.00 L157.75 271.96 L160.00 271.47 L163.25 271.39 L164.50 271.61 L166.25 272.48 L169.00 275.39 L170.50 277.67 L171.83 278.75 L172.62 280.50 L174.00 282.11 L175.23 284.75 L176.51 286.00 L177.50 287.91 L178.75 289.18 L179.61 290.75 L181.27 292.75 L182.50 295.06 L185.94 299.50 L187.00 301.58 L188.49 303.00 L189.50 305.05 L193.34 309.75 L194.45 311.75 L195.54 312.75 L196.75 314.63 L198.25 316.10 L199.25 316.79 L200.25 317.00 L201.00 316.84 L201.50 316.42 L202.32 314.75 L203.75 313.25 L204.82 311.50 L206.25 309.83 L207.36 307.75 L208.50 306.62 L209.50 304.99 L210.81 303.75 L212.25 301.48 L213.50 299.99 L214.41 298.25 L215.87 297.00 L216.50 295.71 L218.25 293.73 L219.50 291.58 L220.75 290.35 L221.67 288.50 L222.83 287.50 L224.00 285.64 L225.68 283.75 L226.71 282.00 L228.00 280.65 L229.00 278.80 L230.30 277.75 L231.25 276.55 L232.75 276.14 L250.00 276.14 L251.75 276.58 L252.01 277.00 L251.97 277.75 L251.02 279.75 L249.50 281.20 L248.25 283.33 L246.92 284.75 L246.10 286.25 L244.75 287.50 L243.97 289.00 L242.75 290.25 L241.00 292.80 L239.75 294.16 L238.92 295.75 L237.70 296.75 L236.52 298.75 L235.25 299.94 L231.63 305.25 L230.41 306.50 L229.50 308.05 L225.50 313.02 L224.32 315.00 L223.20 316.00 L222.00 317.97 L220.71 319.00 L219.50 321.19 L218.13 322.75 L217.05 324.50 L215.75 325.84 L214.99 327.25 L213.53 328.75 L212.75 330.14 L211.27 331.75 L210.81 332.75 L210.66 334.00 L210.87 335.00 L212.70 336.50 L213.50 337.86 L214.75 338.78 L215.75 340.29 L217.18 341.50 L218.25 342.94 L219.50 343.82 L220.60 345.25 L222.21 346.25 L223.50 347.65 L225.92 348.75 L227.50 349.90 L228.50 350.23 L233.25 350.60 L237.00 350.28 L238.00 349.86 L239.25 348.75 L241.95 347.25 L246.95 342.00 L248.25 339.88 L249.50 338.43 L250.50 336.37 L251.78 335.00 L253.00 332.27 L254.11 331.00 L255.50 327.98 L256.82 326.25 L257.58 323.75 L259.00 321.63 L260.17 318.25 L261.47 316.50 L262.46 313.75 L263.87 312.00 L264.75 309.76 L266.34 307.75 L267.50 305.15 L271.00 300.66 L272.28 298.50 L273.75 297.15 L274.63 295.75 L276.05 294.75 L277.25 293.40 L279.09 292.25 L284.00 288.29 L286.25 287.32 L288.09 286.00 L290.69 285.00 L292.50 283.66 L295.98 282.75 L299.75 281.12 L312.00 279.24 L316.25 278.91 L320.50 279.00 L330.25 281.26 L332.65 282.75 L334.75 283.67 L336.00 285.00 L337.68 286.00 L340.00 288.50 L340.81 290.00 L342.15 291.25 L343.11 293.25 L344.75 295.85 L345.50 299.44 L346.55 301.25 L347.17 303.25 L347.63 308.00 L348.25 311.50 L348.39 319.50 L348.19 325.00 L348.50 325.54 L349.25 325.96 L352.00 326.10 L354.50 324.55 L357.75 323.34 L359.14 321.75 L360.00 320.31 L361.28 312.50 L362.75 308.25 L363.34 302.75 L364.75 298.91 L365.63 294.00 L366.08 292.25 L367.25 289.43 L368.11 284.75 L369.75 281.00 L370.57 276.75 L372.00 274.22 L372.95 270.25 L374.45 267.25 L375.41 263.50 L376.75 260.94 L377.56 258.00 L379.25 254.57 L380.29 251.50 L381.59 249.25 L382.68 246.25 L384.00 244.49 L385.00 242.10 L386.37 240.25 L387.24 238.00 L388.66 236.50 L389.75 234.11 L391.12 232.50 L392.25 230.51 L395.76 226.50 L397.25 224.19 L398.75 222.87 L399.70 221.50 L400.98 220.50 L402.16 218.75 L406.00 215.62 L407.21 214.25 L409.75 212.86 L411.50 211.36 L413.50 210.58 L415.50 209.21 L417.25 208.67 L420.00 208.24 L423.25 206.94 L430.25 206.85 L437.75 209.12 L440.85 211.50 L441.75 212.88 L443.00 213.98 L445.10 217.75 L445.73 219.50 L446.16 222.50 L446.27 228.75 L445.68 235.75 L443.75 242.51 L443.12 247.25 L441.74 250.25 L440.61 255.00 L439.32 257.00 L438.25 260.78 L436.82 263.00 L435.84 266.25 L434.67 268.00 L433.47 271.00 L432.27 272.75 L431.00 275.62 L429.75 277.32 L428.56 280.00 L427.25 281.81 L426.26 284.00 L424.80 285.50 L424.00 287.39 L422.50 289.18 L421.48 291.25 L420.25 292.60 L419.00 294.69 L417.66 296.25 L416.64 298.25 L415.38 299.50 L414.26 301.25 L412.75 302.90 L411.50 304.95 L409.25 307.90 L408.04 309.00 L407.09 310.50 L405.75 311.63 L404.98 313.00 L403.50 314.22 L402.24 316.00 L397.25 321.48 L389.00 329.49 L387.08 331.00 L386.00 332.21 L384.50 333.26 L383.00 334.88 L381.63 335.75 L380.57 337.00 L379.00 337.97 L378.65 338.50 L377.90 342.00 L376.82 352.50 L376.84 354.75 L377.76 361.25 L379.35 367.75 L381.75 371.40 L385.00 374.20 L388.00 374.98 L391.25 375.26 L394.00 375.00 L399.00 374.07 L401.75 372.53 L404.75 371.45 L406.45 370.00 L408.00 369.17 L409.00 367.85 L410.87 366.50 L411.42 365.25 L411.83 363.00 L411.42 355.50 L411.88 349.25 L412.75 346.15 L413.90 338.25 L415.40 334.25 L416.36 330.25 L417.75 327.74 L418.73 324.50 L420.00 322.78 L421.06 320.25 L422.28 318.75 L423.50 315.89 L424.95 314.25 L425.58 312.75 L427.25 311.31 L428.50 309.19 L431.00 305.98 L432.05 305.00 L433.25 303.08 L434.61 302.00 L435.67 300.50 L437.00 299.54 L438.00 297.96 L439.31 297.00 L440.50 295.64 L441.89 294.75 L443.00 293.36 L447.82 290.00 L449.50 288.40 L451.48 287.25 L452.51 286.25 L455.53 285.00 L457.00 283.73 L459.75 282.74 L462.00 281.30 L465.93 280.25 L468.25 279.17 L470.75 278.54 L482.75 277.31 L490.50 278.26 L492.75 278.89 L496.06 281.50 L496.39 282.25 L496.85 285.00 L497.75 286.07 L500.00 286.88 L504.75 286.98 L510.00 287.92 L511.25 288.66 L513.00 290.47 L513.41 291.25 L513.69 293.75 L514.75 296.50 L514.66 299.25 L513.62 303.75 L512.80 311.75 L511.74 315.25 L511.25 318.03 L510.30 326.50 L508.75 332.85 L507.88 341.50 L506.47 346.75 L505.67 353.75 L504.19 361.50 L504.49 364.50 L506.29 368.75 L507.07 369.50 L510.00 370.48 L512.75 370.69 L518.50 369.22 L520.10 368.00 L522.75 366.71 L524.00 365.49 L526.00 364.27 L527.25 362.89 L529.25 361.89 L531.00 359.85 L532.30 355.75 L533.91 340.00 L535.48 335.00 L536.33 329.25 L537.94 324.75 L538.81 320.25 L540.23 317.00 L541.02 313.00 L542.50 309.85 L543.57 305.75 L545.00 303.24 L546.00 299.69 L547.25 297.53 L548.46 294.25 L549.75 292.65 L550.69 290.50 L552.14 288.75 L553.24 286.50 L554.54 285.25 L555.75 283.57 L559.25 281.23 L561.25 280.69 L566.50 279.90 L569.75 280.07 L574.25 281.00 L575.25 281.44 L578.00 283.52 L579.75 285.88 L580.09 286.75 L580.08 288.50 L579.70 290.00 L578.74 291.75 L577.61 295.00 L576.25 296.75 L575.10 299.75 L573.75 301.79 L572.75 305.06 L571.25 307.91 L570.25 311.93 L568.82 314.25 L568.38 317.25 L566.80 320.50 L565.46 326.25 L564.09 329.25 L563.29 333.75 L561.70 338.25 L559.06 354.75 L559.16 363.50 L559.52 364.50 L560.75 366.15 L561.93 369.00 L563.03 370.00 L564.25 371.69 L568.25 373.65 L570.25 374.10 L574.00 374.17 L576.25 373.79 L578.75 372.55 L581.75 371.63 L584.00 370.07 L586.50 369.04 L587.75 367.90 L590.25 366.72 L591.75 365.41 L594.67 364.00 L598.00 359.90 L598.40 358.25 L598.53 353.25 L598.88 349.75 L600.09 343.50 L601.19 334.00 L602.81 328.50 L603.60 323.00 L605.11 319.00 L606.18 313.25 L607.50 309.86 L608.41 306.00 L609.78 302.75 L610.79 298.75 L612.33 296.50 L613.39 291.25 L614.75 289.03 L615.75 286.25 L617.15 285.00 L618.00 283.42 L620.50 281.27 L626.50 279.16 L629.00 278.90 L631.00 279.23 L635.25 281.52 L636.01 282.75 L637.51 284.25 L638.21 286.75 L638.13 290.25 L637.67 293.25 L636.13 296.50 L635.25 300.79 L633.89 304.25 L632.78 310.25 L631.39 313.25 L630.71 317.50 L629.62 320.50 L629.00 323.09 L627.93 330.25 L626.50 333.60 L626.34 335.25 L626.57 337.25 L627.00 337.97 L627.75 338.21 L628.65 337.75 L629.93 335.50 L631.25 334.22 L632.38 331.50 L633.97 329.50 L635.00 327.32 L636.25 326.01 L637.21 324.25 L638.50 322.95 L639.75 320.73 L641.03 319.25 L642.00 317.31 L646.00 312.36 L647.00 310.58 L648.26 309.50 L649.26 307.75 L650.50 306.61 L651.75 304.85 L653.00 303.93 L653.79 302.75 L655.00 301.71 L656.00 300.38 L658.75 297.57 L663.47 293.00 L664.91 292.00 L665.88 290.75 L667.50 289.78 L668.75 288.44 L670.40 287.50 L671.83 286.25 L674.41 285.00 L676.00 283.55 L678.25 282.75 L680.25 281.34 L686.50 279.38 L692.00 278.58 L696.25 278.98 L701.75 281.45 L704.94 284.25 L706.57 287.25 L707.59 290.00 L708.33 295.50 L707.91 298.25 L707.83 302.50 L706.98 307.50 L705.76 310.75 L704.81 315.25 L703.33 319.00 L702.59 322.75 L701.18 325.50 L699.82 331.00 L698.75 333.05 L697.67 337.25 L696.34 340.00 L695.32 345.00 L694.00 347.63 L693.06 352.00 L691.43 356.25 L690.78 361.25 L690.58 368.25 L691.00 369.80 L691.75 371.19 L692.50 371.63 L693.75 371.77 L697.00 371.29 L699.50 370.03 L702.50 369.22 L704.65 367.75 L707.49 366.75 L709.00 365.46 L711.25 364.33 L715.25 360.92 L716.62 358.25 L718.00 356.32 L718.92 353.75 L720.25 352.11 L721.48 349.50 L722.69 347.75 L723.81 344.75 L725.25 343.08 L726.00 340.81 L727.50 338.82 L728.73 335.75 L730.17 333.75 L730.93 331.50 L732.33 329.25 L733.24 326.75 L734.98 324.50 L735.75 322.16 L737.07 320.00 L737.94 317.50 L739.50 315.06 L740.68 312.00 L742.14 309.75 L742.90 307.50 L744.46 305.25 L745.25 302.76 L746.84 300.50 L747.75 297.90 L749.25 295.74 L750.00 293.30 L751.50 291.22 L752.70 288.00 L754.80 284.25 L756.40 282.75 L757.31 281.25 L758.95 280.00 L760.25 278.57 L765.50 276.60 L768.25 276.20 L771.00 276.23 L773.00 276.61 L773.88 277.00 L775.09 278.00 L777.00 278.86 L779.36 280.75 L781.50 284.49 L781.86 287.00 L781.67 292.00 L781.34 293.25 L780.25 295.35 L779.39 297.75 L777.97 300.25 L777.64 302.75 L777.83 305.50 L778.25 306.45 L779.39 307.75 L780.00 309.53 L780.59 310.50 L781.75 311.78 L783.00 313.75 L784.25 314.98 L785.18 316.75 L786.46 318.00 L787.44 319.50 L789.46 321.75 L790.21 323.00 L791.28 324.00 L792.45 326.00 L793.75 327.28 L794.75 329.24 L796.25 331.05 L797.25 332.96 L798.60 334.25 L799.50 336.06 L801.25 338.43 L802.10 340.25 L803.25 341.71 L804.38 344.75 L805.72 346.75 L807.97 354.25 L808.30 357.00 L807.94 363.00 L807.58 364.75 L806.69 367.00 L806.19 369.50 L806.23 370.50 L806.50 371.09 L807.50 371.62 L808.62 371.50 L810.03 370.25 L812.75 369.20 L814.25 367.85 L816.49 366.75 L817.75 365.55 L819.89 364.25 L822.97 361.75 L824.08 360.50 L825.95 359.00 L826.99 357.75 L828.25 356.87 L829.25 355.54 L831.00 354.74 L833.00 355.10 L834.00 355.58 L834.65 356.25 L835.09 358.00 L835.25 362.00 L837.13 366.75 L837.46 370.00 L836.79 373.00 L836.66 374.75 L834.16 379.25 L830.09 382.75 L828.16 383.75 L826.50 385.14 L824.26 386.00 L822.50 387.33 L819.00 388.37 L816.75 389.71 L812.45 390.75 L808.50 392.35 L804.75 392.86 L798.25 394.67 L793.00 395.27 L786.75 395.57 L782.50 396.39 L779.25 396.32 L773.75 396.97 L765.12 396.50 L761.24 395.75 L751.75 394.60 L747.50 393.13 L743.67 392.25 L740.91 390.75 L738.25 389.99 L735.50 388.32 L733.25 387.56 L731.17 386.00 L729.00 384.94 L727.81 383.75 L726.16 382.75 L724.75 381.06 L723.75 380.78 L722.50 381.12 L720.67 382.50 L718.11 383.75 L716.50 385.20 L713.54 386.00 L712.00 387.49 L709.00 388.35 L706.70 389.75 L703.16 390.75 L700.00 392.35 L695.25 393.08 L692.25 394.41 L687.00 395.04 L681.25 395.16 L676.00 394.42 L670.75 392.10 L668.50 390.10 L667.25 388.18 L665.92 387.00 L665.25 384.41 L663.97 382.50 L663.58 381.50 L663.15 372.75 L663.56 364.25 L664.00 361.97 L665.25 358.69 L665.78 354.00 L667.50 349.28 L668.57 344.25 L670.00 341.50 L670.86 337.50 L672.25 334.49 L673.35 328.75 L674.75 325.83 L675.65 321.00 L677.16 318.00 L677.21 317.25 L676.91 316.50 L676.25 316.05 L675.25 315.96 L674.00 316.26 L673.00 316.85 L670.00 319.63 L665.00 325.17 L663.75 326.92 L662.59 328.00 L661.50 329.72 L660.34 330.75 L659.39 332.25 L658.00 333.55 L657.00 335.01 L655.79 336.25 L653.00 339.94 L652.25 341.54 L650.91 342.75 L650.02 344.25 L648.25 346.25 L647.23 348.25 L645.75 349.71 L645.03 351.25 L643.52 352.75 L642.37 354.75 L641.00 356.41 L640.00 358.35 L636.25 363.05 L635.24 365.50 L633.75 366.99 L632.75 369.28 L631.30 371.25 L630.42 373.50 L629.00 375.41 L628.25 377.79 L626.75 379.92 L625.66 383.25 L624.25 385.27 L623.25 387.61 L622.00 389.03 L620.39 391.75 L616.25 394.64 L614.50 395.04 L611.75 395.20 L609.00 394.96 L606.50 394.43 L603.59 392.25 L602.50 390.52 L601.31 389.25 L600.96 387.00 L600.56 386.00 L600.00 385.57 L599.00 385.38 L597.39 385.75 L595.30 387.50 L592.50 388.70 L590.75 389.80 L587.88 390.75 L586.25 392.00 L582.50 393.00 L578.50 394.58 L574.50 395.25 L567.50 395.78 L563.25 395.31 L558.50 395.16 L556.75 394.67 L553.00 393.09 L549.50 392.19 L547.50 390.86 L545.75 390.11 L543.61 388.25 L540.91 385.25 L539.96 383.75 L538.11 382.75 L536.50 382.37 L535.50 382.79 L534.18 385.00 L532.75 385.79 L531.47 387.25 L528.82 388.50 L527.00 389.88 L524.72 390.75 L522.00 392.36 L519.30 393.00 L516.50 394.11 L513.25 394.59 L508.50 394.79 L503.50 394.54 L501.50 394.10 L498.63 393.00 L495.75 392.36 L494.00 390.96 L491.36 389.50 L488.52 386.50 L487.00 384.17 L485.94 383.00 L484.62 378.25 L484.12 377.25 L483.00 376.25 L481.75 375.91 L481.00 376.02 L480.50 376.36 L478.83 379.50 L477.50 380.82 L476.53 382.25 L475.22 383.25 L474.00 384.76 L472.64 385.75 L471.29 387.25 L469.00 388.42 L467.43 390.00 L465.75 390.93 L464.25 392.21 L461.55 393.00 L459.00 394.31 L457.25 394.84 L452.50 395.60 L449.00 396.47 L445.50 396.89 L442.50 396.94 L438.96 396.50 L436.00 395.60 L433.00 395.12 L430.75 394.48 L428.43 393.00 L426.50 392.15 L425.16 390.75 L423.75 389.98 L422.50 388.41 L420.94 387.25 L419.91 385.25 L418.00 383.60 L416.75 383.23 L415.55 383.50 L414.00 385.23 L412.50 385.83 L410.67 387.25 L407.65 388.50 L406.00 389.62 L402.07 390.75 L399.25 391.87 L396.25 392.54 L389.25 393.29 L382.75 393.13 L376.60 392.25 L371.50 389.74 L369.96 388.25 L368.50 387.35 L367.30 385.75 L365.95 384.50 L364.76 382.25 L363.28 380.50 L361.12 376.50 L360.00 372.44 L358.75 369.83 L358.47 368.75 L356.48 353.50 L356.21 347.25 L355.50 345.96 L354.75 345.53 L354.00 345.49 L351.50 346.86 L348.73 347.50 L346.28 348.75 L343.33 349.50 L342.52 350.00 L340.75 352.26 L339.90 355.50 L338.50 357.42 L337.43 360.50 L335.97 362.25 L334.83 365.00 L333.67 366.25 L332.59 368.50 L331.25 370.09 L329.92 372.25 L328.75 373.47 L327.81 375.25 L326.50 376.24 L325.25 377.91 L324.00 378.79 L323.00 380.24 L321.68 381.25 L320.75 382.49 L319.01 383.75 L318.00 385.10 L316.50 385.94 L315.00 387.41 L313.25 388.26 L310.96 390.00 L309.18 390.75 L307.66 392.00 L304.45 393.00 L301.07 394.50 L299.00 395.05 L288.25 396.81 L286.00 396.93 L283.50 396.50 L280.72 395.50 L277.75 395.08 L276.25 394.64 L274.04 393.25 L271.50 392.18 L268.75 389.80 L267.75 389.29 L266.75 389.29 L265.62 390.00 L265.10 390.75 L264.59 392.25 L263.50 398.02 L262.87 403.75 L261.50 407.64 L260.95 413.50 L259.07 421.25 L258.03 430.00 L256.55 434.25 L255.64 441.75 L254.47 445.75 L253.31 453.50 L251.75 458.73 L251.17 463.00 L250.50 465.44 L249.53 467.00 L248.55 469.25 L246.49 471.50 L243.74 474.00 L241.60 475.00 L239.75 476.43 L237.04 477.25 L234.63 478.50 L232.25 479.02Z M587.00 256.28 L580.50 256.36 L574.25 255.50 L573.00 255.10 L571.50 253.84 L569.75 252.99 L567.54 250.75 L566.50 248.49 L565.46 247.00 L564.83 244.50 L564.66 239.00 L565.16 234.75 L567.75 229.49 L570.60 226.25 L572.84 225.00 L574.76 223.50 L578.25 222.65 L580.50 221.66 L583.50 221.15 L588.25 221.06 L590.75 221.25 L597.36 223.50 L600.49 226.25 L601.88 228.00 L603.50 231.89 L604.00 234.25 L604.03 239.00 L603.75 241.50 L601.90 247.00 L601.36 248.00 L600.28 249.00 L599.20 250.75 L598.00 251.59 L596.75 253.03 L594.93 253.75 L593.50 254.84 L592.25 255.42 L587.00 256.28Z M125.25 395.02 L16.25 395.01 L14.75 394.68 L13.69 393.75 L12.98 391.25 L13.16 387.00 L13.04 231.75 L13.34 230.00 L14.25 228.45 L15.25 227.98 L16.25 227.83 L122.75 227.84 L124.57 228.25 L125.43 229.00 L126.10 231.25 L126.00 242.50 L126.17 245.00 L125.50 246.32 L123.25 247.64 L121.50 247.82 L39.75 247.63 L38.25 247.94 L37.00 248.67 L36.25 249.70 L36.01 250.75 L36.10 297.50 L36.35 298.75 L37.03 299.50 L38.25 300.00 L40.00 300.19 L113.00 300.08 L114.75 300.39 L115.70 301.00 L116.26 302.00 L116.47 303.50 L116.42 317.25 L115.75 318.44 L114.31 319.50 L113.50 319.80 L40.00 319.74 L38.50 319.96 L36.96 320.75 L36.33 321.50 L36.00 322.75 L36.21 325.25 L36.09 372.00 L36.45 373.50 L37.75 374.52 L39.75 375.00 L125.75 374.96 L127.50 376.00 L128.04 376.75 L128.36 377.75 L128.46 391.25 L128.16 393.00 L127.75 393.82 L126.75 394.59 L125.25 395.02Z M383.45 314.50 L384.00 314.06 L384.75 312.73 L386.50 311.36 L387.57 309.50 L393.75 302.11 L394.57 300.50 L396.00 299.18 L399.51 293.75 L400.83 292.50 L401.54 290.75 L403.13 288.75 L404.26 286.25 L405.75 284.81 L406.74 282.50 L408.00 281.08 L408.94 279.00 L410.50 277.14 L411.50 274.72 L412.94 273.00 L413.77 270.75 L415.12 268.75 L416.21 266.00 L417.76 263.75 L418.81 260.50 L420.11 258.75 L421.06 255.00 L422.15 253.25 L422.73 251.75 L423.47 247.75 L424.95 245.00 L425.31 242.75 L425.43 236.25 L425.21 233.00 L424.61 232.00 L421.75 229.81 L420.75 229.66 L419.50 229.83 L414.50 231.94 L410.86 234.75 L408.10 238.25 L407.00 240.55 L405.57 242.00 L404.50 244.43 L403.01 246.50 L402.11 249.00 L400.75 250.87 L400.00 253.34 L398.45 256.00 L397.26 259.50 L395.90 262.00 L395.00 265.45 L393.75 267.70 L392.50 272.32 L391.10 275.25 L390.30 279.00 L388.75 282.21 L388.04 286.00 L386.43 289.50 L385.44 295.00 L384.00 298.75 L383.16 304.75 L381.78 308.00 L381.24 311.75 L381.22 313.25 L381.58 314.25 L382.50 314.68 L383.45 314.50Z M453.35 372.00 L456.25 371.56 L458.59 370.25 L460.99 369.25 L464.75 366.35 L468.25 362.81 L470.62 360.00 L471.57 358.25 L473.00 356.86 L473.92 354.75 L475.25 353.05 L476.40 350.50 L477.72 348.50 L478.95 344.50 L480.25 342.23 L481.24 337.00 L482.75 332.82 L483.50 327.47 L485.07 322.75 L485.70 318.00 L487.43 314.50 L488.22 308.50 L489.93 304.75 L490.17 302.75 L490.08 300.75 L489.75 299.89 L489.00 299.29 L486.75 298.93 L484.00 299.18 L482.25 299.68 L480.25 300.66 L475.55 301.75 L473.25 303.18 L470.42 304.25 L468.98 305.50 L466.56 306.75 L465.00 308.16 L463.49 309.00 L462.25 310.45 L461.00 311.31 L459.75 312.71 L458.25 313.92 L455.05 317.75 L453.64 318.75 L453.00 320.01 L451.45 321.50 L448.77 325.25 L447.88 327.00 L446.57 328.50 L445.25 331.25 L444.00 332.79 L443.00 335.51 L441.75 337.33 L440.63 341.25 L439.52 343.00 L439.00 344.44 L438.37 350.75 L437.87 353.50 L437.94 356.25 L439.00 364.03 L442.00 368.72 L445.57 371.25 L448.25 371.98 L453.35 372.00Z M289.40 373.25 L296.32 371.75 L298.63 370.25 L301.41 369.00 L302.69 367.75 L304.50 366.72 L307.97 363.00 L309.50 361.98 L310.67 360.25 L312.00 359.03 L312.75 357.56 L314.50 355.43 L315.50 353.25 L316.75 351.83 L317.54 349.75 L317.71 348.75 L317.37 347.75 L313.21 344.00 L310.46 339.25 L309.96 333.50 L310.24 327.50 L310.77 325.25 L311.88 323.75 L312.75 321.89 L314.68 319.75 L316.51 318.50 L317.75 316.93 L318.90 316.00 L319.78 314.75 L321.29 313.25 L321.52 312.25 L321.18 311.25 L319.00 307.39 L316.50 304.70 L315.25 303.84 L311.75 302.13 L309.75 301.73 L306.75 301.84 L304.50 302.32 L302.00 303.32 L299.18 304.00 L298.00 304.57 L296.50 305.93 L295.00 306.69 L294.00 307.82 L292.31 309.00 L290.41 311.00 L289.18 313.00 L288.00 314.15 L287.00 316.14 L285.63 318.00 L284.46 321.00 L283.12 323.25 L282.05 326.50 L280.75 328.75 L279.84 332.25 L278.44 334.75 L277.14 340.25 L275.75 343.39 L274.90 348.25 L273.50 352.06 L272.57 357.50 L271.14 361.25 L270.56 364.25 L270.64 366.00 L271.04 366.75 L272.50 367.75 L273.75 369.12 L276.50 370.21 L278.95 371.75 L284.25 372.85 L289.40 373.25Z M767.43 376.75 L772.00 376.13 L776.75 374.13 L780.17 371.00 L782.78 365.25 L783.10 362.75 L783.09 358.75 L782.28 351.50 L781.25 348.89 L780.50 346.11 L778.94 344.00 L778.03 340.75 L776.69 338.75 L775.50 335.49 L774.21 333.75 L773.25 331.36 L771.75 329.53 L770.89 327.25 L769.39 325.25 L768.30 323.00 L767.75 322.60 L767.00 322.46 L765.25 322.99 L763.75 324.56 L762.54 327.75 L761.00 329.94 L760.25 332.39 L758.84 334.25 L757.75 337.24 L756.25 339.54 L755.42 342.00 L754.00 343.96 L753.22 346.50 L751.54 349.00 L750.55 352.00 L749.25 353.78 L748.39 356.25 L746.77 358.75 L745.58 362.25 L744.00 364.32 L743.72 366.00 L744.00 367.91 L744.75 368.95 L747.34 370.25 L749.00 371.67 L751.25 372.62 L753.39 374.00 L760.50 376.51 L764.00 376.86 L767.43 376.75Z M182.75 592.52 L179.75 592.73 L177.25 592.60 L173.50 591.63 L170.50 589.25 L168.75 587.38 L166.66 583.75 L165.94 581.50 L164.98 572.50 L166.29 564.25 L166.87 563.00 L167.88 561.75 L168.61 560.00 L170.94 557.50 L172.75 556.40 L174.00 555.32 L175.50 554.76 L181.00 554.52 L183.75 554.74 L185.50 555.31 L188.75 557.72 L189.75 559.21 L190.75 560.02 L191.19 560.75 L191.86 563.00 L191.84 564.25 L191.16 565.25 L190.00 565.71 L188.75 565.62 L188.04 565.00 L186.75 562.35 L183.38 559.25 L180.75 558.58 L177.37 558.75 L175.91 559.25 L172.75 561.97 L170.14 567.00 L169.56 573.00 L169.63 576.75 L170.00 579.82 L172.50 585.01 L175.50 587.79 L176.50 588.24 L178.25 588.54 L181.25 588.51 L183.00 588.17 L184.25 587.51 L186.55 585.25 L188.50 581.81 L189.25 581.54 L190.50 581.64 L191.11 582.00 L191.61 582.75 L191.95 584.25 L191.39 586.00 L190.75 587.17 L188.99 589.25 L185.75 591.74 L182.75 592.52Z M302.50 592.52 L297.25 592.69 L294.50 592.40 L291.66 591.75 L287.12 589.00 L284.78 586.50 L284.42 585.75 L284.39 584.75 L284.80 584.00 L286.25 582.99 L287.25 582.81 L288.75 583.57 L290.31 585.50 L293.98 588.00 L296.25 588.55 L301.00 588.60 L303.25 588.30 L304.50 587.82 L307.00 585.50 L307.54 584.50 L307.84 582.50 L307.77 581.00 L307.25 579.45 L306.50 578.48 L301.67 576.00 L295.75 574.79 L290.00 572.49 L289.03 571.75 L286.66 568.75 L286.18 567.25 L286.04 564.00 L286.24 562.50 L286.86 560.75 L289.22 557.50 L292.42 555.50 L294.00 554.82 L299.00 554.45 L304.50 554.99 L308.90 557.50 L310.94 559.50 L311.44 560.50 L311.41 561.75 L311.00 562.59 L309.75 563.37 L308.75 563.45 L307.85 563.00 L306.57 561.50 L303.30 559.00 L300.25 558.44 L296.50 558.46 L294.49 559.00 L293.25 559.80 L291.62 561.75 L290.66 563.50 L290.53 564.75 L290.75 565.87 L292.75 568.76 L299.00 571.00 L303.50 571.77 L305.25 572.37 L308.92 574.25 L310.75 576.01 L311.53 577.25 L312.28 579.75 L312.41 581.25 L311.69 585.50 L311.04 587.25 L309.00 589.54 L306.00 591.65 L302.50 592.52Z M37.75 592.27 L36.00 592.32 L34.39 591.50 L34.05 590.75 L33.61 588.25 L32.06 584.00 L31.00 582.94 L29.25 582.53 L20.50 582.43 L19.10 582.75 L18.48 583.25 L16.50 587.00 L15.84 590.50 L15.25 591.64 L14.25 592.20 L12.75 592.37 L11.75 592.14 L11.03 591.50 L10.97 590.75 L11.75 588.98 L12.81 584.25 L13.89 581.75 L15.08 576.75 L16.56 573.50 L17.18 570.25 L18.75 566.31 L19.99 561.00 L21.25 558.47 L21.92 555.75 L22.75 554.89 L23.75 554.71 L26.50 554.78 L27.50 555.19 L27.94 555.75 L28.50 558.03 L29.98 561.00 L30.63 564.50 L32.28 568.75 L33.36 573.50 L34.95 577.25 L35.44 580.00 L36.80 583.00 L38.19 588.75 L39.07 590.50 L39.11 591.25 L38.87 591.75 L37.75 592.27Z M54.00 592.25 L45.00 592.38 L44.14 592.00 L43.61 591.00 L43.51 556.75 L43.86 555.50 L44.75 554.81 L55.25 554.87 L57.00 555.32 L61.00 557.04 L62.61 558.00 L65.75 560.84 L68.46 565.75 L68.94 568.75 L69.26 573.50 L68.97 578.75 L68.25 582.04 L67.25 583.36 L65.80 586.25 L63.00 589.07 L58.00 591.70 L54.00 592.25Z M119.75 592.28 L118.25 592.38 L117.00 592.08 L116.27 591.50 L116.05 590.75 L116.32 563.00 L115.93 560.50 L115.12 559.25 L114.00 558.78 L107.00 558.86 L104.75 558.47 L104.05 557.75 L103.94 556.50 L104.44 555.50 L105.25 554.97 L106.75 554.75 L130.75 554.76 L132.50 555.11 L133.29 556.00 L133.44 557.00 L133.28 557.75 L132.25 558.57 L130.25 558.87 L123.50 558.80 L122.30 559.25 L121.62 560.25 L121.28 563.00 L121.33 590.50 L120.82 591.75 L119.75 592.28Z M161.00 592.31 L139.25 592.35 L138.00 592.07 L137.38 591.50 L137.11 590.00 L137.15 557.00 L137.38 555.75 L138.00 555.04 L139.50 554.73 L159.75 554.74 L161.25 554.91 L162.08 555.50 L162.41 556.50 L162.36 557.50 L161.99 558.25 L161.25 558.70 L159.50 558.87 L144.50 558.79 L143.25 559.19 L142.64 559.75 L142.11 560.75 L141.85 562.50 L141.93 568.00 L142.52 569.75 L143.50 570.75 L145.25 571.24 L157.00 571.17 L159.00 571.75 L159.45 573.00 L159.25 573.92 L158.81 574.50 L157.00 575.14 L145.25 575.12 L144.00 575.29 L142.99 575.75 L142.22 576.75 L141.93 578.25 L141.92 585.50 L142.49 587.25 L143.50 588.06 L145.25 588.43 L159.00 588.32 L161.25 588.49 L162.20 589.25 L162.44 590.50 L162.02 591.75 L161.00 592.31Z M199.75 592.54 L198.75 592.47 L197.75 591.87 L197.35 591.25 L197.17 590.25 L197.18 559.25 L197.24 556.50 L197.52 555.50 L198.50 554.83 L200.00 554.75 L201.25 555.19 L201.73 556.00 L201.92 558.25 L201.71 567.50 L202.05 569.50 L202.75 570.49 L203.72 571.00 L204.75 571.20 L214.25 571.26 L215.79 570.75 L216.23 570.00 L216.54 568.75 L216.57 557.50 L216.80 555.75 L217.25 555.11 L218.00 554.77 L219.25 554.74 L220.50 555.07 L221.36 556.00 L221.60 558.25 L221.48 584.25 L221.68 588.75 L221.43 591.25 L220.50 592.09 L218.75 592.49 L217.50 592.13 L216.75 591.21 L216.63 577.75 L216.43 576.50 L216.00 575.71 L214.25 575.12 L205.25 575.10 L203.00 575.59 L202.22 576.25 L201.81 577.00 L201.66 579.00 L201.83 590.50 L201.25 591.78 L199.75 592.54Z M319.25 592.51 L317.75 592.38 L316.30 591.50 L315.91 590.00 L316.11 589.25 L316.50 588.84 L318.25 588.21 L322.25 588.40 L325.00 588.16 L326.00 587.64 L326.63 586.50 L326.78 562.00 L326.50 560.41 L325.73 559.25 L324.00 558.82 L318.50 558.88 L317.25 558.64 L315.90 557.75 L315.76 557.00 L316.06 556.00 L317.00 555.11 L318.75 554.71 L339.50 554.73 L341.00 554.87 L341.75 555.20 L342.25 555.89 L342.37 557.00 L342.08 558.00 L341.50 558.49 L339.00 558.79 L333.75 558.87 L332.25 559.44 L331.48 560.50 L331.12 563.00 L331.14 584.75 L331.45 587.00 L332.61 588.00 L334.75 588.41 L339.50 588.32 L341.75 588.77 L342.32 589.75 L342.14 591.50 L341.25 592.16 L339.25 592.37 L319.25 592.51Z M370.25 592.52 L369.25 592.46 L368.50 592.11 L367.96 591.50 L367.73 590.75 L367.89 579.25 L367.72 575.00 L367.33 572.50 L366.61 570.75 L366.25 570.50 L365.75 570.65 L365.00 572.69 L363.99 579.25 L362.34 584.50 L361.32 590.75 L360.50 591.87 L359.75 592.26 L359.00 592.31 L358.25 591.90 L357.65 591.00 L356.24 586.25 L355.00 578.05 L353.59 574.50 L352.64 570.25 L352.00 569.07 L351.50 568.71 L351.00 569.12 L350.50 570.47 L350.32 573.25 L350.18 578.75 L350.43 591.00 L349.85 592.00 L348.75 592.50 L347.50 592.28 L346.64 591.50 L346.35 590.00 L346.38 557.00 L346.62 555.75 L347.24 555.00 L348.50 554.73 L351.75 554.85 L353.11 555.75 L353.82 556.75 L354.22 558.00 L355.09 564.75 L356.58 568.75 L357.50 576.19 L358.00 577.53 L359.00 578.27 L359.56 578.00 L360.25 576.98 L362.25 570.51 L363.16 565.00 L364.85 559.50 L365.56 555.50 L366.25 554.91 L368.00 554.70 L370.50 554.81 L371.46 555.50 L371.92 557.00 L371.72 563.00 L371.92 590.50 L371.50 591.75 L370.98 592.25 L370.25 592.52Z M382.00 592.27 L381.00 592.49 L379.75 592.22 L378.79 591.50 L378.40 590.50 L378.55 583.75 L378.32 577.50 L378.52 569.00 L378.36 565.00 L378.55 562.50 L378.39 559.00 L378.66 556.00 L379.53 555.00 L381.00 554.70 L394.25 554.75 L397.25 555.36 L401.99 558.00 L404.50 561.74 L404.86 563.25 L404.99 566.00 L404.61 569.50 L402.25 572.95 L400.14 574.75 L399.25 575.24 L394.25 576.55 L385.75 576.65 L384.75 576.86 L384.00 577.38 L383.50 578.27 L383.29 579.50 L383.30 590.75 L383.00 591.55 L382.00 592.27Z M432.25 592.28 L412.50 592.48 L411.25 592.16 L410.38 591.50 L410.01 589.75 L410.00 559.00 L410.15 556.25 L410.46 555.50 L411.00 555.04 L412.25 554.75 L413.75 554.90 L414.25 555.28 L414.58 556.25 L414.59 585.25 L415.00 587.44 L415.75 588.13 L416.75 588.37 L430.25 588.29 L432.50 588.46 L433.50 589.19 L433.72 590.50 L433.31 591.75 L432.25 592.28Z M462.50 592.25 L461.25 592.46 L441.25 592.45 L438.75 592.23 L437.79 591.50 L437.66 589.75 L437.98 589.00 L438.50 588.58 L441.25 588.29 L445.25 588.38 L446.75 588.13 L448.29 587.25 L448.73 586.50 L448.88 585.50 L448.97 562.75 L448.75 561.08 L448.08 559.75 L446.75 558.97 L445.25 558.74 L440.50 558.87 L438.50 558.53 L437.75 557.77 L437.52 556.75 L437.77 555.75 L438.50 555.02 L440.00 554.72 L461.25 554.73 L463.00 555.11 L463.96 556.00 L464.20 556.75 L464.13 557.50 L463.75 558.05 L462.75 558.62 L461.50 558.87 L455.50 558.81 L454.25 559.16 L453.50 560.22 L453.27 562.00 L453.29 585.50 L453.50 587.20 L454.00 587.89 L455.00 588.26 L461.50 588.26 L463.28 588.75 L464.15 589.75 L464.18 591.00 L463.68 591.75 L462.50 592.25Z M473.25 592.26 L471.75 592.46 L470.00 592.07 L469.36 591.50 L469.09 590.50 L469.05 558.75 L469.35 555.75 L470.34 555.00 L472.50 554.72 L490.75 554.73 L492.75 555.12 L493.50 555.93 L493.67 557.25 L493.25 558.15 L492.25 558.63 L490.25 558.86 L476.75 558.68 L475.41 559.00 L474.75 559.75 L474.17 562.25 L474.25 567.75 L474.44 569.75 L475.05 571.00 L475.75 571.42 L476.75 571.59 L488.50 571.48 L489.35 571.75 L489.99 572.25 L490.37 573.00 L490.44 573.75 L489.75 574.91 L488.25 575.56 L477.00 575.41 L475.75 575.60 L475.00 576.04 L474.49 577.00 L474.19 579.25 L474.40 590.75 L474.05 591.75 L473.25 592.26Z M521.50 592.50 L499.75 592.37 L498.50 592.15 L497.71 591.50 L497.52 589.75 L497.75 589.11 L498.25 588.64 L499.50 588.36 L505.00 588.42 L506.50 588.21 L507.97 587.25 L508.47 585.50 L508.59 563.00 L508.23 561.00 L507.50 559.75 L506.25 558.93 L504.75 558.73 L499.75 558.81 L498.25 558.44 L497.68 557.75 L497.53 556.75 L497.79 555.75 L498.50 555.00 L499.75 554.71 L521.25 554.70 L522.50 554.88 L523.39 555.50 L523.71 556.25 L523.72 557.25 L523.36 558.00 L522.75 558.52 L521.50 558.94 L518.50 558.77 L514.50 558.99 L514.00 559.29 L513.53 560.00 L513.21 562.00 L513.18 584.00 L513.40 586.75 L514.03 587.75 L515.23 588.25 L521.50 588.29 L523.06 588.75 L523.67 589.50 L523.66 591.00 L523.00 591.88 L521.50 592.50Z M552.50 592.29 L530.50 592.46 L529.50 592.18 L528.88 591.50 L528.65 590.50 L528.59 584.50 L528.66 556.75 L528.86 555.75 L529.44 555.00 L530.75 554.73 L550.50 554.72 L552.50 554.86 L553.42 555.50 L553.75 556.50 L553.73 557.50 L553.33 558.25 L552.50 558.68 L550.25 558.87 L537.00 558.70 L534.77 559.00 L534.00 559.50 L533.25 560.45 L532.95 563.00 L533.00 568.08 L533.42 569.75 L534.25 570.62 L535.25 571.03 L536.75 571.22 L548.25 571.09 L550.00 571.80 L550.42 572.25 L550.64 573.00 L550.54 573.75 L550.04 574.50 L548.50 575.17 L536.50 575.10 L535.00 575.31 L533.75 575.88 L533.25 576.50 L533.00 577.75 L532.97 585.50 L533.48 587.25 L534.50 588.05 L536.25 588.42 L550.25 588.28 L552.75 588.51 L553.62 589.25 L553.85 590.50 L553.50 591.66 L552.50 592.29Z M568.75 592.26 L560.75 592.39 L559.00 591.76 L558.35 590.75 L558.24 557.25 L558.75 555.57 L560.00 554.88 L565.75 554.72 L569.75 554.89 L572.25 555.40 L573.75 556.26 L577.00 557.52 L578.37 559.00 L579.98 560.25 L582.14 563.25 L584.17 570.00 L584.48 574.50 L584.20 577.00 L582.50 583.40 L581.00 585.32 L580.26 586.75 L577.25 589.50 L575.75 590.10 L573.25 591.60 L572.00 591.94 L568.75 592.26Z M54.10 588.25 L56.50 587.68 L59.50 586.01 L62.45 583.00 L64.63 578.00 L64.95 574.25 L64.82 570.00 L64.50 568.66 L62.33 564.00 L59.75 561.25 L55.65 559.25 L53.50 558.87 L51.00 558.79 L49.75 559.15 L48.70 560.00 L48.33 560.75 L48.02 562.50 L48.04 586.00 L48.42 587.25 L49.50 588.04 L51.50 588.42 L54.10 588.25Z M392.34 572.25 L394.75 571.97 L397.50 571.04 L398.25 570.45 L399.69 568.25 L400.05 567.50 L400.39 565.50 L398.88 561.50 L398.38 561.00 L394.50 558.92 L386.00 558.77 L384.25 559.20 L383.53 560.25 L383.28 562.00 L383.19 569.50 L383.66 571.25 L384.50 571.97 L385.75 572.34 L392.34 572.25Z M568.87 588.25 L571.86 587.50 L575.46 585.25 L578.48 581.00 L579.05 579.00 L579.34 576.50 L579.27 569.75 L578.91 567.50 L578.42 566.25 L576.25 562.89 L574.75 561.41 L570.00 559.16 L565.50 558.77 L564.58 559.00 L564.00 559.51 L563.50 560.71 L563.33 562.25 L563.30 586.25 L563.75 587.50 L564.75 588.23 L566.25 588.43 L568.87 588.25Z M27.57 578.50 L28.75 578.01 L29.24 577.50 L29.40 575.50 L28.65 572.00 L27.35 568.75 L26.42 565.25 L25.75 563.94 L25.25 563.55 L24.75 563.51 L24.00 564.06 L23.50 564.94 L22.36 569.25 L21.34 571.25 L20.19 577.00 L20.93 578.00 L21.75 578.36 L27.57 578.50Z M235.25 592.51 L233.75 592.24 L232.91 591.25 L232.66 587.50 L232.90 586.50 L233.50 585.81 L234.50 585.45 L238.50 585.76 L239.13 586.25 L239.47 587.25 L239.45 590.50 L239.25 591.32 L238.25 592.20 L235.25 592.51Z M595.50 592.50 L592.75 592.03 L591.84 591.25 L591.61 587.25 L592.00 586.37 L592.75 585.88 L595.00 585.46 L596.75 585.55 L598.25 585.98 L599.02 586.75 L599.07 590.50 L598.75 591.47 L597.75 592.09 L595.50 592.50Z"/></symbol></svg>
+        <div class="ie-hero" role="img" aria-label="Index Explains — Ad tech. Simplified.">
+          <div class="ie-hero-row"><span>Magnet Media × Index Exchange</span><span>LinkedIn Campaign</span></div>
+          <div class="ie-hero-main">
+            <svg class="ie-logo" viewBox="0 0 847 610" aria-hidden="true"><use href="#ie-logo-sym"/></svg>
+          </div>
+          <div class="ie-hero-row bottom"><span>Short-form Series</span><span>03 Reels · 9:16</span></div>
+        </div>
+
+        <p class="project-desc vis-desc">Index Explains is Index Exchange’s educational video series that breaks down complex ad tech topics in clear, approachable language. At Magnet Media, I handled creative development, motion graphics and editing for the series’ LinkedIn short-form reels.</p>
+
+        <div class="cff-section"><span class="num">01</span><h3>The Reels</h3></div>
+        <div class="mm-reels">
+          <figure class="mm-reel">
+            <div class="mm-frame"><video src="assets/videos/068eb052a05d37efeee213b57181a29a.mp4" poster="assets/images/3ae22cd9d3507f542afa71e5d69df9dd.jpg" muted autoplay loop playsinline controls preload="metadata" aria-label="Index Explains reel 01: Every Second Counts"></video></div>
+            <figcaption><span class="n">01</span>Every Second Counts<span class="d">0:32</span></figcaption>
+          </figure>
+          <figure class="mm-reel">
+            <div class="mm-frame"><video src="assets/videos/7afd637ba5035d374d287527e2d1b9c7.mp4" poster="assets/images/a991a5b3ffa5420e236efbc9d1c2e1aa.jpg" muted autoplay loop playsinline controls preload="metadata" aria-label="Index Explains reel 02: AI &amp; Programmatic Efficiency"></video></div>
+            <figcaption><span class="n">02</span>AI &amp; Programmatic Efficiency<span class="d">0:36</span></figcaption>
+          </figure>
+          <figure class="mm-reel">
+            <div class="mm-frame"><video src="assets/videos/c72dd49d80c6050e8af389e8a628ac7a.mp4" poster="assets/images/c491dff992a18a1139913e8ed18bf036.jpg" muted autoplay loop playsinline controls preload="metadata" aria-label="Index Explains reel 03: OpenRTB 2.6 for Streaming"></video></div>
+            <figcaption><span class="n">03</span>OpenRTB 2.6 for Streaming<span class="d">0:38</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="cff-section"><span class="num">02</span><h3>Brand Kit</h3></div>
+        <div class="mm-kit">
+          <div class="mm-sw"><div class="c" style="background:#00271D;"><svg class="kit-logo" viewBox="0 0 847 610" aria-hidden="true"><use href="#ie-logo-sym"/></svg></div><span><b>Index Green</b>#00271D · caption highlight &amp; logo</span></div>
+          <div class="mm-sw"><div class="c" style="background:#E6E6E6;"></div><span><b>Studio Grey</b>#E6E6E6 · end card</span></div>
+          <div class="mm-sw"><div class="c" style="background:#FFFFFF;"></div><span><b>Caption White</b>#FFFFFF · on-screen type</span></div>
+        </div>
+
+        <div class="project-nav vis-nav">
+          <a href="#work" data-nav-home="all">← Back to Work</a>
+          <a href="#project-afterlife" data-project="afterlife">Next: AfterLife →</a>
         </div>
       </div>
     </section>
@@ -1862,12 +1910,12 @@
       <div class="wrap al-canvas">
 
         <div class="project-head">
-          <h2 class="project-title">Kocree<span class="title-spark">✦</span></h2>
+          <h2 class="project-title">Kocree</h2>
           <p class="kc-meta"><span>Commercial Animation</span><span>Concept / Product Promotion</span><span>Motion Graphic Designer</span></p>
         </div>
 
         <div class="kc-hero">
-          <video src="assets/f2fd9b4df1964a4d4a17f4f3a165c656.mp4" poster="assets/e1c92e50663cdf24542d602481717cfa.jpg" controls playsinline preload="metadata" aria-label="Kocree — Muosaic promotional film"></video>
+          <video src="assets/videos/f8072cb6f8ac500d3fdebb79c5de89c4.mp4" poster="assets/images/37773b0c193b2138fdaeebf944380ec3.jpg" controls playsinline preload="metadata" aria-label="Kocree — Muosaic promotional film"></video>
         </div>
 
         <div class="cff-section"><span class="num">01</span><h3>Concept</h3></div>
@@ -1875,21 +1923,21 @@
 
         <div class="cff-section"><span class="num">02</span><h3>Frame</h3></div>
         <div class="kc-frames">
-          <div class="shot"><img src="assets/8a70f6ffce33bee8662845e2c695f486.gif" alt="Muon similarity match" loading="lazy"></div>
-          <div class="shot"><img src="assets/656c39aadba1cdc917b662d62eed526d.gif" alt="Muosaic Isles lighting up" loading="lazy"></div>
-          <div class="shot"><img src="assets/edc84de1926c73beb3a14a70c8015904.gif" alt="Deep Sea: merging Muons" loading="lazy"></div>
-          <div class="shot"><img src="assets/b20b131b0607eb19f007dfc58470a174.gif" alt="Muosaic Train: melody and harmony" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/6539e7417809d133aafd9a7e5f4949f3.gif" alt="Muon similarity match" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/3dbccd5f0519a2ace6d4c8856ae84524.gif" alt="Muosaic Isles lighting up" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/7826775241ebad911a741e0ead00f9d7.gif" alt="Deep Sea: merging Muons" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/ed3737152e6a961855bd2f7dde84a866.gif" alt="Muosaic Train: melody and harmony" loading="lazy"></div>
         </div>
 
         <div class="cff-section"><span class="num">03</span><h3>Design</h3></div>
         <div class="kc-design row-3">
-          <div class="shot"><img src="assets/e1c92e50663cdf24542d602481717cfa.jpg" alt="Persona cast with their Muons in the forest" loading="lazy"></div>
-          <div class="shot"><img src="assets/bff7f2a09a1d160a8b6a08e411c1ebbe.jpg" alt="Pink Muon character winking" loading="lazy"></div>
-          <div class="shot"><img src="assets/d98ee612eedad5860f28c717dd136eac.jpg" alt="Persona with a glowing Muon and callout label" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/37773b0c193b2138fdaeebf944380ec3.jpg" alt="Persona cast with their Muons in the forest" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/3a9b8988f84832557da7f3e86027514e.jpg" alt="Pink Muon character winking" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/ecd0aa4ab23ecfeb12efa70918c4b9bb.jpg" alt="Persona with a glowing Muon and callout label" loading="lazy"></div>
         </div>
         <div class="kc-design row-2">
-          <div class="shot"><img src="assets/a7225dda8c22887086759b5ef5b7ebf5.jpg" alt="Muosaic Isles world map at night" loading="lazy"></div>
-          <div class="shot"><img src="assets/e7ea33cf528a51ab874ccd7603f0870a.jpg" alt="Deep Sea creation interface" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/1232037b7e86b1cbfc8e9f299bba35b9.jpg" alt="Muosaic Isles world map at night" loading="lazy"></div>
+          <div class="shot"><img src="assets/images/c5254791eed0fdc6b8eb51bc1362e63a.jpg" alt="Deep Sea creation interface" loading="lazy"></div>
         </div>
         <div class="palette-strip vis-palette">
           <div class="palette-swatch" style="background:#0A1630;"><span class="palette-num" style="color:#F6EDE6;">#0A1630</span></div>
@@ -1901,29 +1949,15 @@
         </div>
 
         <div class="project-nav vis-nav">
-          <a href="#work" data-nav-home="brand">← Back to Work</a>
+          <a href="#work" data-nav-home="all">← Back to Work</a>
+          <a href="#project-mochitown" data-project="mochitown">Next: MochiTown →</a>
         </div>
       </div>
     </section>
 
     <footer class="contact" id="contact">
-      <svg class="contact-sticker" viewBox="0 0 64 30" fill="none" aria-hidden="true">
-        <path d="M2 20c8-10 16 10 24 0s16-10 24 0 12 6 12 6" stroke="#C9B6EA" stroke-width="2.4" stroke-linecap="round"/>
-      </svg>
       <div class="wrap">
-        <div class="headline-row">
-          <h2>Let's make something move.</h2>
-          <div class="headline-stickers">
-            <svg viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M4 20c8-12 22-16 34-12 6 2 12 6 16 12-4 6-10 10-16 12-12 4-26 0-34-12z" stroke="#7FCBB3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M54 20l7-7-2 7 2 7z" stroke="#7FCBB3" stroke-width="2.4" stroke-linejoin="round"/>
-              <circle cx="16" cy="18" r="1.6" fill="#7FCBB3"/>
-            </svg>
-            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M16 3l2.4 8.1L27 14l-8.6 2.9L16 25l-2.4-8.1L5 14l8.6-2.9L16 3z" stroke="#C9B6EA" stroke-width="2.4" stroke-linejoin="round"/>
-            </svg>
-          </div>
-        </div>
+        <div class="headline-row"><h2>Get in touch</h2></div>
         <div class="links">
           <a href="mailto:yimengthea@gmail.com">yimengthea@gmail.com</a>
           <a href="https://www.linkedin.com/in/yimeng-wang-30b70624b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -1945,7 +1979,7 @@
     var filterLinks = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
     var grid = document.querySelector('.grid');
     var headingLabel = document.getElementById('work-heading-label');
-    var headingLabels = { all: 'Work', film: 'Films', brand: 'Creative/Brand' };
+    var headingLabels = { all: 'Selected work', film: 'Films', brand: 'Creative/Brand' };
     var projectPages = Array.prototype.slice.call(document.querySelectorAll('.project-page'));
 
     function applyFilter(cat) {
@@ -1981,7 +2015,7 @@
       card.addEventListener('click', function (e) {
         e.preventDefault();
         var canHover = window.matchMedia && window.matchMedia('(hover: hover)').matches;
-        var wasActive = card.classList.contains('active') || canHover;
+        var wasActive = true;
         var projectId = card.getAttribute('data-project');
 
         if (wasActive && projectId) {
@@ -2009,11 +2043,21 @@
       });
     });
 
-    document.addEventListener('click', function (e) {
-      var home = e.target.closest('[data-nav-home]');
-      if (home) { e.preventDefault(); showHome(home.getAttribute('data-nav-home')); history.replaceState(null, '', '#work'); return; }
-      var nav = e.target.closest('.project-nav [data-project]');
-      if (nav) { e.preventDefault(); var id = nav.getAttribute('data-project'); showProject(id); history.replaceState(null, '', '#project-' + id); }
+    Array.prototype.slice.call(document.querySelectorAll('[data-nav-home]')).forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        showHome(link.getAttribute('data-nav-home'));
+        history.replaceState(null, '', '#work');
+      });
+    });
+
+    Array.prototype.slice.call(document.querySelectorAll('.project-nav [data-project]')).forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        var id = link.getAttribute('data-project');
+        showProject(id);
+        history.replaceState(null, '', '#project-' + id);
+      });
     });
 
     function routeFromHash() {
@@ -2025,46 +2069,6 @@
 
     window.addEventListener('hashchange', routeFromHash);
     routeFromHash();
-  })();
-</script>
-
-<script>
-  (function () {
-    var LOCKED = {"magnet": {"iv": "YvgkI+Qxp6w3HcQV", "ct": "PZcoi3BAYiqhCUJ4qeBzkvUoJgeabB9fv4S3D8AWHfnCzaeIlb0XVlJGBY+kFINn2juE3VnDfVTWqW0SNiIyon0PWfDyIdFIYbZlGc+Ogo2w2xoQiFYqNDrLjcnz+3IFCyLKC8B0CkKqZdh4HTBsJUbpBbCouduU9O4nBnmGmiB4tqaRazdX0NJCJj7jNSrr0rqTm86s4R1ebHmyBCypRCddXFWBykBolXkEaJ87CbbABbPzT6/Uh/RmoV77ZPxcS9zcgzGRa8ecxrLMNhaEA2VXUdnf/SCLai7AIwpEJ1F0HcSjxqbPj8u9QcEs7GqPcnJIPbQa5e+syUNMtLw7HH9pTn2Wcs9YphKXWvjYJpgk1YJvygg2PXLi7S4qkBFLN++1hb9fsz0fIg5jZiGPfYxXxjWuzZ0BuZs3XpPHzEWlG8HLUam6TZl0REt+mXTuVM/5Nb6B4fZJpvpdxwCPCpgK5pRbwDOcPKeaev3ZgMSX1YhIcfVv60mnXJUo4SLfakszBOlrIHr0c9r48Ncd2tPPp5LOS3rMew1sZXbFaZ5/6VEwdviHdEmg4qDXqNZfmpniLY70Svo2mRuPHxrKXCeoBdj6m5bZJuEwrVKSYL99fxNRhzTy9zehoa34coofrwYagHjmUY5WGmIjfnTDLUA6mLH6XVOJYz+/xOOJg9bFyafC6+LsEuI2M1a5MyrmltLrHzbpz01DRHtG2fhPJTdmpdfuFh5Gim2ZnC5Y2sJs1H50Q70KPR5sqML+5jBvTD3uILjv4SKB6GvjtpizIegoPUjpaNQJNPhn26Vpo4C9PDwa07xsVcL2tpDwx9sywhrKRv7x/9+zvwjB0WjBUBai5g8W1RtgXoXYc+rHuVGovYSi+q3y49VdeiswS9Df2E0Ii9HQ+qatehzN4Ro3cKA7IxPWGcanxVZ0hNgEzuqCE0r88a/+qqTH3/U08eXpeDj9SrQXyQmAbDbY4P1A1HKs4D2QyEgqn6mZHSsZkqoC0w6foHh93dEGRB0Nl//t7JQ2zZkul99nE1R2jpptITZoFTHPq69xMU/FE46FV0yNwp0ywqWelFQ0n7RU2mRxjuY6vsPxJNBnW2rg0MfMOJkDW3w3eolrR07w95khcaWArI4N1lTgBg3MdSEnNOZND9wFteZ5ULjPE/5giDFg02iw/yffnZKM3X1iR2WqlOa7yYwrYijPEmR1rDNImZ22Ln1e3t0A8GmSfDvbXYZ1zBG8dbwKY0+Jii/WB3XE5lJW3b5s/8pIpwRrPKZad+nXFRiXPn8B8+pythePPj/xPenAjxhbMRi29xNBmWnK+LEcvBVwDgXUfkH71LpgmhMyfWrO8uW6S7y4/QL9fCumXS+dLm039oNgkGFgm/PmID+6dgPpn+Ywc9dTExJ5EbX4o9HBUFF0wB8TAVXrRRYzT50/kuStKNbb/qbpmcHW+AW1Dn4YlI07L1GQZrBghIudnjPMQ4Bp1mjh3gW42EayN7OwUhO83twOKNMF289XxGds/fd0AmTSAlXuQhKoEUyIupWQNyoaqZ42prosE8fUJOv+n0BERqsMEd0Vnl57wAA3amvCVIRe/UzPs7qheIreOxGGIPgLcP0FCKmgP3h4s1x/7D6Sdh3YthLD67+HPOoxvSeFGo/8l7n7j9dBqBeh+62DlxEgizXqge7m2q/nKWKOzm+NmrFulgpFQughpntOCzuC+HQGkLVw2K/v0LLlzy0SNqsVaLmmBPXdrdjdwg755x3vQ4sQyjP9ojEln8+u4aS9d2lWmbcY/AF0ss43pZje0sSqnQasfIH5aG//tLkdVGzh9179lrWZcia97Si56nsHfygHmrgBrWgywAmPs4Zu4wi7kaYNI1+JhXppnmxbaRzEFQb/VUgzpilcn6uzyNAeO0VHq7rxfAgUgi/eQL2blnUyjtab27dxPCC0yAw6QRb3xdRSPqySV7OVOpgFf150q9SgaT9Fs7Xot18NnCNU+MOT7wZCcI0KTtOw8mXImRIUJpTvDupWvHHf7Y1qG2JSZmlakP/o8aISvorLRh5XsPsDb+nJjpx0m4SCfXq+pftajrW7rGB2tNK/33FRUfBnpq19SZYfLbkjZdXEks7DMTHBDUDrcomRgrtU1EmCDSXbLJpre4qYEjp+MIdJTkT2YkTl9LT/Mk6mJp10QH211fwNMusCT200HRUQMSzyBeWp/Kiku1h1S++A2PvNRxty3x3MzAoG8ebvUKerfdnm0XsINRdbihjETFh+z49djzUM2SlxC4Y1BxrN4WRHAJ+Yg1t34C+gs5hWFtXlKZoBORCGYtpgLzMx48YJVT2cUI8M921jGbfP2hnvKX3sSz/0TCD4uMSMQ2ElLAQvMfRWomZKr0rgvXo33cxvuwmEPtbtARltJk6J174olwPh9n653o8mcLrlQJ5WG2VFMHuN5xUjE+Kzxd5AKidAWn5zbrsDbkTyOFGtKi1DorBMMI3lEFhJpsHV0V7PbiCwK7QPydeX8EnmV5qqkKVltWT/9jXJVY0lfMpfcERW22Dw/9wBKYfLZN3rQgaUpm0eNrjfQ9JXh1zCwtC9psNgNTl06QV3VyWgJCCtXXSLCFIfUOij8KrZEWTxBpFw5VPY0fuzpyzEHrROWjpPkIAV0NRgM9rvsotHkHOgwjr60mB1t8gAxN9TMSy4CcbCojsXHCucOKxU5Um0xFceyNTJ8C1poc6o5RwEi1TB8u/LoxiZuZ6hWBF7qRupmxyVdp/3oS9l/yZHGzPleQWbRspsz7oUwg5A54APgTyOyyjU8nIHZqxeevCADbE45s6GE4EK9QbHT0Ohi29rkZCljqYhOyQdCpiYIQ+fZfRYHoqKAEDtE7dX8qow3wApc225Zlx1Lmi6SHAIFjDBnpKrX64UngKV7IJ/NtDIVINpRjF4lOE6H3jACfAXl7aYKuf4a/6oNBSLRMbL5X/+RhNJbWecJEKWZMlhswhXJcLSnvQr2H/GgjpB5Nme9S4+uQ3fcRDad86d5l/gJo1LqIFtSdurKQ3hjYZskWo2v85tj9tfJhwKlP+vsHGKa2mon96aMolkxdOIOyB5ncrfjXOPzaw5MtrVJ+4Sb8E8tBxUYe93VJ9TvOPw5xU3GkTivyAJluL9W1V2yvNO4RBgA/vT1gNHad3zoZ50LXYIQYmNf0JtgeXeHDlCvcYxYeUgen59CL2sW9L2oaW2AG0CCtKthEN3YXGc3CXAeBuzxJFBfEvXRJw6Jq9XI0yXA+BGiDJkXKfuY6ws6jK7akNGERislc3Mw9yRFU+gmxZrIOF54wkwZLQpccprnyC2D6GpuF6ZVmRTQGGUC6gZp2SUqIUOavbDb4N6JItF1ha8i7Q6BQ2sephdlUMbEnYrbQu7wfm2ByK5fgn2F3JQOObwhQstQ6U9mYdookmPCKeKjzBzFAf6a4uDdkOIhxLNh48lrCGV2HDGZaxvP4Go4SXHR2VV0jvwFu2svV+VN55pXOsHCy0DxR7qcwH2gktAO8SuIDiRleaHAd3CH99V2wCsFXK9siVieUKRi7alYSMZ3dkPZrR6uefJZ4n/rVajmTQNeYqZz7EZyZ0baVY3cvsGuNsx/THtgl6ERxtyNyvEt2y6GvMaLMExAswIaOXrQTUMjNrMD+yKkHEbvb15vUYhbZbzViLY/u2+LI2DvHOvd23b9ZVYx6rXHzZnYLEJ1TmlD8siVqQAOTS58yCeKyQvCJMN8hH99Rrb6080c4AmuwEGqCTN1p5CR3s5U7har+VP2c3g3Y1OGTe6D24a19rr1xALy0o9q/4P0uzzy3h4tyyzyC2xqcaVgdbeftqGycSQOCAc4FCkS0KFbnVRDB7BCsiDVn/kJwmSo7LMiAXkLm+vxvKJo5YnZ0jZHzL4ZpCxVzJSz90a4+5nnvRW7I5gKf3Z2Y5MwYg5Fxwws+9Y0HSi+ftp/jzC99lTRy3sIT4U3LAh/ufi0Z/1vu00Dj5NcGUfGo5c+unqneG13a6Bf1AAKzKTImq/PuJ5oBhOBEO90gyIo9HBRSrmXwM4s8guo1OmBl9gWmlSFgR2BzIa07Ajll/lpeOufsy14oUM8A/b2FfdFKzOv58cK/WfiQHqiuSse/SRYZt1eDIuof9I5nMwvUak3RCov7uQtlSTRzGb6XKrZoceLK/dJ4yIgo5ovZ2+BS4dzovu3LDZrsHwd6GViLbo1GVDSrt1wMqjaKCTTgRC2u45s2uVwKAHrqjewqoTpPgCKzFRdXbZPO3gBSiFYsbSDK4gUwBeQGT9e47imfCS+qb0fctCkqQQGXXjlb9ei6/1dqal79jo//ke/xxbwKZw3tRNP4k+35joXpnWgdKg19/in+RM6QCtItyiuxqqmAop3+VKWNGhZQTEKLj8RRg1eA0Jnx9Sof8GdEXb9ygjPCtq4DbnSZFYje1uy5m30DNstyj5E/m8dQlL2SEQu3rZbQ7MVbCrsJAVArwUDGiM0TmmFZ05MtUiJOVM37/y/iSntTJF4XXPpvjpxoEqxMMjXSKRvb+YB1I+3Y8RcJr0Dh/ur7nv8bY7LJC0xdaTWTO42seYA4GtXCf06us5z6ezQ91vx0JA2wigdxSMyF7VbNH0d2LSTDfssJOmUPJlv+nMJ4kIpm35mpSn1BxVWyQMXP/uJ7AJYqO+9LNZ9DjDkgh5vTyE3BsA6r5uzGe5hp7UtFLIA0y/mq3lMQfpsTK6Rt7FKA1zgtqdLR2Lp2RQ41+qmGpPl7XQJuLOVJ9B3iHnh7HgmqK2UXXpet3GWSN8tLWxS1TkJzuq582GoScOzLpG+2+V+p/jRkkenMG66ANHIsSoDLZcUOq/jU+IHhcS7m/MHmxxTD32Zrc1uZganktJiwepusgewt5OoyrvmqQiucPOfYl0MdGxRJCC+9Da1On+Vi+dWoVbMgXwE/mmg2J1H0DUPW3pYh+6vE9ZpAkeONZDA7Qxowa9Z/pKc1Bke9VWTrBIi2HOnTMJgqIuaKN/ooVUiAeZcX6DNyE8QK5ZgQ3jndsyLZ/kv/gTNH44wBt8d0l6f7cEATSv4WBBQU55yL5Cf/GkXph0iRns12XZQqfBuE89R7KaSxcnbfG/xxdRKm0wJOdgE0HmjOS5pyK+sq/dlGC67470zA+/N+bLH2wORbDl/NjYlexW/enCaVInO80iOegvty9jgBwH+S7U8ry/jU8ywY9TeKlsw6qCXOkUuHCBjo1zIaeJ9t1K4JWbyA7SAdLhkFimsPpDecYe2BOW8VBBGqrpGf2lq5uFnBXfQaKSxR3F+IRCa0OYvGeobuhooSl5v2O0kpPZN4IxG0l+8rmcoK44imqtp5gj5tmmTWgPKMZv4hXTi+pTu6nZdREp6ETajNNOp7RAVodhx35DPVPAbnGcirBt5zEDWvlqDTjTWT12Xifa6V1D5DsGO32WhTFhvmrwkFnae/3M75KYK6IVOQYnXqUiqdKNQD/+Ji34PG48CUR2/ndrgZjJaHqc365oRmzpUS2gMFqiQ3xVB+fZj1Hcqg+OckS45oWbJeIRF9L2w2pdRjbuQkS1Dl11BVmejphy4tdqV07dLl9EBoptqcaEU7oUwG7I5slgBK0dkIBoI4vEnVAi6mpfd8gLQxFalmV/Lq0uOuvPWtel2twzXlMaBqd/cXPY8kUTEObLNW10wP0U6U+kYuuj6smgCtQr85b84hLvsNPkYOsqRqJtAW3hK5CWn0jcWIxNX7hkbGgLTaNnba53lICj9lC6mzapatNHUntKuJZnkYG7yZJWD/5RV/rV+MNtebGeU7nQ8RX430lECxSpZAwPykMYSULPUNa4OCltR95NNQ8VeE/8zKEm8emE0BrbPxCjH/PVLo6qF+408PQfnotnD49RklC9OmvC9INggr94OutVQspvaVuayZPMGVVsQRizzdLv5xVsxIRjgkIg6O9Y9RDp50RuQ+1Pey6URd9AcW5ywCSMJu/CUwGgH6Q7K/whcXBb1aTvRT8L4N5TKKnoiNS+EEDcixGybcXkS05EqaCVvXwApJxfDI01jKOX0oLPZXLr8NvF9eL/UofK4rB1Bt1AuWGrKT4m/sTpncXukPSHK8e4ABKuUouiHRuxrBMrj5c3fWL2WP6aPOatvSrW5h+gAsFUogeNrK4l+qGDnzzV5tuUz/yglTU9HzOZ9N4kepn06vSdWO/vj/16g4JYIN53EqKhH0q9yKMhhaUtVCLNIi0BjlXZhW3FmseyO+eryHCp6rZEUdin+VuzWKuPSwbF9C71DBpIPBi8CMEo1XJwvOtymjJV5NcPqr/gyElXUm54ZhF6oKFq/NAPddvnjtq/6RI46E+HvbwKkB6nt2C6Bi9RITUzBQwDKuM5gEi2KQvxmoRNfWLR12fn4jWSpSr9bvxohqqXhTjx+PZ6rljN6Cxg8wp/AxEQhVQjyY2fo0cdBL1CaYHdGmURuLeNexUMqbF5YFPkfl41ttzdGWS3kxj8c85fCKmFGcNMDTCGsc5w8tuxJuzzWgFlNyIVbBFFgXK8GNUAhs4f1hotUTFj5lo4atxw8PzDLNkyZUn8MFanlb0BzP+6Cindd9Ve1Z4gB/dkS2eOrEV+XcZedvxP+LBJorqWkXioBT8Rw8vxqH26gPrg16rWwSqW3iW0Xe2mOyzP26slGkbkespwwOeB09bPp898HJIT5GvIm+C/ihltSoKBz3HcGzv9/df/YbtpGyJguL3sQgBtb2aYzSnnTxZwIcSUL44Oh2uDORORtGcoRf/YTvPqbhW6x+Ha4MI3g7N8YS7BRnwZcXWwGb7dKDqNcDuyW9r256WFdCnSUx+Ytxq6JVG9aN+qvo8cHHWu6t/Gkanm4zYaRYHkeTxAkJ4sggmYHww5OsDSi/TCHWTuk0sQZauhGWy1FmbpKTwGwbMJI/3msXwENztv4osVcCyb58vSo/wDnKx2se6GBEFd4I0aY0MkHqj2qeHUIzE69H8QS8Z1QWqlg89/MaLBCCyCc2vwjKo6kEAb2NkwrFCouI82cAfYdo8IEVyw5K/erBoD0caUtW03kGp2mVFgsE6wvSF+XjXinwo0hw1Nb7GaTMtyDleOxq5UnQSpaUmIsM7cp/9hNCDRPXGpcUl6IyDzQNE+qaJ77qX/RCU1tZV6SJdHQmGG2eVpgsZCW6YB4U6esJj8W8hf8vzQzoTs7/hO3R3qVdgxk/MGU85iwx/VC3sZ0qzI/5YcERsWWOKl1l+wRi038Ts6oP1V0e8FiJ853OaPkP327KpQGl8j5Nr8h7CggKDQ7TCKidWXqiPT9acU3WsQmRAw1K2BHhL+iDmM0pvZPZ+cE6/CWl3uBmARZTkkJMBLFZtUTGoa0YcpqWOQWHv7bzbwW65vFFUUOOgNZchIh7h6ge7q/HwrtHjLJYWZtj8O+LONdHc6pcTTDLHDKBYo6Xe5gMM8rScEcXcEjZR1XNZFAe9t+gTA73Pigq0mhVNlNH/vgIsWhE1/XBanFlxqigYnqYUTwYcPLjTrA/U07Uv3ubsHNPyWL/uxtPkUrfujx/lq2wxriwLLsM5k+4gjO+zWouzAJwxBVf7sXHy9bqKtgrW+GnJquEWdT68zUwxgGGsXJ8jiCmoXY1XCxjknZDhXW3rzLsfTrWafMYx1OGh9vsIKngbPc0SGvyavopV+TM7aGa0+wx/X63JVIeuSu8/jpfVM8KLjPgh4LFP9RDYfjXdfLnBt7b/7Lzu6ir7L7RLdMkRs9VZulW863vXaxYUhHhYM4iGwD+9BLPdK7E1D2YiMch4TjylTG2Gx+YPHu93YThzXwgJrnUoab5kYVjFIRcq6rFQW+7r4bO77i0cH+1wn7ozRpcHb4bYPr20jlCr3D3XewxSrG/vfpKUZUFMtgKbuWT0y5JA2Hww+p4c9Xh0Z4d2xlEedfc+tB0Tcb9JJaa2TtktPkjqLimlCqafgSrpSGEckuwKi3cd2Se85qM7hhrgQYiK4FNFwznvhsC8BL0cfOfgJ78xKqnVQsQ0nlDCJDri71vKJ5YmcqeBo1DWGHBDuW+pHAIv0bl/zPBlgbDyz/LBee82Op1wtBlL44ws740qxxiDIgtS5dSiY/dnq5m0L2A2d8xHTwACUL2mebFh8+CZAUOu1zLm7sOBnzpNuSJSjSKqpNDrsq3Mklx+g8sWbwbtaOEcFHzAl3GsJV0mBDlkt2Z12R/sIa6B6dkVVEk0KXW5TJKyfwgXC9T+IzINXLv/WXK7OX3PMHzPj38ktKGp5pkfskBntwPh4Cyf8QS7kERVngKwj3fkrCY9BSyGK82kpDslAYLGy+DZYvNgI/n0j2RHYHp3nLpcAJqTTGRFaVVd+tcF6k4iYYIWufC1C5GBq8hsxXzkIDpQj2jVSH9tPs63ktsn8Z+d2HPwOlzcSBl7DfOTcHKmN4buD3ZpY2SI+jprBjcaoBy4MCIBSRRPRfGLBRjq6HqmtkL2aRVIRBvtBNw5lkMp2dNR7bY55yosiBA+A53GqmJBDh7SY+yOGdlmLzsbCebIIxIQettHgHijxHEXorl+zMHqrMfrbR73QTuYJ3v74Q4ERAMS1u4i/W49w8xoagaVnTImgUJnrx0yeZ8tB2w8aFESwufWIB0IMy1tfbzOrXZN+r7/sm2AUsC5UBrVtg246jqtPeYryP1L/xIA3AVEtgpDxR5bjc7q2/UOpPX+Nmg+AAXqJFqQ8lgPGSymT36kqpe3mJjSjHh4ATPCyjNPEdLP5SXkxMOrf4dRssQ/XkZmNmUs2dOf3V0QPrHJ3qw7wiDO9DtUilFsETLaw1nGFkv7u78fnH81vkrnSdzP6bGdRF5eQ/b7EN9tr0surclydPvS9EkfVSu2XwiSv+Lxoi81vS4aDlwcoPiVFF+Yc7yw5hKaUcRCELl1mREIp09Ycko/MEnNABARxg8MEEei/mVWZnK1ez/FfNLkWV0lieUfNJ+C9TTOMK+AhmODmYS5++5AK7pjq7ATApRmfhpkygn9KVR/yy1cM7sg8xTc/TG/UsCB316iWWBC6YQ63mTuAwkJYKyvEfDfDbV9dHrX+/ICzFUCTQKcoX+yefiE8ve7AxI9TD2+KaxfqNIBJvyeSvjzyLoDx0DcajJdvAliVM8lLlqtatpIN+VCKm+T5+ApCSn4ub+53wU9t4C+7Z1KiDHigT/LpO/3IyHCmCz34jnDCb2K3Gd2CCkWtP+jyK3VVzzkAJti/qMxVRL+bKwDkhF0fr8rM6DiL5lQzFquM8FdzYlvBfWclv1FGz5sEV6FQypoDSIQGmCNgbku7NsbXxFkPUa/3h7AyTM0/nUILrulLimREZ8F7WM4jYM8PGvxp+adWeKY0YeXHjbjPvj/+N10ippi2GC2MgmGAfaK1mmcPoJRM+OR0Fzta9FAQL9zGm0nE1fCGAV6spAUQ6BB6Y8XD4+9UyDOcUJHjUmnwhMNBBnJkLwGjJ0/ghfN8wKhGeynWwusXK6XL857RMNWvY5Ku9D5EO4vOyalYxwQfOAWYfilHGUpMh4uwxqCXbN1y5tL2+8unxKSdYn2R4LeldK9haPNW3zIwYAU858xCRlK+QNkSnEAkrepWehyCPvDh5n3yt3Okz3199S/b6W1cuPpgvyy0Vx+FKbwmutXMO837R58XI9MFB/N/9VM57neEBtbI64aWuit5HYzxihxZNR1B4BuGfxmHen5fDhSIE+gT0XKG+N4nKTB1YDLbHedO4pXtQ13l6jKWfPvwLNjDRvf3NYdARVD1MrW9RppAQSEDM+8L4SmseuocB9v7rF2b15vsivZdxkLUyVOllEqMKGaoKsuE7BQcCWOALCXEfQowxk7P7Fjsz9BEaEmRG/4RUA0R3H/9OzxEsnZ+aExw96+hm4sX65dvz5FBVvrgxp3rjwN21lwkimdRLZXEYmCYwnfyGrRMvciZ36fjvQkgyAqk+AqP5KB4vcZd+7MNwEs7hJhxdviEJpOgtak535EcpT5pwCbMZ1AxShISjjNIL5QL8DYpnL6yzRqxpIPdfc2SgEWJjwYf+Tqbh/OcasJxIFoVAG9N+3fLAjZZrIv/WjVfG6Zmh+uVEHatYNF1h5BeAHxTznFOJN8AfyP+PDZU5NAGPIXBsHcG7WjWs7aA+ziU4WJPvf37W3P+DyWWo9zN7tXtodTayot/2/yYUSKL+Nu07saNZsmZ46Ut7aDvYhoi5qScK4mRMiTk6pPFOqbmo9cCNqK7fkqq/v2+MbF4SPeA+miDjDlt/kg1W8XSdNnTT5TWj0Z6wpiUF3p5ViKS/4ujnkvpwLrOb5J2QCw80UV5QMSnmqr2qV2uPX3asfWm6fv6GHsCEdF4RpbKrM8G0WeQ1vm/Vgfg5RaJjeGxsU7h9mWv3xe4/nR65QCT0/ozmMwF+8O9ZzouSSEdE77jIYOKUljSgA/HGmhW7IMbPrknqcs7ZA/vSOcHcQZDfEtXf/PP5KrxdYi7bnB+q2cK41SfSUiljM6j4LDOzp7OAyHr8HcovAf1619310f7pAIxL65azXF0xPCbubvUrvR4UlmUwpwN1bYPUA/xnfn7xm5XJdq/63BoI3iwtVC4C6uCdANbC4sk0rAZgYMdlJJbjD8vbqNNp3mYhHObg+vM5t09cPbmU+1UDaIhikcp55qiRPjtWv/8vHzkdvDdQMtRgRFIigJ22uSucWRik6Ic1TTrvLdedBjaonA5fNg2sj6zGbztlAUa+9d51089ztkQE/aWUPQBl6RWTohdmJTN8UqfDTaF3+JoTpSesyvph5BafP2BIo4old+3jPpCU917HmA9N3esAiM/N6gfbHBxkWm5ke+P+7RHr5qgdncIIzsuUSUjMhmmvk11Rq6epapuaEuUqJiYGYhaG9g/YKUb3z6040FgvP2WwLjxvhlPIaR63lejeD0bIcRX6JpP7WVL+5Q+eijoA0abBbVTu/MQFe8dS7LYQRD7avvDpOU3M3ADAUFTx/bCQwCsAOq5LrzeYEVPJpOq+LML5I/rXsh2w5G1h6o8RGab9/2BraybhedMrq/b1B9k7birlBj6829PaTasdMRthShenV7gM+h6hE0j5WZHPjwNji++vNvN8/VhAySZ4Lm2fDgZirHxQurLVfb0ZROyt+4zyzK+YnqQLnM8PoLAlpRlr3uV+AAdy1G35QCVhntZHIscRitLJVfoXDF1Dr5/1Z5X3hGZ0nym5gEpCs3zn5VEQJ/GYAzzn0t8O1obUWU902caOjQ53XddTKMSUvjFI0vh0oQKNv7xirCNfJ4Kz7IY4F4xz40QcPsKr3yPEfp0rigtFKqjbhuJgRQR4h3bmTtYJseaiYgPOnpVXd0PD62tWNE42BP2i7kkR2wH5BBOF9Q7bHVCuqtEItxHPV9UlB016PRJ2J2RzHIsIShsh4jptBC3eww8zc8orWPyQ1f6A+2iS1AzfYxwkDa1bYByUcf8+TcvMA21lg7OW4c+5E8ksN74/reZuUAD6QjUFKJ7nbke7Jwz8TX83uGKH1aH9q2xq2q/XdTuqKxzk6uEvB1i4/kLugxFyDcLNR7ZZhmReel5JpgYDv9qzxtkb/6f5SQejZdT/VZGuML0zg2k/fAVFQXcatsLallxvdyj4HtTzCF8f9VdJNHkEaRosOtpJq7qjByM/r1x+TrRJS8NcdycZJkHjBfOF/2QN0jZ/Uh2MQreZFoGuF0ez8WelwTZjt1kBTuIfGqeKiGOZo1dyIvOkhf2LVo2nhqx+NnkeFYKy1VT8uoys7xetCUGq5WhKzHQ/sQg7kNcY5PxtZIunA3lkBF0bMkFYtNYGBNmK/XCCkWb/u19q4hM2qDEPvMnpRKVOgLLv5rEBjX42m1P7NZEj1av8R44bje4fa4GWQG0VUg+Xy2efzGJxXHGk7Ir/ByoUOvDj1SqNVSWpUfCBO73S1dp2apFPVnF7rMddGTOIVv9aDDKR91UateudMmYrGsvaRoOtHYcDJCr3HkfckmRz706/aVWa1cGcmqPZHmEiCncA3QeUydoDwlIinzWNj0Y3c5+KSUoCwW6R1qAOvy4Io+KlzvWYh2j0Rsf7KwgWrFCeEB7DZTMqns8P/IovWeqIVXua+a3bIeIaNCKElmuCPUAYdDeKHqI0vbl6bHtaoqMboDYta5WJ28jDIQn4fnevvpJrGnG0W27pk/+j8GaKyyI6n1v/7ovIJTBrSChO8SZB0zRruSPFsLR2qxFi9jsMi/5L0CG7mMcAgbpFMEdpQmh1gO4I9ubl9KjuiSWZzWWCkYPVGP9S5Y8pKjqx8Sw9rmy8PINlYCO8GVKdy2drukG+N3xrxuMkBuY6UXpClgG+2R/Tl7kIwfA/Xg7hMVodxDmrO+1Hx+BaA4IvdTQW5uJvuZoj4XYJ4evMNJjudlXn/q3xuY0+4dNpAwpng6I1kcH5ioKGOpwgkppc2ntjmORF/ZJ3tAQ5G82W9HAyKZcZsPwCDMG1wJCkNrCvvRcNTludSvnEHPCmMds1HqQtfB6nGsV2ggOH+wNg9r6i3nVCpmFFAjVfxjGvvPQ4sCBzddnV5D/aerQbRWP2ky42CYNuxmo6yWFlBlF9QqT2yn/EBH533UOMjdnHH+fhNoQf8SmSNGIxgU98kVNe0mP6ryQdsUreQLhZc+QIwRhUxoJE7c7lr0IQ6y2iXKrm4YEohgPzO41f0zaBbaUb2BMDh0KP1taCoTdFaDzMsbyjXDGotIWmylFkiG7WWgBBPb2bxAt/8wC4i3dP6IEAe8mAEoMeoODufanCCioQzM0ywOG0W+tZAGh51aBF/ycnm6oxNk3jkYfr2fVE4ILYKcKh7ZSkNzxPGOvulDnKvJAxLQVl3dAj6C2kpeeR5HGS2avz3I4fh0psb3O5oToRtk/v1bnKXM5yA+WTzDdgtkVNtpZ190laaRWBaF2oMtIw2u3uC1NmZMvUoN7Le3u5HaEMqUhCuwWw9i0tHSgD8SNFOM7gKiIzmTbJWKRliMK8T+GRm/DwC9SGkknJVMlBIK5qRxWjrJ/3EthKO1W3n7NcQrdnCvEOwxTRO+2oPB2BmPLP87q9WaBS5LbxELRrolAystjOXZImNHqs/zs+eU/INvfvEeT9kY+gxiayHFGCD0pXEu2IndfsO8YjktBytvxngfBNJ103d6EVQMLUTv492vI2QV0JqoizeSCXU3WMS6RCWO/5I0VBcqle8ZqzMi84f2SOH0bijLMVXVn8FJbGsqXW7VP+eY28Ar1brqF0xYr4ismwVLAw7YPc5ghsVd+WTZ7e9UTIveHD+oq5PyCBRx+Go11tkTW0GrOarzUV9Um73sbm4BFOLEaMEpPxHIAxhsWAu8xuBZ2qv6/tPqwPfKaC24D57g5dfBugfFH2fPgBMZmN1qvWHMhgzN5Ad3Jjv8JPwcGJC62YFJQp5oOjcjkGwesKu1r/J5BTWxUAZnzcUSh9ev4MXLE8oNhteHCvYQJ9Uf5V0H2iXkjZktS52LvC2Id0HylddYGyWaJsofWcjPt/Jl2ZIkrmCSkEEeUyaS082OQJVsJu+1ASwo3U3nE8zcO/WuYQAVzS4pOi5J2Jpia7pi4L2pawRINeeRbqyUirg1GMJBElRwUuv+XFMxWrHqjnZt/Mvwxuml1GvaPu8mB3jVwB7RZVk92z8ePHGPPeGED227/yd+eGp7JR0UUgRScaXa6p1t5dG30av8y5HEIBo8JYe+gyFChzy+f3eo/m1spyQa54IurpCbAXH8+jeGKb+/Gq5Ga/6HnoNUhY8aEWbY/nYlxSb6TxhjwCnxYmvUj8Z5Zl1fS/nER4NxaB1ct7HqFa4q4A2dQZCB0fzK0Cvbtv3MPSpKvrxCB2GTlgW9vw6qfrJjhjgjLcXpQxsozkntEEYqIoVYfFvJFvR3TmDnj6iyTMucuFV7laaxudOwzDG7KehZencC1y6c8Adin2+oXNreC9CHRH2snrX+QripeUy6FZtyizvAbEfqWVDPJVaQ6zGfK/6JKACbk+sH5FAerGwspcbJ9uB4E514lImTTbzfLoYKzTiC29ZpcoJpErqgI+4eBAD3ZwusJlc2Fajdq5wcTybxaozQNNnOUm+tcgiPHmGpNwylc+MhMP3LY60XqRhD+t8gLANiKkvcw+u3Hbn+3MrsdR50IoO4sj6tVLBkblvSeiu81uT0hjw0BE+SNaJ1XNamakWS7p1t776gzc5PVG84uRAjAgA+uXk3R+qAW55RpWE0iiyUVyVjd76W7WjaL324spVPUqoD+TxY1yFIGnjwoL/CjGDPCOl85nTQzIlnmjZJgcynJDC1HK4dk7LvKUJGKqqQ3VWqeZFsFH31qme0RZnXgDW9ZX/c+GZVl0SpRAbUAOmVa1WtJ4PB03cbpmB2fN6jGDcsTgzwLi6qyEbrTIHpC0cw/3WiEy9KdJaE9exoIa69yVdCAfPifxJQ1na/fxQSGi/pnSIOlqePfWNFJKxDVVfEd1Q6JxWZQftEy0Jj37nmy2zJMBGp90EIhyASljHyVTJk/ChFjF9pJYUBioP/fZ+B8K6olKUr7qwINW78E63BLVrzyJRyGvRRj21HvUq2u/ZaWHmX2uEaFrZybfBATLF2hXTC+MPDtsu3U2BcuulWJkUKSjP/qmdh1O5vTjGuaMaw0wLxTV7rZJ2WnJuH1U9oy1/1A0EtFgbUCc0ZwtVh06gyqYGqYMQgeeb9laR0SO7fMUgl0EbqvCAIa3KHsJYBTLLXzQrgOC1UffY5969CBoU63FAbICrU35GkC3/tMeCAevd7ogyKeOoW4RxiYz9iUd/qNwV679EAuuG3EzgEm3oVcR2rFtMkdVopcw7fjB3zkDTSmE+usiz8ZTRlFtGdjCPqEDri48QJHKNjdWn9hlGgD238/gfDlXJFCAp+tRlk+dpMh2rK5skBbb8/TE6++YtXiiZcePQkaA9pz1At42eZC0t8aU9Vl82MZyoVdP04LMEKcyS1vbP+c5Xl0/f49xdMmMybZujkcbLPifSAXxSe9wknlR5bpl7ZqDVIn6REBn4edTOJGMIqwtuVrmC7//Jh4Ljr/qSQfKqyilQxb4JZPnbn5qCICwRwiGyiFsK1T5qo8McEAbgtGJgcFJzBs2lRzqB2EcsUL24cPu9bFBUu4il22oR6hLVV1iABFqOkB4AuQpJY59JqEiPLFBIm0/eFYWgN7fhcqR3DfBqZ63b4/uK3Tm3x3IXIMCDGam4b5/V+2r33ZgiHmiPxwMJO/hH6r7UX+maoqWpR0PiuH0Qeg4eCNMVAQGwdVyuhX/50wlcPEagX2eVG2LTS19QD56siZTQ/wHuGGWVneRJOMYpYOznKGDhJd2BG/VUHkoBSbKT9JS5rUrJSpuHHKFvZ2zMFbczDOBGHJJb599C3nf0P1+PvXkFcuN3I+X6+GvFeC4r+E+hIFsmNB2vBibPAaXDA0YNGC8NK7k54tjx9XbWQVWZmIQQDQxpr0BqhzG5o3wEMP64enMbClT8qwzxI99oGSf+u5Ig3/1ASMsWwWC4ynROAy1mQvq967p+CI5935pQdT4BkpCnrEn89YH/yB8bmn6Bl04edjmN2/YEPt4PVd9N5v2LN4+4L5HrNuesrw0wQDmwqcrAyE2yiuUXdNsu9g3ys8C2sCfND/sLIdmfpi5BwhhyHo6XW5ZUDmrY0nsYYKMMtv4dfe5VnS3CVjD6hQC2KOLfO22Gxzlxn0+vfoT40jv4/P/2l3Pj8OPU++Owfftlr6BxYKG4FIIGUwqcbAuVc3LZj6AB0FnEkhMYLNRTqQoYBX7HC8/trkwch2ei4J8iOSIMjTnGwisaFU1G/Mc/LNF6G7JuoFOSS6Q6JD05EVrgNtUSnUf/GGwDxgGNv4fo47Fr20rm4wAFlQtIZC3vAKTV+rfgOnNyWiQECZlsyiSu/1eb4A8u6XdjM44/MR8MNkm4XFR/hy/XKeKG2OQ8rtUkPNrGqvYRCHCPByw34xXxTd+SNGnJzrbkCfaSGi25uwz0gxYE8b8/hKyuIji1mxKUhrZlvfYP4g/+DRSZ21YOe4VkiYOpP2wRM3NtE/e2y3ekt3YDSjiTo+2Gzery2F0y7m7d3WNrcqXMAeZ7ccGbgxCiiDCuCIbAkrK1ozxyrrL4APULp33ErdnIok6QHAGTFcn7zOiLEQSRDwS6qq2yIWoBFSZg8j/O8eNGgSjw5MQozw2rzHBI3lDB/pVEqzrB+KtXLR6XKZiaHvlTDlxNatjHjLk0N90B0fTC8iNHt2CrcY5ey2fBDUdd/I2rp9X5SH/NVNLpGzgN+psslfvx9pC+2xYzU/pNftWlpwGAngfbewn8F72qiR34JvTF9eRdZqkURiD1W6R7GOjPpz78aJtTQOQRYh0YPyV7oIZMK08IEgQ6z9xkNr1EuwxhPDVpR+zATaPfSXuwsUYD6SEQxCtEeGYtwsSEghsb9gLQuhdATqRY1D5bOsMCZNPNvtekjEIqZztuDY0k5tieCD3hUZpUwq9mQm0hO8VJkU4YBGzL3u8RUTSQW/JbnvLa2iR8TVGh5RSNpAd8+ZB4pZbFfeXx5xjtqomUPuj9hqu8Z94ZRNm2UNWYGfoX6m73zdnShCWD7pm8o/9Uao+7smAmq18Mgl9rSCAJk5Byf9FJv8Rl+TtEjcS4SBNYIhoB+TDQE2oJuAkF6/RZDB/ZmxqXQWEsOmBOFdHUR7LaAgEXYGF8VQXPQY/0GaGlMBMl0sVsz0lUiBpjghyhnu6LRziW8FSbm8lGTD7vAKgCghhejWdWPZQjckAVxbR6cAEoNIz3C26OLb3LQY8gLuImyRHMumg5NakJsXfF1lzdU4kMofpWrX1N7EiMq63b3CCl0elQnlUTWflPrElsJHAUPbfAnM8bhPdCzMqiNF34Ny1lIKY0OsN3VShFri1zkDB3cj+tynWMC9fxqFoDPe24FG/2t0RN+JYLGiUa5TWbhocfkzyebjsQNac4NouUjw/yJdeeUGkoDTOdLtwhbICg/Gx1UTCxpaUXTxbcFGwCc042e7UhbLVWexdIbYuE6xsfQzUdjpLhYuLO4f7iOMeIrBW3Iv1dTZZ94eSn4c9JOYsQHg/52soOVm70TQo6hXyw4xtRUSFbwoDW4W+UQuZgP+oFrlZns7ChlAli84UvIpIQy6FyS9n9EjBRXc7REZAy/2dDxZ/mPuLgp8razTF7h2oRPF2V6xAK/1TCuikUTJe3LoKY4gt2YzMEs22l9b+QKGkVlehVMqow2eDon4CHl0/hfac+lfA02uDHQosDQKE2akftBjejWvdS4Qd6I69Y4o0dyXFUT+fMi9W51wnSmAGZGNzRinhZ8ALKIkUdhDjEGYUwbnO4hHn9Skvk1WMp58llvVIqjuLk7HNjo75pUA0vwV/Je3zd1L/Y+4ACA8SNlgCBO5qbeH9d6eh5Ebh7ix+HeNZRH4AMo3TpColfesobXj9ggKLnTlFkB+cIi3oTweqvgXG82cQeuSkVBf2y49O+IqusRBecpgRkdvVNrTDKqRmI9yfIC4rX45276BKq567568F7ZpPjiCuhl9Z30MWzVjVLrqHhyUgVLITZjawgb5arvXK+1iUjfwhJuU2aWcpf8iKg26W9S+uHbMo+eEw12noxTdS/RI+OYUJKp0GYaVni2rCbh3ccZwtnA0CWsokBA80H5mQ/yw9AfUlDU+HBzgr120g1QWKBCzkGnJo/njH+0QZeAAhAKXcdoznvd8So7mCIGNz0kjWezs6tHXU95cBwHSpIHmsgrhbtgmTrVTPO5ulu2Yv9J527UU590kCwxsjIGQq0UCx0LDOPcdvEIS0FI+ync5A88PlZzCD3c+XcYF0IjE1xHspC1WADZBlN83ajZpki7N4rbPV/unM7CFW9woIde0Cfswb4PKy+kpFiskHlldc1GZO05PMy2oJmSAXsh08/LL62YWVKZhMyopvCcuZFRTCcU7tQPE88pVeXZzIwhh02SJmoGgnRhVH1OMC66XtCKrCx3vsOiXEWNiOcbtaxAKpvpCVgcvkwZnxaO9+SQJtDHil7C0YgEmWbvNAEQLvxsiVmeoXmPl4BudRVW0Mcvqsqb1xXsofl9khAhaUBNdKCEUVUYWjIo5p7CBgT3UlSONHTZHJ+AE7DhR/dqdEMYi97NhmqCgfKRXFgFQxGT2mYIkvNVdz0njVjttPx/GwkvI5dObrqH6AeYI0ZlOBIs0lS7SFCBLeNfzOeJqQWVD7GfLeMl8o3ddwnPpOixsSIWP0vJaaicpOeeG5d25TYgH1DyiJrtNm4iaG12Or/jzjfIhFkcfRriXZQ9eHO20u1WEO6aWOhylydFOyrUgg0ifDMMSBbyZ/DUQOhZLBwFUmwFjC5hmyd0Q8SgocfPe1fFBjj3Z7sQrWdGcZM57ClC6PJYkqaNYevUtnWxDJtGsu9w2iV0i8gEOMxcTgNIlp8AoSu1zRJMpgv8vaFL1A4/ehnRUpod4FVrM8IcMhte5tqBuyQwnlvcgjiGp6Pt7N6kzNLua3RMSz9bZaAmT1YnENSSHXq+yj/yDXKDzp1ec3IToVh269Fxx0Sb4+7fQqml1AEDAUuhQXb8acx/ErWRy4qkkINVhYYLbDGxyRso5tC//eRQFvk66H5iziCs11YqIwCGGs73trCtB872aSsJDYuxKcB6L9yqMABaEQxuVG4jYXITfmcqx2qCDFsb8tqPsgcfb4VuPBS2diaMEsquHud3N1JsdbIsbGMaEWsmZE2nIzkMxk6gSCPL/6belSLMp9Uvj0rfd2NHkedZqgc7scx5zQ+cfs5ZpGDClgKh6qROvtTW9cs9T++mU7vrSPKdpNLsYA+8HvCrcenefm55QRl8vbAFTxaE3q8LZLZNb2+FZo2e/5cEeisuZmjrY3xwv0S3u1cQR9XhorWOMjUth/9f34IuAmGlSbpvghz7mU7ahfiDRYigT8y2oX9sxwpF8movTmqQwxjP3ot356Dpwm/7AluBUJm3/4l17swSFKnnXZhlpGAom72/dcoDXWmwY615bfGvoTRbPAxwtv++UybD6UKJOkhlw29mXkt2EjPvlYeVLal+Evjca2F+zNYpxQELNirEz1X9Cv2Z+0yxEmNGUt5fdIBMls/svU8js3g6IL4Nuv0Pnh8iDkoTHaJ4dB4zhO5Tub7Ai0OABIUpx6+Uzage3jzOdvx0gNA8k52JVd/SBj/zHOel/3wZ6hSdKw8nqGwxPwGnKd92e8uO2jmnJLw8ZHZvoz5wV8Y+q0C+F/oCol6uUXFyRSE+E4b5JOdt56vNM0jFkQnIs4qHFZuQpphA1+AtDtNDJQmLo+4qn+94lxWxNkiEBj5Spu7oC6w/23L2fNwZxpsgjv3ISA5auGSb0Uigj3cb/Hcv+Xro9qJgw18AauI4RtodZ9Bq398fq6GGffQYrvn46CEoLGBPCYw+0XjUGfr8VBYgGOuET8zEmhHXPLP0tZFvucXWHssrYObnz56ZptthJXEihFk0p5RwjUehWASCOOm1DG04ojNMU0paLym/RGXGaezid5W8Wh/xlQcMvozRRIdPT9ko0nyEsya6kAyQH390XsGxeG21kZWeeiBEEzISRc8wjL96uIhBAl/G+ykDfKk8SLceQPwM9C5rpdfS7Yr+SkL0pK8dqQQ6upPM2vWIxmDSnLU1/d9yzKIlIcpygCzPJI3sFn6zeftb/9lINk1ZRdQENHRYOiOw6xplIVevvmHoUvIzzG6SHpWk5pHSIz/H5w1+SG4ArWiTt8kMykbAOeRmV260ZXwhHkoG0kcgroBwMcZfBoPKyP2GYJc/HuQq3x6/j5iHnlFMhOV5X5vz0wwVbSMhfUoMmSLE/qFCEw5m+3pRoUtT/kh3Ax6fzjiexlM3T0Zm2UWneihe0R6fGHmBNssH34tat6O1CXhwPEdmSpi/1rkBjr7JG4hOhjOANpx3D32zw+p3oFh6OzVjyCrNGfNFCJLduntdFHyhyf2kk7p4/RXp6kgCpmnVfsqYH1g6JiazK9uYXlqeCLhLtPVTuEG8oP96ArLgBzVfkTUl3yVGDNLI9JU4Dseck6WhqWMSZ1Jm6wWBuZl0IdDvEjVBt9DqJPJuOMqlxnpbTe7WfBjfjJjedi4DF6MHuxLrSiBvuSYZEtT+xFhG2Brt9SkASwtQQunI16oMDRCecO8VgFIMaiV50tc8keDd859K3SpKxUEybugG14kslcH2eB+S7bkRP0WG+fZzwzEC2EXsNclR0JS5LP8aZoJnm/cRU0kbsxAvFiPNb+CwyMG3/Y/gDZNYAgY/VykKCX+wb2MvVqAP2I0xECV6Ad39dBykRT+5oRdj/zuNpR62d5R2zZTSnjTEoT2xqztUCcerM1+HbKTJrALeuZwMFwwfyuywZGbdKgVGQuXaJqNktTj1UJOqJdV9d98ZBpGWV4po3l+Qtj5qOWmaGtB9du28AxXlLAnrsrr0wh3dFeQl+08Z50Cxf7Bfpyjc4vIa06kxhixFRt+msdlzQoqDYKaW/IpZpDh81RRzjvwtnyIs9cfjFLluUGGUO4Q9eCo3JrrPYs1n0jc53VhNKUUsr/9bbMy45csgLExQbJcS3EniLAzRZ6SMrOtPaq6N+DJ1zXbcnXRwDJhG9a5L2l/qGMPF+DX1J0eIyf5/u4NcCcOCLZ6icHqq/BmCy7y4vA22nS96pIAEvVx0ntqf24ERwl2OkC16o5OOePC7IZ9P6sHDonew+C70l6w9H91tB7jvZEPatEzjc/KIOg4RfD23eH0hAeLBO9IiLS7zida35v1f5m6iJ79L8RNCW8Nq7qASfPry+Ma/aiiIsmTIrWhzX+srEm3ujQ/1VyqwJ98+6mvWzt7s++2N4O4nMp+T52aVoKWJ2rAW21wxIbXm5zDM3eWX7UBIQIMQX+BJFK5jmCNDXcXN7jrDBGBE65TDgooRQQ1Yjl7xzsfCIFO5mbFOzptDTT2iTycsv4Ph2dGoX+ZcI2kIR7MJaHV2sieLAE/RoYyXCNNyFYpwqlEf2l6wXY1N1TIp4ZB4JMaUDccqG4A1ITq++g6xoMfmGQ7swEc6nRhFydbeQryvwMXwYT0pOV1r8ealbMujfQdcwBY/x64QuLzOi1/rC+NruRoEXawhTawFGNopFwkttl2i+1aICeT3Aq4Nq4HexXCe4X2wP3EtCQRDvytziNDuKpMc68hdeyyzHeABXtV+5AlBk6cl/WfoCW3waiM3IBD6i6CixKsx9foeepTApdodU3jWXHjJVx05OYYBOVw4XE0u8Fdpd78heaKP/nYGXRCoD5B2DOd5fq0PxGcNLnHRlYmapjzdA4Cl5lICXrP1JP/XxMAk9kgijqoy6svBTEoanKd6CNlgTLB6z72ETzRFtqAElnl7YmnjzkVSy3vnRuW0Tur40Xhtut0oYy3UZ9EZTAA/dO4DDZ0OrGqp+6ZDk4KwF0PS/EY0Bs3dlzP+RJaIZXPrHF12xrtB2BEkMZaAAiYOqixtAG5EF9TAqYqYd9lR0viGHPh/le8szszRPIyt6YKTN4uZb/WGbIhsl41rDUNwJuYPK43N9/qlbZgvl08zMqfqg4tu7KDDREb7W9OW/cuua2BgaHjKpLYIWxiNGCu7M6lUMPpzFh+U2QWKJjaagqe1qysFfu3Vsrih+Fgapd0gcRUGYCBZ5akEf+L2qpEjkxV6BGuJLN3sZWbqR3trivAB6upUkynPXBtudVRiPZkfNAP4OVrQoRdoAYvcKEZCwjPCWDrV8XYXnPHoPDzbPklD/Rq0SNvwRcSlyIp8oVxs6Eqlo7LMKin1SC6P0kBzZQCb58PyiVvAMoBK28yXajDIld5Yh61wHhD2trppDmNIDruBNjlrNjiD/qn1t5ug0IVv/rJpiWjpcvdQeTPw5KmH/sbx02kvzyUSdyAn+X732OphxxZBLWEQDHN7lxH3trANqR7712K94MVnBzAXd+bBI0dAuNNp/kvAYUB6VCKOne6S5bbVTshEjvalaNYMRuvx9wd/RhdGDU9ImhLNmOqfbHv2+7kElZpvzLDKij/KDtLC/U6DXmQMK4QFODxmyN0XJ6zNTmdxM7p2IXVxbVQgPUPWinG7V9naa7TT4XoLB31ejY8pUiADYYDMBH86QEhPahhN3wakA2t5ri9w0O5k89bUQ34RO1VBf1PK3K2dr0CSD5yIjrkEQaXGZmha9Zu4+cFboBQs5gV25P4F7Pll7VPH/R8P0XmyyjRupKoy01D3Ch7TfmmQOneKI3Pn3LvhcnBp9E7UpX05ndlfeXBGqVAH/GyqokE7yoz1fY0duoHb6Vp6qN+KWDOzm093K22ZOEClwGE1IpZ2vKqCU0HhmOY3KQPoGbEA5c+eL+kjBLtqTG8LsIIdz/MTDzdctYyzn61Gw9++8l29LawU30RQJd9L1c3WOMI7/jT7V1S6BmjA7VpO04cVPAfVFsnqT+mP4L5/9VOOsdwo3VpS+OYvAls/wMkOkgIqUnQFP94QmfsHp5B1FeMNFOkMw4b/Y7j4kRXtOfU7kGTNKnNFE3mramJzW5mx5GhGk4usjaEgnlTX7+0sdBkBy/6QAB58lTzP5rIPh1wk85hoiW7O86cK0hDjW7lE5691TO9CTHdwB6ulqtyigEl2JYJw1LC0AD1sc29RaLFAzS3Dp76AP71t+tsCqcRwrYyAN2CaZjdS4WAiaDEJMI4ogtk4zr0lqmqdqj3LGSFqywJEaCwgMftK/1J5CeNLusntJWjOEHnWZcmKQvswvVJ+4jNZezepP9uGLf5rbs3E3jiaeSN1EuIHk3UUHKGj7swPoGDh2dtykLw/3O09vmepCoESvFjinqpGxZbvaMQ8FrxJyg6xhW9WrDaZF2JP0K5T11rUUTKEPp4mIzuZ5G2NgjiZc/6qTLM1RT8kOMEUf+PfNBW1nclPw3eFFjPk+qKWJvFw6InPLxCDWXC/7pwjuABTuQT/fD28Gdi8/SYDPgl4R+e9CgxMISNc9TkGA3HzZnPSU1pcwspAL0nQYBedU74mC2bRGvfnR87/gmnsSe4oW7pgjyjkuvrxdpmIu1w0JNWAOl7lnobmuW6NdDiKOGxmfW3L7/ZDlG80+mMZW10MRqU2JFaEZWpi4lI0tGCFLq9xL//ySsRBESI//rBUjgTKWlH2//aw8O4R2CnvwfRTnb1umITdXoPbrt8O8SZBvJdAjg9e3NTyWlaESY6oqJiSodMfpMjqj9dFsr7jktOTAz3UglZ5jwJbOh1P8Kv8aca/snSNFXR5wXVlT82Efk1SifGUEmcDL+0YZzcd6TXgoi82BHRumy/AUcSXowuDUci8l0mV4jBrangjKVjHR/tba3aAa8/DqM9ZRlYTUjOHfbTCYMIFHpksJzJe6h6DNwP9+xBUXRUsRc1sDSseTIdnwchOREtn7Vb2V5jzEIhJ/daqJCLaspQ0LaYGvCt5em2WCQX+0ZItcaARjqp9UmyN/FcTN8TI7g3r5sG2a+Up0Vy03+rNyuJPuH/hTVLtKsasQ+MNfL7aJC7X2LDscTZZWuUrr975ZES1VjlnDTBkyJB508UVg4ytRDKjxTru2t/cfmRQF+s9+UlH++YioCEJ4WM4r+zq7bOvoSJ/XASCsy/NQoLeeBjXur04QOSMbgpzMl/PaO+vyAy6VuG+rpAojLGLqYzcXIM47HXSsGxDF2hRyKcKuU0rQSwsYJ0yna8bfSMzvn+K0UHA/IuiRsHosJFqvStlLWQdnibx9NGgz+ElmPaGrLxyN9Oz6fhryWv0b8HeipJ18xXgj3S89JsXLtZ3Nt2fwaGy9PoyVJk7o/HP4dydv6UbB8lOBHSMzLXVyRXze7T9dO6H54QxCpFjG1CHhKGK4Sic+hoLoANgyONK+oLHv7d93utVrubMiCj9Yq7ycxKjeMSiN5mENPIwD6XJIorFDnwwNWj8yMppuB/lKbMk2/6PpkUW9fE1PK9d4I3OmqiXwz5W/2VkM/sgML9dTV2DedisopN+cGXDPpm1mN7Hhb0Qu8LCWptHsJDCFf+e5pNG30j9sd0FgIclofcyuR5Tqh/jUMhQR5Qgksshp3dFulWdvAVdrGpnPE39Y1T0LZ7g8JAVE56wzg55JYIiILBp5Zb3Tn7+80xQaka1FGk/bXnbJ8//FsrMuY0j7oU/DuHuH7o9K6/MIjZiaBiNoN4P3K3ufqxis4rfgvuNAPa7UFFN24oK/ZpvnAuvqT6qUW8G2aHx8cA63RP3WP7ZG5jTDfUhxctrcRzA868LEyxwwcT+OEexXeCLCz+IQ1DUolTXdgpCcE18UgPMa1uUZrI8dN1R6GQFsIsoeZRJ3nWrnEqY1k1j0LGF2YRq6h9vr06Y5osXeJ2tdm+nUOYleuekPJLc/KzhGIopMXFsSqGlO4JlNPkErG7VvMM0PN5of/VhSM4D7hDt2yvea+jDmhSizTyj+bcGJFh7eyYBKquvx8zD0DxtWItsYsnxOgyPOTeDdLgQnYT1q3erS0xytJiMnCxzI9wljPjJybtmMSk1jvtqzVwUmsI9/WCcCcd/GkwLLxJMGuE/FXO0Tu6uJwNlPtUkVIJ0Kpd2e4U6qH5wZMqg0WKg9NRj+GTn3RJIkKia08a73ei4RPRqDTBL9/ugP2fZ7NK+bZ0LBRYuZYXuIGcibtqMzBP/wE3Xx8TgvPMAW2dYi07iqX6Ml8e/jnDHqrAXq5JWGmTFQ8zGaDCXhswZSj36nAlQfJwK7dKpvZ+wiy+FZrM36T7ts2Hw9szhamOOApcF91ETe2nvbNvuJlp0A/1UhLxQ2vXs3GVdV2+BVYM8/6gRnRuTrbhg6avJoCtkDiVzrAKPNAIFr9EoaZeUqHKWSCproIA0m1byGyvPq/h3oPxapK65jDdaU/np2FdeuiUIe9a5PRGzIq+vV5zZqRrs3WdjTX3Ou4gKz8y5iivztPuXZsukKLrgllinpr8fJesMhWALd79VfJUJTZYw11bvptiDHh4AHYapKSwOqveiZKj24RyOtk0OFWCJ1Oz73j89P4nCaDTy5iPsp85koUOHDv+tWVf4QgxeOYIj9To2saR0hT4Cl4t/2V12BwIQFLngcjrCvw4fv6u6pTXdD1dbXU9LzgkHXchIiYrHsrS5ZvdOKRbETVMjuzYlodGukXrhyYWHpYv/eYHKxNGiAghgh29NA8IgfDFXzp+q4giYFyApVQxwwE5W4k744JB6dT5fUwsSAnIn7uDQHTXoo3PMAfFGONfmiP8o3+OiiLziOt03eC3gQ6ENElmub80Y4N0HquGuGR+YW0kaVap6VBgRkdLrgIOE9lW6YnaDkq/mtCmtGNr81g3Cd8pQTXkYWccw3nlpscuOotn9j4iEAbM7EwlUBT2JoJocKOtSJugGjY3UldSnzV6Rj0TefNCTCm7Y79fOuAfySUz+RgzvuPi6gH+el5CRzX7zpWsvAidX3P04Jnm/iBwCpFVYQ7aC8UwsdLi9h9Wu871N2UWgHPJ3z12ug57kgb1vL9LBZHz7PrfRbwPenmUptM1eNZ+B+0CTxxbL6ynohjsGN8gzEcy1KZCCxV03bDZk27/9/RoGdYsM7/c5so+iiI8AolQJ2Qx4t42zP64vSt5nfxOomzi4swOT+ode3Kw5f5sxSe2Qsy3YoKGF+UH34E9mXYJwodC9LoOzLV6hLRknnkvUwJbZTTn9znz+nBrB/c/sxE6u1ILZvITyqLpq7GL9YOFBAbHNXNNtG/QOGI0YhVoCk4RrnPP74OFJ8PjWeGp5iId4/6+5J6Se8jECSkbYBfYntyr2vDXni5bdJ0iAO4XtiBNTmqTkKi8W/dbnLYkqmogWNJy7JydBFQtYgxr5ROt+5ZVFaOAUQ7DlKuc02tAP2DBtNfpS8BFOX176fFGokh0qYJu89YDr4DOPKmPg60ZoxbuzyxdsbVwrYAsTKacJnYA/Wc8LBUlYvOyC/oOZsS1UVEUOpX0dr+Z9rDRgNVJDsOoIfRgnV3yYs6GMHLl8tWOIAufKPNqEXNKKJ3Z5siI3fCMtd7AQNYsK7wLZI69CXAoJnzGhn5ZV56A/16b81Gq55OYrmC9+t2x9Tn2p954VjB1PHlv+eiOonapsfNg8rjJSFnKmw4liiDj3zZerMTaZ3ytQL55yEuc8rowGqiEfzEN/x8HaJ9Of3CLDdEd26Mg4kk9XN50qXmg6yS5S9LU5P2WxaYRrU20pVY6wjj8kccI4YlRZOfb/6FyLMgGwavSWJQi4fxzNHH/0nFzhaGmS0sOmJlXzASk5F3r/ZHfO/JE/plHKuzo5R5Ql94mYXligyoYfJLhHdFWfeIzkGJcHZ7z3nb9zh0o19XQPNm4/gbZiDRMHTcZ97udmxxfJ7+sBdwaYM4sO41yUozSiu19OtL3XfAppay9Tbfsru29htjH31Y52nSm+SSK/rg02Rgwv0jd8SVFb7/eWP/q9FcPIvveQnwUt/CDL7IP3yihcKjybX1WHaSyyjyk/0LFIOh5UKPj5UkIfQFu6VfEy/zZgw/8453tpGgiHmkqHSUJkkzrbjPatJIoETMoXa7VKpGY9W0ZVe1/16G369ODDjIq0+cLHcS+4dX7xmRtj/5H/QdHe15tSm0A8yc4pfZQfb2tigXGjaj5wg0MHNJDeS4VVTxekS9eRNaG9AeyfVAjm4eWNYzwG/JS8PhanyRgatcKC04RGl4YROL3Ry9Z+rPapGnlJ0SVwigin/zZEC0rB3rox1pz5uIV6V/qu5gXtU9PplgKQDfPUnbDI7421N4BAwYr8unOCJYFwYHhAagga/Zb32pLd5lPpjx1Tb+b/VZwe2vbybzJoFQg+f8AELrROCVm9TPIU2nlv1U9NknSTxcyo4lNKxYLGE6rNcJ6sjwInVMoHdqTImb4DV1R+65o0QlK21IFaHSPhJThPGFTNotJR3w/Aeag6exfaO9wYCbJJ9EZr+JMUZGZusPaugWJh9G7TPzTjBFTfoHxV6exDVR7NLohDwuhSFH8EyJXGYPaCy6HwHDf3sFd+Qh7x0zGWriT45bxAcUzNMJ3c9tB3Mf5xg7yf/UYoaNIeHlMlEw6ov+K+BTaCHF9HClNicCyut8rsPMDcaZvfRTrjn3Mq6SCYhc60BkE+8OvyA8AviB85emozLIhBGF+VTmEyJ8rApNGYQ7exU6zkwtm491NxpjAA0MC66kS9qbc//NTYl+UQtzE2R0qZJm4PPFESfo/f1pECaKcYA70x1+0tipWNvOAbMzT9C18oPQfUBY9AM1bH/dmL3MH90LE5uI2JmikAVswxQa7GrBfErXpgqRu8P1J1OSFug5TVOPmf6Eq6pxCvI1Z9Ju5Cj7Z6NstHGGwKa0UHfIWXIAR0bUUknZyIaSXKc2ywbFVLlCubj7iUVb6nYxJT5wTXNg5IHnU4W8QxbuPeQcOVp/nLJyLTkixLEy86VXLM5qwNystwP5qOwtAYN8Cad365kqwUOBLHTJ0QOYR9NtMWwyHIJ8aFmGxyfWNHQA2QVjVu4I0v5FUH2rZWhYwGtA4G3r39yyS2+G8H0mZLiS+V2EpZBS1FjBZlnE0x7m7ffpMpC/iwhxr6ZdCsj65gBoSl+XDw4TJfDvHHzg7PF/ZQ8z9RMaKO5/kVz/QGoeKx8FtWmu2lC8dC2M4x9lQu8+SZ4Pw+DkxPLK/3TGAPYbJqKWrIaaWZu0RDXb0Qr/JowJZV552eC3+DLN5wwrWmWqlSvvCgIF6/NCgCboQ7fxlRIcWr5NZv1ZcB2UL37yGGazD7NVPUjtk+te+O2gdzqGM7SgS8cVR4XI3GLW08lQLPCJwk1roC0/FsTQ99qXs6natO8f27dlzIhO4xVSJw+vWtJKmH92IBwDBWJ/IMJriMqfy2LJOcVq/T/N5YNkODPh0wgsVbrNfaEEG3OoX7ZxF4l544SV3XfujlWomP9rA0uRRINspqoZeE1rfTnOjsM2gLJCYasOID+USeqXeTmov3MM7WGBdmFPjhT0tJkHgybpmRd99CYWhJAdonyLi2+4WnP3w/SM13S0U9gyrSwWtd/LQiyXrIkY9VbqyX+AHnCvOuHSMoPGgNYkauzXlwRANXgkrswgyNIY8MrDwXYDtuObkMqnsJJpDp27peUeWS+xJ1UB81zUl4M6MrM/CpkcyYqbwjwd/ab2JJ/eiHipwViLqRGkes8fPGF/vWQ52NEJ8Ro3qJtMbSWadPL4mTJtDmgoYzOJRFGWhgnU0XJce+emkLdR8zlRKcyTuUOz7zRzbGNSzvsEX7aOnyJk+r6ak6zxdSYRpq/xV0I7rb7zu7hVYgZaMee6iPoMXCXo04QUYUpFWaU1MWkgWQY/rcSRBXEq4twVIiaMlCEOUjdzQeNbt3XvCVnLhsI/Z4cxAeIBW14FYorvAwH/LYxa2ggtkSL2dLDq6k5iII17dlIwHKEuzqUh/nprvOxgIiz82NSHZLJGHKgwG2zf7ZHiaSOF/i2/PgSxDsqmaESivMeyWt/M4j9OM8uIfKNcDyDmHy/y2k1HWEYCfuZzR9v8B2//sE8JeMk+JuZQLrEufPO3pAlmyiTqzbOucdW1agrm+b5IFE8cvArfRICpdxXrvdgmSlvrwNCTszEUhljizHZYY1gSFmUCXEvPSWEUiZvxUva/MLu2vhCZl24zqmosksYfP2bR1fLFoJt46tYMv6jM8JzSRuwKEWRG693GW3gcHmQTm/EyepLKQaxQcO2+PTq8TwVHBJC9pRT6mrspfFq0rUKnLSIWeDofDgMg948lZKimbpMfCvbmV0jbNjlJmrPKQXImCLNFWf8CSk7aKV5lWYH8MCf/Jgr0397YGmV+YiffQXqotgPfPJO02yp50q71Isk05J6jejGzzItlqZXDKOwsxPib3NMA0O4bI9R3EAS+akjNTsamimzozVB+8+vZJQ3ER9pWdWnjQnUXucpPJruMsQI62zOIHe5kAoEmBt48xGgK7t8HCEfWtBvIPIopsuooKxS3/n+RmyQieK/ozUkFYnY2k0YBHek3EeX8QeJXBXUgzPPuL4olKcwec2EoB1lmE6+94yKgQQTCWUSA1mGMsfZUVssoOzTKp+LXp9kQ4KgoLJd1oX4/Y+hnQUNYzupRsdHWDWK1ZhI4qxCgo6SQcIjaGI0whveNEqirbygU+xYAweQRjQST09FrPU0ImrC6oRC1gr0BV0GATG9bHTNEPfdNfVcLxiafCFEa1pVb7wKPhyom0JwLWouuCLkSvtoKzdSV1rvt2vWASQbEGLB+1lp8QiVDOEPHXjpGNH/iRcRP/Bam7vHAcp2YJBXmQ9hMmaEzPa2Ibi2sIonkJiJ6KRWzpl0S5582ME4eZA7h6Fy7oQPg0P7GaFRkWfOLvyn1z5FX5h+tTnOpBSsV+u9cMUILjpKdP7FmBp5fSFOrtsCqSL/gvJnBSd8R4c1UYo5Ym8fLsTgY9AAnrLH5AinQhmYPVYLPPlsaMKLbRsf8uLmfe532BqItRSGEaMyfABpvmF44rxq8QFVpyd1rOfyChOBelG8OozeyKmNYgZ/dfNnr33WTx7Rq8qore1nI5pao0G4aRE2Y+jApBW7NDR0jDYolKo9kAbVDF/QUqF4XXKipxG2sbY+qS+wyEJY34pvPX04LOxt9Xfu6P/WU7NhR6hN+aPppr1xyAAP4cxTAOxBxgEquqpd8ReKlFQrRbHlhTVtk59lEToTA5YwA5QUAT5jlr8xzzGZcVMIJ374igXy2fiHozAfE3T6jEHUCNFZGYOTp041DBSJ9S3Y4tRsvJF25URVEIb6zbwwszqBDygD5P5Riv4mezKdOuu11E+zgck51LeH5xELM+/46CrSl4lvQCQebaHj3ryEZQROjc1yEB9HCcOeIRe0yB5kHpix5BJk4x2okIhAN30epdxyJ1tH2GBIsXJDta1g4j2VzUCK+evvMOf+0Qt0xZ0umDkdgJzkeS7j5xBfEsoHCPzXDn/IBs27V22uL7kTC5Pv9NH9/UDSKQG1Ax95JA4lzxpkYjN4CRYzwcNEZaweCih3ZwO1QqFoZfbu1PxW5UXzSqju4pZqCfJHagLi3Lqyd82oCF8KZYdozPx6I43Ym2N3ANB66Zl32t0ftT5PvnO7r6OeYjzIL5G0VdQiyJQEyTFOMP4J5FYvwD57aBI5jOPtVTPF+tU9BAzt20uuplup5YKEyp8qlQ9B/eF9okFNrIec5D6JLwVzFVDS2QCvze4cux1AhbKHsVfA31J4RvhlrXVG5C7Azvtt7bgUGHZKoSzmlBe7mBsr27AMABD35czeM1jAsLAA/cRYq4cE9rYWhQ+iqgaesYhW6k1XAKcR3ZvM2nzsT98qgAovpOQH5RAbSMYygEOjATyDiZearYdo/QojyS4O0kV6z6dkFiPEnkaLsnWmpAQ6HFokyxmk+52Or8Vj/8M26AAOM3DtNbEB+Ah34GvC7pzQtWIIKQbCE62Rfj9yo4TLZiEPXzlm0rKrmDRgsFTKdZzYpd0Emo313H7Xhde41AeGN6jC7+Kv9GrJU6itNtAgvusQlUQkLcYOeu9QW7SvG/39Tk8vtzpGdcw7ePSAVoryjO/s1LiL3u//n4zGieYRLUECIAGMXsxBQNT1aVeGcz0Z3jBdLugiTcuSUPiDtqLX9xraPLpV4J92/jaI3AbKKOgyPN0/xjV19sA2RXfmdksagdyZXDHDgdUNSIGOlBsQB7MQ/7//O8k2To13J3QiFQm5tYreJHhCUCNsej9Kg2Zxwvm8cP5jOuQvee6jqvlnqH7WQBdO5WzVVTSmAu55zut1ls8SmZfdb6UFIsdcaHpY5e63aRmBNahe6PQeMgoVlPog4sseDECvcoGH4O0O/thGuqFWNfSnHnUSBceZV1l0cm3UbV7R4oKU4FdKZ8I01pdwnUNPr8rC3XBymUYVUgjHmlYNxeiQO3VajOz+UcxG0gMc38MXJlCZIiWCFR7pmeqoyzxGQ9VdPtd37TAXD237+uXWDzoObCFz9dKUoiVc0qkkwMLyYpcbsxhcUhPw5jrjfi51TMWHaoXemcSLQyTz3IdiS4zTUKtAgqg0Rwz6lvxK4H+QEWDnS6p01Z9+rv652bJpz12mgLt7Znxe/Nm4tBsEFr2PrRJkF5pQqqXasmbwhkFaCIBMim5YfW5vwE3udjVuBSPQeRTOn4nPjIIWE7YiyvDlFHB/hvx4SECM4PCSBw4T2tURjSaPgHYnHG6OPNrRhLvSUXQk0TDje8wQdxhgoCGGnhvZo+0w/zevSO4Nh/TRDr+uaqQC7Gb6XwdSSrU1pR/s4dkK1bRg3Dzt3M37ENIgjaxxG/jj3nSaz/OQFDhiejpcKjVSxi6CKutdm4kx1W59UwEy26P6JMlp+fNJF3iQCETm3X0lshXehvUHV41GP3R4DgQIKGuMW7ozgFXxxumSdnSu+4kGik8xotsTqsTlrfC1z+ju9YZUR7sZTBSQ7LPDhJv9Z7TTA701M0era+Jfy3i9PtCdLRfKIu/uli08BFxPd4e9Y+XB9pfx/zMsKE7UrLI9Y2Lgc+qG3ysBKMuWE/yF1vZYghv5B/GmNDBNDiYgKUtPy+jokbiRMQFEH2sQ64dSDdsINx48Vxr0Sqt7S78oYLCAm7lvs5z+sEUaXPb8CdnKLJoS43i155nEJnqptzuCKfhl3Z9qPb594bVDVylTtNR1iH57MEhBtCaJJJ53d1WvT0t3fQk/hqQAAfxQeA/XS5eDltPvIVkD3Y5T3L9HOHgrumjcHQsKMY3M1ctLC+9ShOnE1h28yBi+D9/DNlnAQP/i4qOticFWZDv2zPKb/YCQuYlih0swuD7v9svOLgV6EXxt5EPM7djPV9ZMeMMYtUF1V1rsqSdWs2tNxUewccndHMCdTv844F34UlcZ+3YYhYL7/Z2H60Ku5Noi2utZ8+2/z7Nw1Y/ZstV4rM94Id+yjvR7NWsgWOO1dyKDLAKYhm2AhgcbAO5p+RK5EZBA1AX7uJYXVj7pb7QgFW3QMXcKBtGp8FsbGDySBHdoVDylOFHl0Yayx1wvmB2bvLqeBR3wWurZdR8W+ra+xnqa7pgo9v/UtKl5LvL5EcNAK7+hDjgM2wQd+eTgjlqxdjA81LSkSziQMNp6vaP3i0Tam2gKnKJxx7waGMOpC927yb0I+m7o5W2nM2/ZsMIqkBX70HllTRsd84yxlE+u4JqMASJiuE26di10UkjkfLRU7BwmRqzTT/xtmldVCJ7WRFI9Xt/7KwjbxXc1++NgTtUpQLeBTTZ1fJwnyYkd8gS0W00JvaMnkg9kgwYdqgROBFOYv0hVQeV29LHXWd2f8FeEj+gsKtMUgh8SkiiTinagDcVnpQ41pDTu1kypHpb9awY5TZHJt5M0061o7cB0izM7UlAzCbegKQI7WOOPVrgWnefic93i71BoqosqV/Oip/3tlhxMcHYzAGqH7/46Qoa9SnfpWuuM3d5Al7b9vc9i/RnU4Z5nKbdmoa30balsdg2IZYDXRkP4wp6FiVrxfwLcMN4TUEK37BL1DV2UoSn2Cgm6TtS1KgnUGqb4gbf7SWmwojFE+89Ws4gAhPwOCi5BTmLP2TNjH+cUambmeKjOi263nG2Gpxko5q5B9GHz/eA3IpCEIp9KfD2+wj2xFMVt//i0fCztyX2z5zoUgK96P4Y7LRfm/4qj4AreCL42JJ2fcgQL7h9sedq/qrgTy/OM27edX7HJ/zcOgKC8KUoPqLy7XNnZxiBbTmU8IQNK5pm4MwuzkM3qE9ngkzZrKxQQCdqr74wpZk75y/1Tt9HC1JxwVIRqylwbJbMMN2RpVIG5Zf8uC1vqXGg1yzC1qx6YtL2tKShqqLF4dGqKyxppO9u1ELzwcIBKgzoAaUSGJEftv5EmHaCb9z/vFLcA9dJYND8xvWHPq3MrvSDfQowkiIbCYpUWqwRZWNzv46ehJDmgPX2T3UrSuF6au3iMfOuOfnc7j5xKHMPltyFgt/YXl1G697p0tgAogrOISV+/smBgd5LZ9ae7n1BawKt5CyE4ch2AEvIuKxOg25Q66Tp7+vWpjr9SbpMfQByjUH8cOlBx2UYRH978n8qKXPgAg6Vvkw+QVSdaxwzf8F3OiDuLHPK52IhorXDE1852l1pJerMqeSQglJNr260pfJbSn2pAltZSznA/hZEnRDC04iSWLhO0eXLw8za+fO1ofZB1IowWxleSsg8ab80SPnUHnVYDJGsIwKzAeEFhXxY5Yzj3oA15MexDxTZXesxo9HM7IO8a83e2SFpNbUIAC65r+HoLUUN3Mrp0wN0wxtnQ/zk50eWCIDZkLXimMh+ESAaf1Ep7bJjwj8HTMdoF4AawOVWBzi8olsWfTmdJhNkTGGMB7sq0JbuUr5p0NUi/TUyqmM2zlepFXYlEJGJWkuZTO5DZdPx0vTR0cywLSeYqH9OMVa+K29NVxiH5TN8qtDFSmpCWBv0CJoGVreXWKEb84qlaDpNlG9ppz9HQ1oit7vsYZ99hoGifVxzAmwHEYLaIi2MIWuEVq0dd8yHF7ARti817i8GO8l0WvHSwAGEOJvxO0VGulmMD2vwiRZ3NciKtiIZMHVoSyBw+lNSPJBLFgX+5+XazOTLQpdKsYG7jl4H5UlUlpaOGgzEg70WXpTNW6ufPu7PHhGsApnApCQHS5HMlQUsq7l5WP7g8K3VXwtT0Wm2yTyIteO5THeM3lXr33rYM9CvTqdB9Km8jByyrg3NYPwhQNsfrrIfpaV/m8OajlRh4yxZCt5RX3guZLC7ihbkcY/vXa0lYZqEzV6L98sWD80e49nLId+kJNTEvp2geWSatnq9vh61kHmwm9FZOw7yQeEq3DfjhF4jTjksfjB8mSlKw3ge4GZSIMdmu2bXgBT8kme3EoJoD5Yj2GxUWJZjFHUBU+1OI9I5wmek35D1j3GYJTy5sYOn7ySJ1K+NPQp9bvqwwdp5zKesaUam8+s7jPq3ywR02DkwolGQ6I3I4hXFF25UZuye4oB5KozMqRciHJmK+9goAojq+8PET8FmyQ/bwiIDjUmy4nWhu4q8tRLPcM3fuCrt6WWTpRNR5wMv4uNblSIejrai+jH1DrOBCawhO8X7tbgv6QhNigkjb92SWue1cqgCk81dMZ/W7BgPoJ00BFoVj7iY7KudZn44rXSP0IBkfVwyTa7ehN+GkgQuLcaK8eUwbkBQ3sTr2k591g1vrYBsAkaRHZ/iDK3V4ACsboQpeYwIXF+0k4m1zCEG12/8BHxt3UkjLwsP3hFvaTmM0oOgjJWwHLTkEXDKpdRhm52j7oOKPFsc8gcep9EU7m7/xdpmhLBDMA0GCntD0+XaiNszNE+NW8D/vygmAbUwFXnNUlxvzQO8hlKuUhepkuHpWWEBGJP51LyHa0MNzkWFhVGwVmfcF3jhQPRfYJTuMNmUFHNEyL6tu1dbGkAQw5oy2W5wjefGcYRJcYAc0L7A3RYEEbsS4b71SgHaIV/bxgjXKkhBlckLAiIn3NDVN2i4TX9iTgmVepmxcKMRikzGOqqpEJVhvBWELe0sTRSzfEYssh0tQv9V1cA823yzEFmKmcHotHqS7G/q1GpFMlEH5LnqOv4WDBQQXqFIPhG8CKcALjJRcQG14xmYhnUSZk20rbdhBuWSg6fD/skbsfr9UJEVOCXiWb6Iu+VukCujFF5aIq1jG5Myp9AgQywsrBCNCxFjDA31b+tPSutc8fTwt4N8c0eHl2PSDWgCB811/jFNC+vXOjWG7zKkLdp2wychpfN2L6V7cOL14urRxvr5NEypJRmdGq54nyL7Ozjbf0o4k9ig7zvkc+SDTany5aeuPawuPAM3wkSKt74e5ctPI1bWMUUXU6txYB53o0xlhGGl0dxO2otZYhxUBFNX6/Br7IIGnzpB0tTDFhwd31/Au1vUtTS/JGlEzM32WTnlESprIRC5KuyUfhTp4+eIKAykYExHeb6r0Z8OPJE/0jQY2P/oaVqgqrr4a/bLxsRC3UyRsQaSjNBgiF5noYG6ij45uSMg7dzQBWtKFprA9JQIdzUgY3wFYovTWqf4rT4hh1+rhip2yQKMV8irNt4ZWTJBoe8XmENDvQ3jdhhkDBns2iuRleTdg6EiPdeNe/6s1fDMTfzpSaspySX+CuP0ikn6GwmfYeqzWrQTmv2y4RM0Iqdty5wZCxOfqvzZB5l8wC1mezL1uAMWyeVRX7rVi619MqGog0qbKGvP6ZcwKy2OdU65PxLsmcIvtRMq9S1lnNsso/ydCgZHXfYTGloAtGU0PxGX+3/aQxlZNRBkTsFjmOauzb2QxQcSdbX2lOo8FRVUNkhg9WdT2Ovu1n21RMiXaYdB2afQGwqjxsiOQrcud0tUAKh1LqO0ueb5j/CzmjnIh0wIi8xl9/WhUDfPfCxAIllK+Ts4CiSyI5+7Fzd3neD2IHNUoWE2qXbR0anMUE2fjPJ+gp0o28tWkG0xnezwMbQUAU1mDyiM/Tv5x7Yh0ytcJtWVATf0jCmWhkY2WIyR/abKXCvPii8zpm/WbcejuxtEL+hbD5lul1uCI2u2R8pQI9EiENnC2pXY1e5sIX6m3ItpMFomoZaDr7hzL6RHDPeVzryuf4/WvzbgX8V1h0vfjeLbji5CldYWIgFy4fJLrspi+ESfLMsdJ4/00CjJSDazLVa830tgiVxWhnSwB3MQSf9tFRlnxhH7ak4lekD1wL2QfNNWpeaMotgyqN9HOgioFNk0ZSpt7BKLJ96U1E6Suq2j89jmGaFWjZ2MhLIHjAtRCl3XrfzWOGhsya7KuMaUC2gqcSSFUkzpe0rEHCiOjF2HMHWZ9bbutOL5NoceHAaVrC+j1HwAGuTAbclkurodwKV1bCU7tGRuuzkiYlHoWXiDbmRrWq9x+qlArgLyS+j0ppsWpT5ivagJRRSBP1D3wuZxLlUC6LZY1PUcPnIb24Z6ctDNXA0afKB9VMOhL8jH2rsgaScGXTOSYGBFKjORlrGdZ6DbrRqzrChHN37M84rCYKvzLtvuuUTvQMnG6ZeCCQhvcJ7bDZO3SWlYEGwk29KGx5Op7+8drr2fIqtuSFfaiAYURU8EtNMHNqVvQ2oQ+iHqzg/11iZP4usoWzp/MhGGaWdTT84IK+XFuOK8XJH5iRiYk5Lx65gA41hucSNyNI7QTDQD6COvOEkxJkaTXpCHA9434IIQ9yJiMQK4tp/fRp5FQ5ulNKlvhc7L+/9GNzAMbkhGaNNz6ieqRWO+p76/MsPVbXN00G2PTYG2nTuCJXu4077Czn5g9Oat/E60lh8DbWnqoF6KDSvM3grOj8nT5tB6/dCl/BpJzXmWKl0iYm7k2CE9YJScYN8Oe9lgeRc/LylEniihZalMfY7AnilBBP5LXHWJ5a2ZLZJ56LWCMO6PkiAfNi1q9CoQgRkkOIXNpCLnBCFUe2m8sUUkDiCfTmZ0ObNtEELQGNOYIFuRSLDllXGm3E0sXY10GjH8SX5A15oPOBRKXN0Tt+gJrWLtMMxXbXRpo9rwmaQWTamR9WNatsjcGRgITpddTuG6uHtCvVriBiJ4h642ac/fYrPAb0WM4Mvmw3MTD1F+IqKc46P5/QNSJeipovM7C/SWXNikLhEt7DKzBXftaVdSXSDMjj7ChYdr6pKivSCKl43KaFS5T69F1SmshbQELDxOyff0KpGMljWfz1lUASbZqaljZ6hCkFnIP/kt0QLe+4gwaHOhIVRUmyaIhbwEZFMEPms2fCHI1T53Itu+GzaRmoKA/cyBBtSnR+HzqtDHNBqCvb2i5FYa4AIaxEVaUJaiON1lgKcju2awTgucbbVl37P6Azv3SpqJFy59V3MGc19x/cpHsDkdDs7IH6EmtnuGwz0YwKHYCOxN9DPY63g0WRAVrJm01oTrhDZp/7o/WjkF8ft19IHksQT473JiruuO8fCn1QRqaALpKDutv0bCMpxb2C9nTNQtG8C+xWN/RSg9y9wlODLtuO9iT5wCs2B7422Rqqg+IJI2PIMoiuld4pscHCAOYaz3RVTSQ6JolPAwm4NxN0tjGig0sOqVx7t5+oKC+ZjY7uMHdRnrMrUxSU9Rvw7ZwSUSVZdxlVKsVw7+Bka8YcQjj/FHTvgy1Cl3fBztripqja1twHnbgXvCHJT3PJ7qRUuWW3dbeI65lhswESf4h2GEIsZCWWdWeyGz6lPZIEYWFf6rNR9VvcvJsR9sZO0o2buavBT/8wcKAxd/yIeKfTtgYechAGMe8cKSiXKPTmp2E1j+mzYXY/vUHMDEoPsQEHWvfKyZ9oViCrtpth6ou82aPAp5eUp/jCwH7wUnXkFOvQ7GSbpDWe+7AMaRwMADxBC4f9kh15qOp711JpJ6nJkb7rHIoynsQhjORzlH1JFEzGdF8/IOn09nRa7Hh5JgsmHN6MSILNkpEDum+r3CuzX88002TtSmpMilaJwId8s/F4U9ocRH8ukLlRsrdPPm+HaO9TeP88VTy7viSVU2XGDa4abyJPlxJfa0LxFUc8cTvwcgAPPz8gtOg6VFvBT5Xx9o4qNjTVOM1bOwRPkd8Ybf+ZKNMEp3IbQwx+aVE+Mg9H4H8wDe9UjM0iqdt5oFXH89jfoT3mVAIywPPP37Wmwd8Hb0yNXiP9CkJuOaLii6XXfa1jDm0JzFPRcwxnhvP7t/eiWGLpUoTOiBWMYwCMdklCOgap+1QMuv075m6twpuVRxdCmNffWt+NbCbzsvaPGyEbDmU+AqteO0s83sK4cie/zR9ovenZfh7kUBB7I7VlLDJBEkdZj8qttkXwCidm4tEq7O9iI0rbChXJyhkrVcqCN190l6dffxqxDOY5VCMUyWPbZWghlLkKjLTRp7j+rZ+I5TyTibSPIMDgnA1yhoGgzbr9LYhudf1PDf73qFbazKg+jVrhcsivJzQeSqCwV8JQqsLRqKeq1TAKWdI709eSrvS283SK2FHLl8rVyUDASkqQTJggAJ48wMyCkrktKj12rYOlaBHGDVA6v83DcxJxKxepbr2/dn3FJAPVb6eiS/gptD+zHnoyjwDVBnWLOKichcP9afOLODIrKBnU8pHVjSE/cEFl/aje4n5WBNeBv4T4L1pzZYD2WjMpEyPV8bunRMTmPy5N5C+6prx5BQyaZG3qTXK9bLbFBVkNm+Rd5PrprCO/hLW+lKFvtzlV8/zHTkfniw2PLkmGZA63pQJNb1MLdDQfXUzp6WUWI6sOI+JYl+48pQG4hOcoAo0yfpnZQI/ns65Hx8y5Bs9G7O1r1rOadbdmI7HrGEngU1nE7NfGp1DAJcYiRCvavF53ZtPRcgF+HWrh1xQT5vIw9L0MdI4Wgam64gV4UMquIm13GUqGjIZpuh9Bmh6y7tpuwXCWvBk0crMnMZGvq/DKiMe4LBVJujwrTdlXz5u1YzoEkajyJkuHPeMm+YyPb/WgK9CbvTLVhkvHGmJwUzNIiBIU2xBf8ZnP8UQmKZR/bvVV4Rc9V3AbUM7DDSFy6JA7U8e6EhUu4ZGtHUAWJjOuOLT+I9iGyT2CrhrQLNgpzNlZZv29NuWzLW8PmEpQXJOrVz9IsJAEyneUucZ1w/XeoeGRIOl9Q8E39qjokPmRyvyyYeY6FyV8E3jQtNhwwwuf4w/tYIb4o8Z68ca1UpbphomdsP9344aZ0K1B9Q8rYFmle8GDWCBjtyTgvFjloMr3I6eFMYOen+BLQ+qNl1zMfsbL5i4BzEzWZAqAfs91ZF+fpiZW5Aa+cwV8wwxJ64nMRVqKjZZD389SAJMrRMnDlU2bG39yslSKsBafeaDjWL4uiqFBcdK7x/IBJ5bElJeS/0+LdLSlvIcZ/EbpWmMAUF2ro6tO1LuiWiQ2b9937VtgCsV5fSWwI8+Rw5+WXfR5g6zslxR39ZqFi4zbB2MnhZCnijeLqaqTTCGktA7QiMHqm7XWpTzuW76e+9CRP/is7E88QXT+HYPLGn3Klo7nf3CH7KYdlMvtEwbaIpRnZIcHeLkKtRSyZ8SHGRIBJpgeBPp+L2tu+8GdFsR/0uiA3Dyt7LmpdJPgnbcI84jb0ZZ4DnoB6ibLta6NrNoF2N97H/37Ix7ldqqGCb2i/cghh/tIZcy/NL/fly1Ng+vkXGpGCtpu/PE7pQ7KaqeS6iWmgtRm7yZ+8BeGbbeYwei8+8YBPimxdJVbk02+18KJsg5JWZXN5z8uR9v2nhqdzrC7dXu8j22gNTNZmrkGW9Pr9sxB13z1nchMQ2ta3RiQHLE4V9qBid5PocRomOsOF+7P6uPU4BdFuh47dlgjB37RApN/406W2aGK6kAo2BResqIavBgYm57FnRj5brV07y9yDZmZITdaFae2fFUPw0pin1WWez+GLE6e/uIuOvnHUZ2uUbqxzANMfL3d8XohYbCSX/xfIN2Z55NtqkWpdF+y6Xch5NQH24hW9RjCpYwddVYUuAbyoq2opFIA8K249DqCfG7ZGXaF0PQeq2Hr7iACZVykeUkKgX7fXAfis9QZuzbPpF9Y8GNElAtaZH3dOVyIg1wtcsEKCkPfZh1AF1g5x/VL2MkKVl9Qv5+LXAh5DKAiZQgfWfOtDdWcLp/Xggx1K2zy1QgeApuink9XRx6BVDjXIg6fU9ZyViGKLsTmRtgoxNowEenlfZHGdLQU44h/2nVqAUBaCqRZ+OYLlqnzaK4RrrOdc2LMMtobVVV2tAWHi+AT4RKnD/eBPV93/COa95AL/WbySk9xuhjgc64c37OKp9TTwuiIlmf3Mbi6Zz4h449ACaudMhRcPgKYZFAGOnF83ATf1/OlUAvTyGezvPiOawHOActugL6vQi+KosWuJO9keoFg/gt4c/oBr2Ucl2CubZ8TFBsBVNoEkcF3jcVyuLim5FpfzyAf11SmWGQFKRm0b/taUAoS2TjP7+p8sG3/xmqHGWCec9iY12m2uCTyQQ6OjzRPnOFhNM2oeUTgT79d7DCH9KnNRtwb9T2GmjyHGHf9gtbC67y/L71Z3MMUYJ709mxJ5bdZzf8MKxKgpwGb7RBWyLTOMoedpRx34sgGizwzQ6z4YazsE1M7TNYQp9Nf2Zi2dYj+kRNIUNZG4cDp5A4tcp9iWGYSS+MQwLJkoUhHKR8bpZ72QQdP3h7zZjYjP5utvNlvMl9iBMABBw7ZxPTXlHJNOM6X0LpPIY0K58AI3X85ZPLBT/u8bAvJH1T6qo+pFTxkVgJJRdrabFREkCn0EsqKVVtOjrhCvvTfFQl++izHZDBCfk9OERoebNNC5irmXJLfSaCZK090OK/AHdLm6PrgaFntJDfoTnQF3FdKAhHO6hgTgWBFvmXmbZLx0ERrRZ91OzBUstFliD1+IzSAU6Oml9P0xtKKAfBcTzt99U7rrfy902eg8VWeQQB/W2QErMA2ajep0+vuIFLRfpYnRxNKXzwuvAjHOKG8/cZiHwiNfv6sxwB94w2+RlaaNvth40tojxY3HZJW05P5tEmNWw6Orx83LU01ShVIn/pptLiMoBAH0OJdYoUP2N1LTP+X7QOBu4utkOBDF9ZOC/CykN40Ls8GoQr9nSR5EraTF4AojvgBT/YXjyahvdwiJSp/FhONj7wfQ0l2SSHwU8wdzkmUxjBI2V2EbvSsBvmwrcxccKe4cnGrsJ/J8c8u8F25BgavXwxhRPQH+W4cWvYuXYnyQOok0yF2aE4XcJw2QxC7hN85msJfr8DY3uJI6vFAeqeakN5SMGRH7s9Ydxf6bNuQNh3vXA6YufH15oAqIs+69l2GsziWyGi0kNPSRvq8MLRxRGWMbnjv3P+cWHkQ8202aJi5JDvS5A8Hsle+cmog6fqKTxGh6wF/MSFKREhKQwa23z/AJzAFNJ0DNX1x2IjPgZBPrIYVaA66FWtGZ+H7XxnuN6Qf6005PjPN0bVNVd0IxU/Iy+W7ZXw15MdqPrcNOFOppf77N4HdbozIMqdLK1tquSVJeMosRKHi1wm0CIggh2wUkgsD395Z0rxK8GUFA9EkW1ab3LZWama9EG6jYxu/bzYWh1FZd1AcWbWfVpXAfojdSCrhaJuNjNGYWCMbh3KNBqZBl/FBj3+NNGJOtMtr56PsEvEms5SawQ10PCJtSb9apefpziaedzH+F3HRVYKhtEhmbAy67l6YayoM5y7WNdBNKS2oWsktMw7tWQ4CdqKMwBvCzk6YMPN2A+Cwi/DW1sXtvZwW6l4Goge3g5UJgO8x+xCFujUUlfFoLVt80yszwHGF1VOIsrfhW8LY/aROFzXlcn6gFrHKqrovlxp0eqH3jLq1r0A13qDvT1be3TXWnq3j/ssHmyd0OxobkE7hXyz6eUaNXRf1A5bF3EuGrrgK1hW7klMpUIN/0VrJmcgTv+HWmoVSgHy9Nfo6yJntCeeBVxFZJQBM+0HaRwuGVVQSYa0ETi+nboa/YJzmMbQvkp346jmbQaE2NIqXZ9wimu9seDlEpBqIt9TnRPt5xMJNM76oC7dCfMLao2PBo6PHtMDTHVHaot4GfPWdvB7XkNYv0+wn9D/5wztkUeeScdqWo+6DDbHxk+0icZwJnTAf8OhliBFtuJiDEIzaOHZ+Xv7ubGX+AP6/xVVdiOxulmZSOcUK2hqTSxDNdXYjj+XEIdUPX9GhA80cqArzSEKpACyVqa6rW5iytMyJsAr+/h+ZEKkdKq4FNB+zo3VXF62Z3fX/0DXqox857HtiTnuMbH1pLnB7w6fjddpYiKkpaittHr5uj8M4UaXnFWlwoKbC5ugt04VxB/1clioDMIFlUR29ns++iFJBXQIj/39/PAXaRT3oDjdxdXiP/E6wTJwh9wy7zPEBuVMeQrmOqD5c1eN6k6uUwa+hMEsHSXWUgedAokTW+ohORhtFWpxeb533mZAgQRNejrfsHt0Sv1eiry1G7hsW41wIf2BynbwP4UZKupUuz3RwO64BPN0UxqY+J3AjZ2ggW9rTSAM02tt4sJWbpMWIxEYzy8h8oM9adpv0luumluommMCNpzKBa/u7vTOU4qqf0/XGkvnwrJq3SnLsHOGtacV/MHJRrFl1hzo++bE/Gf9Xl0Az0CMapx63saxAlfoprsKEzldFzRHVj8yv2Ig44AhX2exx+3YHMhYLtlg+b6dZ8ZnHkXS7rSoWxSAlbztTGUw6Pm4K61lhBUEGSUu/o3obMKHz4nKW/jJzaS/gDk8gNfqDuTWDagHT0ZzRVh5hNoMDVPH/Tx9Jn93MQfGrgqIKxP67O9x2JtHMKkJMbwN+vnX3+Mz3pbQ+MGms97N8SJrAr8bs5ldbawDz3OOrtZMH3f5E5HAJimwHEXMC7ZcdxxOYtuQGvgXu3IUjPr7N0/Ktiw0pIdOwxtTgIJyKYqoel4eQc/ncw+eS2QI0YqzCWvZUrX5glGZHcsQ5/+yXZxcYlb/woqXU1BO3MqakHo6mU5a5JJaPCFtREG/7kEsTisfRpJCXVK8dlE73ZERzd08qgaY85uDtrHafHxCxlMI91/GNl754NAGCNS6+MqvjIyQD3w7YNLZxt7IjSlIAIrZTSZToUuaNHQlJMmbzEVY6bx323fpIcXPztUo1Xb+t81LiMxym+AWuJIMRVMu3dUd31W1efLJZ1I6Qmwo1INYcGv8qP/S/YWkQgEd5pOBM9RZs42FOZ+X5zsQbtHuPAJmivgHAoHD4CLiXxRixzv0a04nPCfLYuLCu3nh+6g+uchFGUDyTzihLnsxXZLTG4W49n2zh2iTFAvPDniKknah5B0Qe2aiRQY8mUiF/3xusrIfuiapOueZKObzAO1OdYvSwr48YgH7kuTRJFsqCKnnO8NBFzkjtGxUqCSq0E4CapkCQSiP0kNvGnajUB0+Lm/9C802njlcgARbM+OOHK9TqEWgkcI/IK5yE5emIr3F3onwwUz3+VYD5CsnuGxwkzhlEORY4lWi5cKO1Xo9t0bk5XYJaubd0fzEsvFE7LUtYyN2TlbG0BebqbtBVXDyrKVdTY2Q1BxMg86O4aKEWwR+xnOfDK9tXe7RRNp6CHU0tLtDOIcI+Bex7MhDTIbjd0aPEVkhqk0appquvmhdmDrXuBlsyjQuumBqJ2NiTrsz/I/EYCVKhMsnGTuHvlmv6nsfrFgOGVZRTDHWCPH3blhtUN7jEZcGnZ2Rn8SllUfmKGDBYC5hLC9OkoxK/M8Pah+UH4IRtbetU6HsX4oyK43aPXZLnmQyqxEFmXCaUk/xT4Jf1JKCJfPRPj82ftUl7PBtQ1nAmHJXg/9keBq6hy/INJezUlFkQowsZ3ewyT0vKjhs32SiLSVqDxNGMgQLc5Y1xJiIze8q/WoZTrhp+WUQV1Q6R5HlA10bCLzIXbtkDrzIUiIm4+5TV2Hf3y5QuEZVF+Re6gO4o7Yd7VZm3x68BpQGoIuWdMubSgCMeUzTM6HINuEWGwzI6JMJm71lthxDAqofnnwlSIilvA3eHVPASbcIN4caumWpW+aRrBRixbeEjkZXoV4dAFXYiTTSH48SW1H1mFXF6Wlx48DeICD4FK1sotrg784s5hnrmJJ1I+vBzkheJiHmbw7uRzX0EpzusU9y8ZUS/qV8kizBPSiOWGHjGa8fywzWfKPP9RXIF7dtKeFo2KSY7Mszr/ELKhxWlBhDzekAnfnYt/NJcyulo4vV0K+IzuG8VDAlXn91Dm3ekP/Y6U67PRMvyp6V9oZv50Ytpq1CLBo8FTaD9X4FZfpM354cqx8DRRqAGoCvPiFAFZ0iIc5IJdjX/z4Y8AI9XIdHhFCmWOYrO44z2XrwHbnedmuzY2Bxl3aAYv39PF//LoQS65CrtaT8wDPd3GuDTfZDkDutd5ooSIsLg7q06fvD+hWesJirvEarkptGOzSymmX373T4M1/cSd6vnNugKSS8jjAqtfLEMFqeScHi9rtNpPdbpXoieD1jPQXCmCKKII8yz1uGafU2fP4dx8h9XrD5ioBIAGObTUOS6R9hf8z4uRd0AYXE21tS8cfXMUYfSnykHbFjqa8ugrwEzdWQTqZlouZcQAoupwdUg5/FfRVPIBUSv+xjwp+4bjvFGZBmC1YU1FEtu3tuonITJMBcqlT2y5ojD7lFwg3QPCPuyxYoTe6T3bEz5rIOzaaQCaCi+xu5G6ruftXh8wRXP1wFc8DsqEuT4hlndpYA4c63lUzm6izgnO3kJX0PixrnDI8dSHPekpUH/PIlLdfA5N0mkCYfgZhKnk3qpq386KlMXhrioTQ5MmiGAAl6PPGuTnUZ5kaJnqpmyKhn35IMPpv1U7yNiWCsOfZ4+VBi/118E72YqsGZmNEzz72bW1ny5M+nXWknVPOyGL3PbD9K9myTyy/rglgeZO0p+HMr3ir4uATNa1zubDV5TRdLiL+IHL9XUna0mRBX98wCYExA619W6k9SgVM42gboHJqB7iFWBss26sgrMYwF7ByvqxQtZMO0q54n10nZZau7J8Ao6/+XC17cqOtzwwa/nXJ51T2rINL22sNVo3FlTyR/SCaDokVl4znmMN9Ow4CssWTZjmIN7fmM0Zp3HMF6hHV50PIbmwp5Ed/5MBC8TD5cxp1UWM+8G6fGBrLAiwzI5O+wrpv2fRRShEmA0cv0qC7BbOkfMcWSoLIIfSzMPwA5mUp3fe/1uShVNFAW0JhujMSG5OiMPPSMlC2D4928WGS0K1kGj7pecnw4ypjbQHRGxuHdGedIqpdR7Zqq5wCPRxZgUg98WWKcXtjepWfur1xE7fmaQc/gzyDwQuBZ5c/2xav4HCHZEokOF2GfNW7QUHZd7BJCAnzV+brXmfMl3SYyTEC2DA6zBcI8NaVPzHswePgfXRS8tChBz6DwU4s+h2rosLeAZF45TapyCO2DfYd3BbqvouHi5crjaSuqS+Gv7NJD+tpnu+xXdLIQgSIUEbibdnS2MzmC2QpLcO20UjUg6ypjmkwauDp9wxSX5Ie5SnGKmKWz96IUq9VI8ItcdObiZaArTWOLExHr4XeauR0iMSLV9GtcYafoWkeqUX4uScaY0PrE7AHFreQC6vUChmIF0Tzt1M/oXLOMjMzFsHgRORKvpC8xgsBu//Roy7SaBDVBtAXXbYhDyU6hQAJa05DAcT8ovJAQ3gSDsuTQM7aKP9rg1dtJxkDQw3EJJoXa3vjoqzMTbBsQOZqbiiNhnbVO1mu9to0XsZDbT2ntk34sNdiJmKGpDIoCTTtsMFNMg9y/9Rvw0txbRI2DD+Ai+cXxGUDli0ZMw9bd/CroPp85tIvTV1Ylgaj02G2XWGEweM1nmQrIfhzYdtWyk7Skhn4wzxJ0AiuWHSGm5GL55vTYWqBqanPIUGb8/cfA6CHKFLH8iNO01r3GJM2LxYFwqS96fPXQX5Dq76m0i41wt+ZjJGbbnhwJKMeLC9ZMQxuRtfejf2xY7jqHM8vXyRMp81v1QxPt4US//1ub7mBKFF5m8P0FL4kpRPElHEos5pZTonS+l0FuUQpr7DSOcxT2hBs297b9F6oboj8a/iEpbCI0PlB2a573z2JdPjWg3KuK3u959FytwVzLspfAjJzxDf2fLLasb2OgggMpuxqaD6zepdIAwTV7TOiBNRkl95thbov24Lop1bxObxHaeuzn2HJCsn2c9lECJguUGm3iUNuzH8lkHyhcTkymlnoQ80iIBYjBRapy1+KSW752dK/sTia1hSEAMqlN5QRGFp704ECjQH2F9bFZVSnm7uSGX43kQtfd1nPT1J7vffDcd/0wcl77RoEeJVjug2GZ1hGqyyG64xCdZgtpP0m65g1StO4G4STJpEOlvXvIIGezIpv/gRcJKFEPTR2rJj9wPyGw4Eoyka2F2iRotWD2BbQw+lNWS8I4cWlpoRbYqKf4qoyimZr2KlbsGzMAxYZdgujgF+86caSevz+N0IYPyu9+a3PJ/+tVGoahkb1jo6/rZ7oqDYWHSabO1xVh2GWDV4mQ61mFRdFERcx1thETyAKcAwHeepBoFXpyFP9AmhDVeNKfw16dJSuGgBgLZgprkWLMz3WCyUUBnfJzf8s5GkFO7BWbyPb9JJo5VxuDwdKG5erYqBOh7fPpHY6a++oGfh0fsz1TTQotGCx6yfA8uMNOtZEwl7WR8BNdkN6ClWh9tzpJhsCvnZ5eYOueH8T/vsY3W8ZJxtPbPlcEgL89PIWGAUMh7YcSWBOThyJJQ7UWacW8VS1sHUGrNV1vRDhQgMlTm31bATuS3M64lxNNlBTc2uMV1o9kYsCWqaQ7q9wzV3AUu2LVR2yt4Uk28r/CKnyJpW4dGqXxCV0xkaLadJ1I1SzwoOMbRUaYt6gQaK58EprC3FdfX91AbkQw7TmpBw+jRfuQkHq+py4ax15IU86QWaSe2anjilNtGldd9bqdIz7Ov+/37XsUG+6ixhpwXAUGceOT/XgIMSCpOwM0bqdVyx2cY8DADOHFj+UMvmkFT9cT0HVIp3X+oiKFAylPp6oHD3KsgNhpbAp4biAy688HlhPp0eb1YZvfgmgDCeZ+7A7w5VJd02zZp6HbHYBjt4/AQdK96YQHPrieP/m04hvu8UbVD9s9W37fZuu1CqoKk9HtjPbZF04aBQFzzBd8wtqL4qmMR6qO39WsedwAfOCJK7DOFoCIBWBgZJMT3Im2easUn50Cj/hZWo1TZvPIKPUnbiV/iT+ksd7EfZH77D56fJNkFcTvOburALwxPZIPNrchCxNgCcvqgrottojlvnK/tBn3NLzIkH6Eo5ItE4bvQ75ycFE8oLptyLbrDrWbOZ1oqDVJcHwh4wfABSjGlN4aZXmc3vmDTJvdESGxp1VoydzaHnUCYVmLF6/6at/O66W8s49+ADIUsp2/pg4b5cbzsUGCMH5Uy3O1DJJopotDwnAOuy0a5zlvKGr7tVMr5VtCwZ+cvuTN36ikHMVV879bYOg1otNHjQXqtSobqQMCb4brwgFbgIZobWze6oloSDmpB19MySrxEFJafgd/VH20XC8QgvgiEWMXMXDMavLeTPSQbF3JIEKz9vz0vEKGtrMAiQvYayW+EkfSp/qZEXfszrwuV7b8CZNly+ti1sYEYVLMP59kIddxnVZfgH6UAY4ev+b7JwM9PpgsG1Ry8R1n3K665K9v4emhoFGhY6Vi2WSGTesFzz8DIjGmK4Xhc8tWL+YMK6aj4EeWIPXTKYbVlFrbbNT0xQQg1j8jvBDRJXh5ItPsLPc1EHeCG4uRKuXIC3RVKSO4IjskK4/lgHvt7PCsH/hClymYwSSY6XcDZjNpFXyjo92ofsXfwImjASdhACQhR1VbPt9Lz4uEABLbuOaRJ9TBCioToZFXg9RbpI3pirWnZG/3IZVkFguZHQbMU4Mmt3EqIZ6hb9VmCG+qk+uMaZqfW4qCq4rFukQZpGwjKb8K9sg/d/X1bherGSnT9hPylE+bd4sM6qMaR0aKnK7EaD3/DAH3EtnKt8Zx4Dmhoyqm+O9/yQYb/5qB0Q5qDpCfXqbN7SJNqffMO6l3XX0V1wp5ED0t4cT+YXwtb4JfacxsXzfiuUIkz0UZy+DyGu2j94EjZ5l8mzaEY3+NFv0VQXLpBbcqaxIZAfLF8cMFJNlAJdQbMomtfxXjEvMb+T+E63VqPdb4KRuX8zvXDHLoY9EqXfkkEjYrKPN3mzZ6w6FDVTpBwuRxLcY0cbYMlsrafcvjSrGLgnSTcr3COLQxvXvN2f1AFXxlbHqZW/Zw8uDjS3etzsqhOyGzw+Nr6yhxUaGmYKvyMxnOyRYal696x9YiSIbQhM19spoggv8ThmnBjOFcW1zV9xZNO5AYA+DtTQhVgOucelkvUD62in9Bp1gqGXauMl9z5bvNMForstZSeUs3XqeZiIXpqSFVgeEgrhpgIOEPg+dk3gBlbYlyqUL9BAQQOUkiefmHb1iCB4xd+3Wk+ogigqWjMnBIBs+bsC8Ru/8mjuOkrIKSI8FSCitkeP8vVIYdC0jr9sfM/0BfaQRFnyhjhimu+TRKIGPa3gu3h+kpBC4tcrRdWN2irinAwuWj86z+C0RotVrnjUMVSLAHDh1g+vzx/N6F/G3+ezxsyeW6i3S78D1JF7IoL1WVlLBjcOTYJOxbsan9w4LhP+BH4ZKemC9NKFDgeVx6gPeNAzQ19fjEl5hfJQWE1sFHGrMHMKQL0Xp2LGxzGMZopvxfQ3AvxrcNaobMtZab8JhCbxrz/EolaawE9lktRqphp/l5Md/TRZfiynvizd3ezDIZtlZS9Jq9nDnCmtF9ZA2PAnSbl4ZQqLePtcvNWnRhuNPM3XkewY2AACHJ5p/YbZ62QuOGCZCqNJH+vBFM+YqXawDtb3q89fo+cRd8cT/CedNR9zbjSEWDdhg/qqpMUCFaNMRcQDYdOSBbpjkX26uB4yhCVTnUkqMovhG0nxh8eRKcm6dEKiGSO6IiUAEYmQCmF9+2HTyjkb+KZQNmgkhzBNqWUUVFbLlA7mkkO0xfqH3v+6UPgYTMjYG2ySaN1oy3PRCyWTUS+NedFx/bih0uxEIB7S5Ulnp1b/8DeYuNVb1IcPvKaWe0/ARBVk50/HmqR8LqCjh+G+G/ue//xiYmmFEeNK16g4Kd/wjJ+Ys2lINTkp7ZtXULiKYP/lTSNGDapRWGXaRQy09ggEHtkOPOQbJvl6Z7gkYq4AvVxbl2e++zfJV0Km0GbGE6uaqwclwt8aTxX0po3VQbm+zwiMMyKF55X+lvWkaho2FUjdkB1ExlNX6CR7xfTB/mK1IXluV1WQvLMKEWTFKwlz/VI8E3P/iWnVNoyCo3mRV+wGXfKFPo6+XaT78Nzw+wFUxD4DsfKmmFkIz5351MMUGObKBiRZZ/1PlXjlPY/SgPN8RWL6Ik/veyuj8eFK3zrOMFNjNFFToF1AqeWXzRTllwJo44eey1PvoRhQZ1CuVu9aKTbDoccT7GllG9FBoncDuBrMN8rr9Lq5l0AB5YycNW0+GuaNsS+ysbfl2MnXT3hTMi4m1K9UXGpLNdc1ZRi+buSVggMwJ5NvPcjyFR/ZDW48IxKibHPCn0+gSZygd3YBwRBMVtt4Bu+tJfor8Kkn0ngZbo+5Btc+crstBerf0K0xv0QDQgIY6DX/ltmoE7S8zQ90mAHy5RTfHsCyScKFoUQL1rKQvOTe77UUpXHIERzFnlAxIUBAjqdQgTHhlVqO55V8n3ozX29LIQQlER7VwLU+FlpQaVksXlZBruiUkA36qRMsrOD5T0bWy15q4jotOioKCvS0tL8KEmKM2+87lvrUtdFkntfOEi5H21hK9XLZZ2oxXo56uPGpxsv3j7nMQ6K+loTAxLqDOApuva/naOrVj4QRYQvDX1SqDyjKqRgKDNav58pjy0yf4+vxEBJXx7kINzwqSYClfEoNBKmnmw5Gx97w5lAc5oBY1xK4xq7AzBXE2+qMdyO4lYumqKl3Bc3fqfrKttoWakagcSbPJzLIr3UlJrYMdgazjkOKGrxPgikWipcfJaM9LLZCZkeTcEZCqqUOv1YZIyzlKPX5AQooMpXVyVa8x4pXG8BJIwZ7BbxWr8D9aWZEokNkp27yXQyXseE/HSJJVP9b4AtVRc28xfrnCY5rr8EQkm1M5dAg1M/X8jl/rYMz9se4NY1ZkIDlN5Bm7dG/7X3OC4dI7c5oBV6JEsSeQdLBkzhyCpKg4iggHhnTWPkCl9Z5eD3LAM148K4ExGo/zAVxolLkRt3Qy1hBF4D65Zb6POdgQeAJ6X91I1zeqgU9lK6xYz9eBKmBismYRxroBFjVls2bEQlHVOW1JOsI/tu42wYCOmK4ZK7jelyS3sMlU0oW01IDlTTR6v3feffKPM6rGMz+R1M7EGI0z0ESXIfX6+cDMS++qQORf2yIrLpP7D8j6cM8zb+AZhvNmPV3JulGCH48NFR6BDAZF0ldkgotQ0cqH/JM6IOlLBar853YKCNSKRXqf/qKNJIFk0tqK+N7Wb/PluVsAGfBKh4dfsOX5OjaQlf/Z3bbtGUYqQbb829m6aWmmXdMRs5uR07EBHNvRC7K+ASveAkX0WCsfTs0VYojRXh3yFU9weTQnKCl7HrmUp/lDF3sekV90II+XRS8qfvhG61HTUiQss3vB5XqHDKNHo9XfmnHFSZPUYAF6NXb6HQHT/gXblSnpyuoNZQyW3Geo7Vik9ok06kqehQghx1IHh6ptiW/TWkU8Ta0dmSXde6Yhix4hfDFYB0x59BVnin1PRVrQrfWN1wlZG1Gc+Ozv/Dx/K12EriMprhlQ0HF/vJH6rdlkdTLjrGv4T61rKGIrSrTfihj23VzN9UlyEiEZJGTBFlAgaTuU0k+VY/U+6T7xi24aAZNB41zRpRW8646OB5RNnNVHlyoKHReJWEWfkz786IbHDDTnKsgt4b8mlIxzZy5RXPJgtw93qm2clupZxXRz9DM7Dy0PMUP7jdz9QWsPzMakaAJlmRAaJUEBhyQ+84hkxcFKdKy57CI6h0FYyUbXQNQtw88e8lovAg++oESMqFpQLDpB+25/uAwB81+LNeK95j/QI41BcwOBQCRmv/0T/fE/mSy21E8p1sKQXWJ2pX1fSTKu4WgYDNbCjmORO7dXvy6YXdyAsMySfYH5962j1WvIRpsYEhJ/2qQQ9GvjKg0J2Wmpao+NmnfPB1HQo/gr1vd+6pTzesYwfRnhQ7A/9RSNCsYSOFILY5rjbS1A3OHas0O68hgW8NL2rjzUiRklIGhXn7Zn25vQCoJZzrX1MP7kqkU00HOS5x/shA+8PQ3sEH7SskYibk9S6EOCl4TW151gllQ5VXvKK9+hloikyPeYn2fge7mzxQgmR1WNgABsjeUBX493eSYUhqDH0LCC87ZeibQTQgi2oOWGEZC6p8qG0qh00Z1yR9sJuClbwZTCOZ74nyi3T9mU6fnvBbR76SU5QjlvxOAJJkKQcAhTT3g1zbjuqhO9Vmb/74jfQJbQzWx9VAGJDZutfL02T8OFhCQtHXE3eaiYDjN71awtwo/bLhykrmKf3t+0uW3fy4Plnmev8zPZewdlvOnMBxr9ObkjPuKJEj+ehFlO3koqdYVtKcfblJMRPwgxHPgTmesSp41M09vM2USa+tpolojemo9kzO8/5ys459VJAhV7iDJWJfBYAn9s+hgQuFHJDX4ucpy4pdL0AU+X3MOqTcr3QMPr0eDqU+qRAU2xmtwryiR5e2i/zqWE74gF9tAFLjxYv6w+eFuYMq5yDiCwe+U6ONU/E6CIwPcxuXufvCTIOkY289BzGLzWr7gfjqceISP+9vuAnHcSBD//TUf0u4jIm5ZBkqOKT+XZT5wnyl82VCOq29m3pP3UG1yTuEaE5fSE8XwBr+24S+CmphdSPUXuPd9FrzKdP82cXjJWO7iA+FtrxvtV88qLi3q5SRpojtHlXIcjNiygvEzvTtEk+rFvacuQzm8jx4TdLRd5l4MyyEr8CYNubdrKZeoZUxdBntpfWywSP9FWU9jj1mUCXv78PHMHQvaJPHTDrLgbxSQUx655PPxtfa3CwVNs/ZfAJHzpBeQR/UFAb///h0p/hDzkcpYpMLdLY3eQm0xaMKFtwY11/OQW4UO2Ah91rqJ5y6PlKujELJZxi30FbaGcGM5K4v7uKiutiVK3teWW6d3Jn5mOI3CvPX7EtTGO00WJorxx9P3Eac3MgjIZztKoOXyApktu8gGT1IqH+9UTEVXQHIhCf/fIhfZawjHkGkL1r/bRSGnAMrtoB/tmDg5+eWIVKSMJcpVLVGhia7ppI1W+iZnJxIdo42u146wqx2TGsERmm9BFFxi2+V//or9cHLOf8tT1xUHPuOcxqYkyquMy4wyel3eBhse4Wu6lklD//W+kQMulKI+5OGpck40AVuCuBdPLOFcvgJDZKueDU2ymWkNsAB0Kp99LGbKbpkr5/Ac6GcqBYzXfEMchnSNDQpqWFgqSqft3IWOGLbCY+6IN8+KheQsG8luwHn/aKZuU3FmIZReChw0tvHCtEVXFB5Zj0Tx+x0qXudYbCPSbxFjC6CneMf+tlRu9K9wzhdB4Wdrrc+ZsVQ8srd8RXpXVmoTm2mLTeXC4kvwqKB6BkjB4CJQF+LxHtEBWjcMz5avGHHtdYe+EIwDfWmQ1lQTZsBAgLFJ+vnyDzJsy90gSR7rqp8Q57iE8G+V7OErHNG1QT51Hb0jw7+qnMDAOYeI1OsbreWIRbDLR1Rmq9YbhDBlIHdXnKGeHaQrx8Ebov6emmoIrM3mYDsa5vUcU7CdFTUceSzjnNk2Y+6mn0/r8Ox7MLoYYgW5CWEkV46H1ZyCqEQAtyNX5KMUL7KMJAZVw0znfYzu+nab/oA++wrHPPbi7g08Ph8Oic7qVggwgNk9jGqPSQBxSKabNxyVQcX/sF3wuekoZLbdDtIoPlyWNx8eKg1zdVocVbHz7VuTYz05ucB/V9EPWS21Nq0YNYgDHzjagEiSnchc5OHUpJdhVeo6Cn013br5Uln0/yPq/7pUUfbIU90Mg17RYwuhbcoyZB8quEvFjFWZ1KOaPTaXtmEjzNMp+P3TMf+Q+ey6vOPKNmL48z77yQt4/Zh1veMyQBD5KkXo3nYjjtfrZyDSpJXfm33yHXOU2FUJi8IrIt6kxhz4LDuJNAQn5eYmGxqbP7JCD+4Cr4V7Dd+kU3e8M0CrFWYn4UiTk7ervbZtlw1vrOJgyyuP1QkZQd4gsMUeHzKY1rhYXz4b93Hur3Vyg08l6AQTSjrFQJo9rJsOtfNz15J12LH6tEOZIQCnd6K2jY3Oiwq/zEgSog0+CduKD9Gflcv210L0F6O4BmxVMQxw/XjKSp4TDb9rGubihsJl68uWORVhTb9gaWUrNRTVzt8v1sVqrCF7o9rHcTFk65/vHZ8UCzpAMJjhLQ3/aYCUGLKi0DvNYv6GVHCwaZcJObFTu4Bc7zfy4VLSji+Y5BP0/oSyVC0TPrseX0jw/SlgLpcFXuV4ylLqMh6OcYARXcCqBP5qMnGUaIsGnFgOW65IHbX4Uj0j9nt8t2y5Ig/5vtKDl4i/XOGPf/qRTMzW6F+3VPA3BAQePUe2bGiVaTTXZY4B/EvkXVYQr+tTqvSpBVpHR6lFIJvV3czeg7U9YS8yJjicbKhy7BNR0k2cKtyjAx9HzbCBirncsflriLHpD0b2p8uyaVYBu3QuGDyHIq3uZVlel7tCc60Hb4mvI+srLBq+93lndV6I0BO9Szgq8NByAzl4+ZDwfR0p06OriC6dPyykc8ri+hmeriBGpDy6xPHm29yfR/S6L12xYjkk/9Zv2rfkEoVXB/f+OihnWIjpaM5rCvBHNtK8ePbNnydc5fpS4kJP5dgKpa2GaTJah/iO18G40LLd9WRKcRnwTF0B2bIxt92NqcUIqPzkhWI8CgqBbc12tHoXBr9A8uwmR+J9x4ycz2dOdz9RLzYrIEwStpx+hgiaSbT5PEh3F7roPgig6U7atli6ZDV3osrnTyr2nbzdB5wQuoGLqJGJTOsq9RFqZwryTjhUxJq1fz5ilZ/jAaQPh3PGcvj33B9hjLxNSYYh+F6YHZNsHSxiNFTl7lhL26lOdFGi59MXI4vZe9ZIJ1BkY+ky3b+CljaR9GhhTLRqmURgiWqJMMjxAfdHyxS/D/VdYcfh/LJ4UTS2RKL8h5SOrLJAcQxfTwe/IBKEBOTacGF/Np6iXGNjpgEaFccuAkDJV3YpAA/bcvORepBEco39IkZ/EogEflZW60OmiFk5zHbIJNXAKLo6o67In7Dn0H0XEH8p53JeLUQVtUKvSjuvQ4TDkGYt/FhPLgOcCY3C3pk3hx/s9ra1HTlEJlUvCUOyKNIY0xl6/tR1n8p1ay4d6TNgDe6R8DfMEN7QnTYAO3ltymuL3aRxwRqseOTluH/Q/6Jg980MWm5J6IwtfVg5JypDCKhKs2aJXLfHv+dgoUFek5q1p6CVJ3oaMbYVxnAE9Ixc39jfTuWNN2Jtgjzqz4SYY8/IrAEABMH/KeCMhGNKvgstbziODv+6UV8zWmdrHVyN1iWDYotDnb+xy1ljJeY1ghT9WBxHDYHVfxxg9laLSRS+CCQGNmNdbQwNG19WGBe2uSEv6hFLukIBiZUW9YNaCndeU3L/hySiOUXwcrURJ+azS8Kqkxmg6ghY3CB156ghTS8queURCz55+wlU4XIsdcJV9s8oouq9zt+t6bqZ6wZi6Nwz8e8MR1tgNuv8hMoEIErmBAkas411lXaNHwCXi0KDpgRT4MOX7Z8l2YzNpzsLNp7qeSOUa0rsXEie20+imlp5eqfFQTbZVTrM1N0MwAdV2rbJ3awCfMpsX4BccfVFw+Z8LvMYDX3EoTF/8W3zLhXMKLF7bjXa+4zTeXwNLxUy9x6sfkKZaTYUKewSZDf9rOro+7BtqOR/9BE2WNcF11mEpixFg2dd3vZBUNyN6nsAo0YJk0YFasu7MgPLgZMxJQRwkR+RrcBAVcXZqWoLfBMhVPjsyjZgJcMYzXw8HgHxW0G2k7EHJfOJVZE1Jvt8iRcDEKNVzNyZANsfL/vV9ebou9w/1EqNaWNM0xfR79yt0jqJ/CxlIk6yMC8KaGN8IwhjXKPC0lvy/jnMDJKaqM+GP7AKWBLkiGP5HoJraKx9efF/hzhQMmUnBbzP+JDgKwvHASn7OFZG8x9OxycyuwlOAScuUvV2FlNoWDMAdYIVG4ob3EJVYdIAHmv9zGFNR4EQU3bRKNYQ8Cb37CjO24uenF7H730Hss0Sg24Z1F6rxQcGDMfgOAX7OwpLelvOpajl5lUB8uBXyLS65fBqNKwA6Vg0JaXit3Ey02rv+/QRi4ncve0D6VCmWSuuiitXpaBuDmyXIhz8soA9bJw3Z2tf280xlH3nXYw9c8Cr/a7NtbrM2IhnKMzmaew3mmh2hRod68sb34UVNKPno3wfJk38jdJU3t1jSveULKkkUR2H3Kpi64glGyzBM7WcnbScRVfXSc6Xqp27OBChJS7WPABMF9aDQESAe2Gy/pHPClg2wc45mhpGLNVh9Z8EplSiCKitdEno/X/bKcqFY+VBrrdY+XMsBca7R8u3i6mrdHWoapnyZWbteHCy4PAh5aMUL82lB7oUZUGrtPUL+mmp8kDRoumtyVULxEF/sGnW2CqgLnQWmL+jhXBrS0cNd55dsCLxszI++5O2Bx3i72NOrBlqsb3mQOOb9gwCkquDcWqeKvrTdlWvEHchh/w8v6tPwRI4zlxVQTfAmoaX2GPNHLLQyrXqE2NAHnlVmmnafwv9QWOKTz45+MnCunZ22KR696ktSO6yJ9yY06TzZnD9/T7E8DeQd42sA1mj8/tDVSn30tFKZ+V9p51VwG1LY1Xu47x8KfntDA7aCxVnTc/VOpCDUzeU1zT2Sj779ZUI2scvt88rRQwco0xFKEYk7o4Dr3mnmLKWbvJW1hl3srAwDATVTP17cC9ObMeSJAKtlLRCZeqm2uyc1PqoSjnO77E/PKFIsyHcFJAYG6tdKXs6kLb4C/EU0xWM4nPW6m24Rp3FgqGhfaXuXyy7ild0s9oNBoRBiGjObclTbUKPgGHc3ILcgln/uMAbkhUVgJxPYjLNRlP28Ue+RgO6hSfcj/YGu/jp/NbxKM8p4tSIq1zRBDYflHKO90i7XYmDQ79wLHKvmnz7gg7us0G4NXjOfCES2dE0PSONDrPNEZIaIcCNaft8EU3HWfZvqDZ8dUYy8WW48Wx/Wu+vrCawnUMNxE0STX0d0AW99R62Hddb1VTxO4cx/YuwAw7KnON9dddnOMmv3MXfQ9FyCkVSQZkA9uebQV0lzPqstDR38W4etcld3XYGp6/HtfdMyCosy9joU3XYPIJjyV8BbEDV14mkMaQ4i3B2/pvyqv+/Kg/v/yLwofT/tl5ul65NKhshSvmoT/TEPoDnpMiEHjb3bVfGB1yshteL3ryFQZq8KCVbAnFXeLAwF58GZIHF5Rnn1Ja89UnmXXRyncemFFPXOqiJYO0o4PbO7KCUlECsOkrE860FaMi3FUhq5Velh6EWQVFxLt6JZymNKakHlBOrhGRPq0O4UdewdSXnMyeC2dXuXK9pv85RFgB9GIpqY8oTILiLzWYrBS1n48KXXiT6Y4Vz7G02LyJrawgO7jYcXMJAg8wPB/AC4klBZ7C1shubqCQqjNC4u6jUyJ8toxmn/Tvt0TuSnpmWy9wiMR2Lkbvqf+KgaUyWvdWupdoguVeqJnKoEIqCRA0IN3jvPA3Dy7SztRoxedL5HaKJFBbkhFG7rTda8M0c/o/gx4LvOR4AyK0GJpbgHo2CXkQsvldfNuJVlKjmgmaSsseDp3AWZg97erF9DTaan0JsFmObP53J48Xlzy+ajGlh8K+rOo5l5BJ0kk5LU8cVX975Dol8By0ZgZXLTiduAqthdDOMGWLlPjE+tsBiinGFuC1o3VhNjFmeNPMiBi9PzFg9q99K2eeXn5BuBdkYNlky5oRecJOJdejuXl2eTCnPma1ts0F1FkO5gaKUzmzkVpW6sONh8gNNRRjeopjHDB1hf8pNmH5xdj7LamZmk6eQnJSAqFNOF5crFqi89VyqBMcD8Yt7CEWcGfx9G3ifqFGQYVJibLDBMra9NbDrQIiL2GVh85GMYgGUMQSPu8L7PHwf5PHp8hnf1Yt/VCASPX8I1isSw5ZUjvqVfdOtWSnPAlOavhO5offqI+UQGAxdqxb1BhQHeDFFvK4I+itXJ/7QkDlf7+2uOduxB8LNTOSZnaftujZJ9LyKq3ealJaJ+pPQLbxDAjwi98L1zDspEV+FcSShmZ1qZZm6SkgjA6bCjbP83JCQxAKuandLPVmtIbT2VB6OEaydciOPlfioM5R1XdCQ8ltLEhExQ/RqE+FDfIhvRFBRCKG4x5chd1ZPnkmON1zFwFxPwIAPnN4toskwaY6CA82rFAmE4ehH8gK/6kZcdOrsc9/W0FUty+o/Nrczpyv8I45w7p3nG/X6arEUg9Dk9r6kSrBIb5/HqY48sKfQATw8b+mdxSzqAvjg42PLZEf8yBnicbl013c/yRfi0B9Lf6jeqKObwxHxwJYroD/Ywf7NKn+kdhyjBgFJ4GaBleftUZNshKuXPaSR/2jc4g7K2dxW6rvaATVG4DE2z0EDEIlEqI0TiL9zXk2PLcacla57s7J7q78qze6z1n9OtOHVgjm+v75T4v+5iqWB6JNeFq5XCRuroFdAbt5QKsQyDIUaKoke8bomw5A2dm0GsvZZ6D8A9jSIaCpMYTjyOBUrHalVty5tHtSZUjO590CPOZIyXMv4A7lx+r5Zma7RcnV6LC1N6lv2Guf9mPZaokB99Y3vAdfw/SJKtoS8QjowDxvRCzRnry5fLsjJUSPSKWTNXGQeaVboyRmt+yZL64VExJlG7Bprr6KWHHhWt6bSvXU/BI/bbEvuz4tX2C05iy5ysqMQPr8bUEFoOdH8yJzIIotYrWppYp8W5K3/oMs7WAsl50YK8PTW3Fe9JcmGi1A4z7tICYtfQGFXev1nlXDp/74LZXKplc4HDjGfdND5S/fB71d3yHnD9mkhbwAtHLcL7uwZomWu1MiVDkS2UDrkP1tVzJ4DX5/hHlq/OnR3oAjuOarv8dvc8jeFvAYzrMQyCyF9cPtczDkprrU/rjZW2q6uRTeOPsPPJQbEAHy03UpvuSzffX6dXNRdar6MNT6uAhCCsNUdSkjaeezrnI8CMdV/ITlNDwiTk64xpZ+HRq1WJnC5veaRfVlWUwW1NGTK9J8qufF3CGQSqoWRF4LXsnEEnCRIqDeTX5bKOiTd/4x2MRMFwSVt/zwj32P5yd0GnDmUS4ujhEfuOtEpsRoWYFWLMzE3Ty1dcLWNBSjb4SiMr6iMbEi+u2g6uc6m9wRy8u07ZzLmuvhe28mgEHb5rCw668SCE1bFZ7+e5oyLsPrA+OgPTqnJml3A/Ez93b/k8LIh3VYhzmVYXIED2IRD8MjGHA91zvV9eanT7ytjUxJyi6Gwje55bHx/4DreLhxzxZ3zZttrIX0EP2rV9I17/bU8uowQtppzdElxTJtslLLQacnA/Lb1nSn395DqyUC8U4VZj8k9v9XEoSvpTXZzVhoVndiDbzCDV6Q3nAjFFFOykQPYgXWJW6WrpHHD//TT3e7VXgc6gkJQVzL25myCpNuU6V4O1cwgHyrjgbtNPaBQq4aYBc3Ev+fR1w+xLkT64z6j7x6BdvFuuVXz0yyiYM6aC1troQg4I0eXjzvFCkGgJqjJt4P1O5GF/CgDSJChahPKFn41UWHM8XpTOeCbmMJJCl9GC97hIuOS35S2EP5d9G8zPenpiveAEOUG0wXS3206yzVmqetoolPR6kzcmoPbuHe5SEVoFWEbu0NX7a9g5lUnL1IxwkAOyvi6jG4z3rxcnHKtt0J8F74dxKTwNKNKjit59MUDImzWpptC+ea/kOGS7KpeYO3rxazWK8GBRaJxPvimnvY628OCVSNaA5GmLkBLoTARRZRMf1BrNFbLef8zNELewjxsX0eeNFEobOh5iK9cAXcNC/H8sfaS/Y+UK+gwev9RCQME0hUV4EMvYztlRCjcaY//SG7myV76dot9NpOg7f1z6d4DLHDWSKc3M3KxssrCWJiUOYyFfajIPMskINM8cOBp8BqzTl72CqzXWmsmF/7EtLm3BA6fzQzU3Lq3aAdFVcpYMlkLSC1QzfeUl3olNyWWGT0uHuVwdnicYCb7ZlSEnVVs+qT+nZ83ymtfO9KduHM6DLjpjrUjY9XKTHl9/4uywk5n817BcyiDJ4kJSkTu639HR2G+JTrdZeBsrNkFipP6woOwAa0QukZlj83SKAhggKv+07/MyQJp4EdgChJZbc1p4URJqu9livayH1GO1OFTPYs5gDBlhHTlEWqUjiG5FTkh0KHsq5xKhVc+uK+2Tnv6XIlTvwIz6U3ZUxHVSioPDfQzjdwvTfgAHmBS8ddJPjFFu1p/2n6fkSsZCP5rmFgBEDN1SVqEW4FZrU9vzg0DSm4o7RzxtzGkRXu0WzeKrW0SxBJ6oj2qvn8spEQaJO6zweZMuxhPWJ92LMS0cqaSvIt0wrzpHdbczw9cz7WZBVjjz3Cdkl2MJZ0wIDZCvfGFSjDfJKu0t1JggNpZ/rprpBDWbdkGV0FbS4wH1XfDApR6y2KqzM06/d+u6ThxmhPR/Ef0gbGGakpJUHb5oRSmzMcAsYK4UfE2cO+7/4opTVh8QIJ82k5RZK3YE4sQGitpcvyo3Y+W5TDutC68GIAWjibc79CuPhyYH6ckeMlYS05AaEjEbi+vZmq93Jhuu1mbz/uU6GTOChki1y8+n/znvysCbC2IcnjAhUd5IDqxZQ/AufU03AR/ixtnTzpfEfaJC9Lu/iuY/I4dHk3BEfmXlbvBJYymfeUjxA8SGOEiR4ITVFvI0c3D/6MjFcWw7EId0AaHRp29gMcyjjthsO64RqDrrkepQ4s8juPlPiFWtoNGiPfNU1npkHULpy9T/zEOUCfoEBf+AD3XK2nO3DBWmWFqYPzRus/pQlvRALwgAQ2j60/kWL22XpLwLKlXbL5i/xUcQUticeAD4fXnMcVbulkqDaFsAvejEXBzoEIiPVfNu+8+yGYFWdI71k1Nax8uryx3Eg9yA5sDJ8HjieAbB9JL3TLAUNR2REZ62QH0Di+tL+8IHvYwkwRjKP76dLAGQ1gNEkVjGIYYTDK/niicGY4MHOeUsBre05UkLwpuJDQdCsTMiCMED+BAiR2/W05h3JbsBcwhp8YSdnqkGL41+B3o0OQFAOveLKHHZbwCl+6QWLUv6n4bHx4oD6Myddu66GZz2lPH+6Ho/mvpc84e/BtzjS1Kb9zKsQLbCMng7nTcNBrPbVgS3EoMBkSLrbnHT5gYua86hh1untLnv6zjt3FHdBdUhm1zDVXhzJ0MrLpLPcY9qRphTgSvh0djz3dF9C6kkTXJmv14O1fYtO0tXalSGniPEdAlvuOYlKanciWxQ0bfjEoQawe92uPP32RNuxExs4DkLD2VspwHg+xZhGyk9ZFi6X9JwXnzDjW/3Cn0lJSuhcdF4RnfBP7VzJk4lHMrW2tRXeMR2gUrlNIdC0j/A/77XYlHzRBIOyANpWtip+Iu54IlitikA1tgUTp4GDNQBdW7usn2zOaRRXcP8iLHvHvJWO6vu1ro7dhZW1VKfjLhHxYME4GquxspujeBChJW8XXJzUA6GLQn+g3dyMleCDSjCUa3F5UhyKlUuNJzQXB5c9rpDZShk0ZXElOpjYnCC+cEslQfeuLp1r21PlXDdUDxq5bnMAQzeE82Tz57A7r18WNx3BpxPzAhEuunDWcKv6BcFVyCqQrDPfFEHDuUQBaHeycKbbdWoGpgwE6Rau9mtuwoohT01M0vJ9vpkP/4Y3LIXMPoBqo7XSKmUxGkkUb59/cyEzku0eKJILRL/wBx90KHovIxVUBLyzOGEXb8v5o/XCaEezAAh94S2v3b2qZo5QNCXSFEduF5P3vvYw0nMLnWGta+7QKU5S2fTIwic8raz6E48RFvnr37vtUvYM5e4r7m2G/yEVYpBfTGogiqRe1EftNNSGkb1/slBnT8GYpiDyYKcDZlJ6AZHGczEazE6U0jP8fzaiHCdIQJtjlstGJhjMTgGLVhYsWx/Xb1qipbwfnzdWNIIyGGdEJ9ig6GkNezRiNE07dnKEqupi66YkAhHGkEEJXlkouXV8IaFKmJeVTNsEwxVa4LFzrQgCDOVFgoiJ+kDIIHmcT54VCXP7xtrooEKJA4Ecc7v6BjJ16XWAAM8z8t6990MzQkMs/T6+NyPwEeZ9WISCw+l7D7oyArNU0LwxzyR7SW+Hbw5iNDHNsq3vBT2sQJPdKJ/S30TkvYToddqAKK8URHtG5zpW1b7wyw/BtxKwN5wMlNwUbMm25JxLVHeAi5t0P5omY6yiFWpxUie8APUFhX3urwuvzly+iSnhjFPVC2ywe1NAVyjKE4euwYKRszOoIkc5TupXezSaerrGXhy61wRu+FfIdgJpC/W7O1xBai247szXQMB2RuCXKJaIskJ056yFqNLUJoZ5Mmz9FYgrNxNj/O88KBoYcBfe6Rwo0QiTgK8PfaKxCMSn4tTLJmkkKiKeJ629Wb1J9R/Y/BctmH8VctaD7h7Q2XuAwHPQNT9j9zF0gOB88PQmFKHQM9V34V9aMSSa1fJeVkENFsctLxQ7aJEBH52kU0AKnDdMvjxmYTrGU+zVuikcknmz3YiUVhnWq4namuY4pkHwK7nlgU7M0uYp0I0c0l56RGCsrHKhF13m1wmO3RFVimO9B9NNO6Lb8iRRoToD65GKzF24EIW+31NajbOHZ9sp3hV6u8OyAlGNynZhN09H4zjWbTfbsVs04TQzczozqSEhQ3q9pnv9qo/3yO4d7oL3N7y5l17lhFMds390CVEasIh9ZHVBkF/4B4DmrWDVJx02FqkVHHYfFxOxKUVihZK03Cd3BweziE4fkvofbVNWETtAGmQsOpbM0P4c9NsXR5tM2VWDKsol4QxBYcfpIriGAnim0nbum+ZEKnPZE9n4E6h+rK0KxF2gIO+6YMPWwk3V72spbbrGp4rO6t/RyjQ2o6SEUU2v5rHzlRkXtbvCnttkDCABoiaX8D59M6K8hSZvnBjdxfpJR9Fkdf30B3L4mxGjnc5gxIBab25IG4XVL+jLysGfjeYMW4QMUea//Q8gLeaIxeV2aa7A+nJAe/Ivp1Kt6Kkn8qBJdD28YcWkGkX27/hzYHeflbiIHwnnRSOKBMD01Vf/U98vsQ8o1voWSRVu32R0tN18NizcX1YUFBwE84WctYYZ7exSLv9GtG0nu9loOquZQiF2Us3P2EQnQVYP5v5aTRGg7TvEMDKiUDBmjqyQvz1J74eD4n9Jddje7XLHHbcUNKk6LYl3Izb0sCx8PlCWp+EBHGjUMtpu0YQRznI9/yXozHH1agQmLu4jp4k2XyTQy8UUWA4Yy1zw2niwLsiG9uE0hQkNotvDwmViNk0BskGynspWM5bu7gPq/PDBEzBhKxaPxaI+vJr3PyFUlsgQ86j+0w5WAT/kUMOoIPsxdf0WzdvAw5DVHwF5OVTPW0WwDIr3e/aRSYA6awKd4LX+dDoQ+9PJQiOqUXZdM+TWfy8Rdup5esmUup/LiBYQQssGmIE8Tt6CVyV9PcomCciNWYOhSZWYTa4i5di+JBrUz7dWglX4rDNfRqqoVkTBONEjQnhCIGt8YoCQr39NMkYlZthqbcqE3KEKUVVtnZy0KnX+KRASMnxMagYb+Gb6CaVg1A2ykfQw73KqT0V0VlUB3r6OqrwrTdKusLefdHhj1DHLMlsAo5PzmBUOjHZF29i/NlDBi1avFAVlPT3Kf3qE5daW1TYkcqvLYth0ZV71wos1GmMPvnVo38POEykhT3LRUzaMv/8LTKbSFchayM7emfOj7cyoictvhzFJWY0P/g+O3L1CCMJ5pweVOv2Anfv9ZETBGlt0D7YejEgPAPL6uvM7oUdONR4++5Kyih/wxpgBOjpnZKWDZBfNUuZ16tPyJzLTJFMD0vBA3OI2dYdjqDg4d+S8/UAWoZcS1JmnUhJE1QXscCtGV23tpJUdPA2qXHKA9MsOHRtV1rRI+N4aQ/JWUBQ5fWb3W4NPOaj3CDybetXdk+qNemHP0sEprU2/tqTZmxC9pUDkr3uKMnxxmk+j81ChNuKk6vtGvrK8PzYqF/rIWzO6inBNqqjhV/6n0pKvbkz1KQUaT/A00r9awBFx1zHepcftk6SFz6Rk1Ifsub262UanzgOgl3EZE+CX20QKGX9lOdmE7IEDmgVzJF8gdx9O2KkfKJLXPjEJ6EIDtglohQxexzCjkdcENg/ugXiOn+2nitJMQpMGCO232Xn5TtwY4Exyl4s9xl4nf7oSxN3QGjZip36KloepndZoX5Z+iTwy5TqfDviRGEJ3m4QoS9a9xerU0CswUT3ZxJ4XbyoLq5Iv3zroQea3+havcG+GXac/HyK6G2Fk5xJAYaMpqLQxoddmhAWiPzAEqSrk0mt09umXRNw9wRgH6BWpsnidlDG6Sj3xLrAyiNcm3f59MQOyg4sr/s0Oh32I7CYZvI2mZt66I0zimBYAkN77FdsGvhYMt2+BHrZFautPgMX5pnz23Y7SgmkDutrMIbKUzqns5/ZX30+Za/+PbmqhRxHsM/pA4S3vs8iuALHXUHVJZI6AA4EYTniAuVFy2OwKU0PchUXdeT8GVliaPX+LpfozbZrLFnd/AQtFHKK2lcmz1/kYnz07ia8Dkn8FxVqzWyzyjUqPKdecT6E4v0Yv3KAZjnwx/mmKkjJkMz7r05TYq0acE3vp/v3hfrXKKIC63FSBC+xka/VLQ+H0K9I91nCxieVHsRsNMZeYKX3+qu1xiWeSUUAxYkBn02AcSDWVAXRjzWry7JRqr7ZiKkmuTrvNrJgCcsXt7IOnUer2/ruQG7aCmihKZDqPNxvbB7EHKbJ5LEhT7OJYLtxTikMQQfgoLqWNC3gd9E7S3EWEZUTGmzysnEddTwlfee6GpEEOZuSLmthXg0WqlQOJpx8uTrnfYMKafZjYKoYZQXdSlg7gCP0qyVWM70G9I1XYxImtf1y66TcnUAIaVSjzSoT79yFRpzkw3Be7MDYfBY/vtQmAAJFT2IB561E0FfBRnQz165pvccRQBl5RVWCRwOEQUVJTUkEy4zKqBUIz0Ckz6QvGLq13exAa60gFAIQ1bKFHf1RFRI7OJ0q+9ysp6iutAYnA4hT4wD1o9/jdqiI1PBxEevjC3FQrM38WriohgfHSCOMt1F48LeyP7ULxzZESmqpR+caz89SIMul+Niy+F4BOkHJ3R2cBn2zmNZKiCCgrhu/q7ZgNYGtrwKs5v3sER2KP4kwPFXgDAf2lQiwgTgZ6vayFiv20Q3ji1pmHELZCDI/54PZindBMIlTfvkytcdq+L+k2M99t3GjSfn+Zk3JwOBmHXMPCuOz4hMbpHylDQBr1cn+7peC7oAzhsfnHJfAPtDwhMdl0cUMrkvqmLSyfWTsC11ZZcgvHzhXJSXO/o43QNZdpuivz19sIYlSitozwj1fxNyseNryv8+oikbZKqofPHzfx3qLSoEKz++3J2MFUXES7/e8ytd1Mfoq9kDyU9YzDsdYUuxEZfP8aBc6DnsNJPqr4tUW1I2OgoCQbkGcMONoipjT1P0BNowNNmkl2UdEnoO+V+5Zr2qfPzLNSMx5fQQjZGlxNADNCDIoSxn0d6Iqj15ES/BBJqEzio2eN9YaJbbwiCt1s5Af82UBEMQ=="}};
-    var SALT = "7yaQ3jXJVrUgoWJ3uEYBpw==", ITER = 250000, KEY_NAME = "yw-portfolio-pass";
-    function b64(s) { var b = atob(s), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
-    function deriveKey(pw) {
-      return crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']).then(function (base) {
-        return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(SALT), iterations: ITER, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-      });
-    }
-    function unlockAll(pw) {
-      return deriveKey(pw).then(function (key) {
-        return Promise.all(Object.keys(LOCKED).map(function (id) {
-          return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(LOCKED[id].iv) }, key, b64(LOCKED[id].ct)).then(function (buf) { return [id, new TextDecoder().decode(buf)]; });
-        })).then(function (pairs) {
-          pairs.forEach(function (p) {
-            var sec = document.getElementById('project-' + p[0]);
-            sec.innerHTML = p[1];
-            Array.prototype.forEach.call(sec.querySelectorAll('video[autoplay]'), function (v) { v.muted = true; var r = v.play(); if (r && r.catch) r.catch(function () {}); });
-          });
-          document.body.classList.add('unlocked');
-          try { sessionStorage.setItem(KEY_NAME, pw); } catch (e) {}
-        });
-      });
-    }
-    Array.prototype.forEach.call(document.querySelectorAll('.lock-form'), function (form) {
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var input = form.querySelector('.lock-input'), btn = form.querySelector('.lock-btn'), err = form.parentNode.querySelector('.lock-error');
-        btn.disabled = true; err.textContent = '';
-        unlockAll(input.value).catch(function () {
-          btn.disabled = false; err.textContent = 'Incorrect password. Please try again.';
-          form.classList.remove('shake'); void form.offsetWidth; form.classList.add('shake'); input.select();
-        });
-      });
-    });
-    try { var saved = sessionStorage.getItem(KEY_NAME); if (saved) unlockAll(saved).catch(function () {}); } catch (e) {}
   })();
 </script>
 
